@@ -390,7 +390,7 @@ h1,h2,h3{margin:0;font-family:var(--d)}
 .pk{display:block;position:relative;z-index:3;margin:-146px 0 0;padding:0 16px;min-height:0;background:none;box-shadow:none;border-radius:0;text-align:center;outline:none}
 :root[data-veg="1"] .pk{background:none}
 .pkst{position:relative;width:276px;height:276px;margin:0 auto}
-.pkst::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 30%,#fff 0%,#FFF6F9 55%,color-mix(in srgb,var(--brand-soft) 80%,#fff) 100%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 0 0 1px rgba(120,10,50,.06),0 34px 60px -18px rgba(110,0,45,.5),0 10px 22px -10px rgba(110,0,45,.3)}
+.pkst::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 30%,#fff 0%,#FFF6F9 55%,color-mix(in srgb,var(--brand-soft) 80%,#fff) 100%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 0 0 1px rgba(120,10,50,.06),0 34px 60px -18px color-mix(in srgb,var(--st-low) 75%,transparent),0 10px 22px -10px color-mix(in srgb,var(--st-low) 45%,transparent)}
 .ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .ring text{font:800 10.5px Figtree,sans-serif;letter-spacing:.18em;text-transform:uppercase;fill:var(--brand-deep);transition:fill .35s}
 .js .ring{animation:spin 60s linear infinite}
@@ -458,6 +458,71 @@ h1,h2,h3{margin:0;font-family:var(--d)}
 .rk.cmp .dish .pr{font-size:14px}
 .rk.cmp .dish .qty{right:-6px;bottom:-4px}
 .rk.cmp .rail{padding-left:16px;padding-right:16px}
+
+/* ===== v10: restaurant pages (1966 The Mumbai Cafe, Babai Tiffins, Poha on Wheels) ===== */
+.rp{position:fixed;top:0;bottom:0;left:50%;width:100%;max-width:430px;z-index:28;background:var(--canvas);transform:translateX(-50%) translateX(100%);transition:transform .45s var(--ease),visibility 0s .45s;visibility:hidden;display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(40,10,20,.18)}
+.rp.on{transform:translateX(-50%);visibility:visible;transition:transform .45s var(--ease)}
+.rpsc{flex:1;overflow-y:auto;overscroll-behavior:contain;padding-bottom:120px;position:relative}
+.rpbar{position:absolute;top:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:10px;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+.rpbar.solid{background:rgba(255,248,245,.9);-webkit-backdrop-filter:saturate(1.8) blur(18px);backdrop-filter:saturate(1.8) blur(18px);color:var(--ink);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.rpbar .ibtn{background:rgba(255,255,255,.18);color:inherit}
+.rpbar.solid .ibtn{background:#fff;box-shadow:var(--sh1)}
+.rpbar b{flex:1;font-family:var(--d);font-weight:800;font-size:17px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.rpbar.solid b{opacity:1;transform:none}
+.rphero{position:relative;color:#fff;padding:calc(64px + env(safe-area-inset-top)) 20px 150px;border-radius:0 0 44px 44px;overflow:hidden;isolation:isolate;text-align:center;
+  background:radial-gradient(85% 48% at 104% -4%,var(--st-glow) 0%,transparent 70%),radial-gradient(90% 50% at -12% 104%,var(--st-low) 0%,transparent 70%),linear-gradient(168deg,var(--st-a) 0%,var(--st-b) 100%)}
+.rphero .ov{color:#FFE27A;margin-bottom:8px}
+.rphero h1{font-family:var(--d);font-size:38px;line-height:.98;font-weight:800;letter-spacing:-.045em;margin:0 auto;max-width:330px}
+.rphero p{margin:10px 0 0;font-size:13.5px;font-weight:600;color:rgba(255,255,255,.88)}
+.rpp{margin-top:-142px;position:relative;z-index:2}
+.rpp .pkst{width:256px;height:256px}
+.rpp .pki{inset:32px}
+.rpp .pki img{transform:scale(1.16)}
+.rpp .cap{display:block;text-align:center;font-size:12.5px;color:var(--ink3);font-weight:600;margin-top:10px}
+.rpp .cap b{color:var(--ink)}
+.rpst{margin:18px 16px 0;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:24px;box-shadow:var(--sh1);padding:14px 4px}
+.rpst div{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center}
+.rpst div+div{border-left:1px solid var(--line)}
+.rpst b{font-family:var(--d);font-size:22px;font-weight:800;letter-spacing:-.03em;display:flex;align-items:center;gap:4px}
+.rpst b svg{color:var(--green)}
+.rpst span{font-size:12px;color:var(--ink3);font-weight:600}
+.rptags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:14px 16px 0}
+.rptags span{height:30px;display:inline-flex;align-items:center;gap:5px;padding:0 11px;border-radius:15px;background:#fff;box-shadow:inset 0 0 0 1.5px #EADFDB;font-size:12.5px;font-weight:700;color:var(--ink2)}
+.rptags .pr0{background:#E6F6EC;box-shadow:none;color:#0B6B3A}
+.rptags .lo{background:#FFF1C9;box-shadow:none;color:#6B4A00}
+.rpfx{margin:16px 16px 0;padding:12px 14px;border-radius:18px;background:var(--berry);color:#fff;display:flex;align-items:center;gap:12px;font-size:12.5px;line-height:1.3;font-weight:600}
+.rpfx b{font-family:var(--d);font-size:30px;line-height:.9;letter-spacing:-.05em;color:#FF9CC4;flex:none}
+.rptb{position:sticky;top:calc(60px + env(safe-area-inset-top));z-index:5;background:linear-gradient(var(--canvas) 86%,rgba(255,248,245,0));padding:14px 0 10px;margin-top:8px}
+.rptb .srow{padding:0 16px}
+.rptb .search{height:46px;border-radius:15px;box-shadow:var(--sh1);border:0}
+.rptb .search input{font-size:15px}
+.rptb .veg{height:46px;border-radius:15px;box-shadow:var(--sh1);min-width:60px}
+.rptb .chips{margin-top:10px}
+.rptb .chip{height:36px;font-size:13px;padding:0 13px}
+.rpsec{padding:22px 16px 4px;scroll-margin-top:calc(170px + env(safe-area-inset-top))}
+.rpsec h2{font-size:22px;font-weight:800;letter-spacing:-.03em;display:flex;align-items:baseline;gap:8px}
+.rpsec h2 small{font-family:Figtree,sans-serif;font-size:13px;font-weight:700;color:var(--ink3);letter-spacing:0}
+.rploved{padding:22px 0 0}
+.rploved .hd{padding-bottom:10px}
+.mi{display:flex;gap:14px;padding:16px 0;border-top:1px solid #EFE4E0;align-items:flex-start}
+.rpsec h2+.mi{border-top:0}
+.mi .tx{flex:1}
+.mi h3{font-family:Figtree,sans-serif;font-size:15.5px;font-weight:700;line-height:1.25;letter-spacing:0;margin-top:6px}
+.mi .pr{font-family:var(--d);font-size:17px;font-weight:800;letter-spacing:-.02em;margin-top:4px}
+.mi p{margin:6px 0 0;font-size:13px;line-height:1.4;color:var(--ink3);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mi .bs{display:inline-flex;align-items:center;gap:4px;margin-left:6px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#9A4A00;vertical-align:1px}
+.mi .pw{flex:none;width:112px;position:relative;padding:4px 4px 18px}
+.mi .ph{aspect-ratio:1;border-radius:50%;overflow:hidden;background:#F4EEEC;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(40,10,0,.07),0 14px 20px -8px rgba(70,20,30,.42)}
+.mi .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);filter:saturate(1.08) contrast(1.05)}
+.mi .pw [data-k]{position:absolute;left:50%;bottom:0;transform:translateX(-50%)}
+.mi .qty{position:static;height:38px;border-radius:19px;background:#fff;box-shadow:0 0 0 1px rgba(40,10,20,.08),0 8px 18px -6px rgba(70,20,30,.35)}
+.mi .qty .add{width:auto;height:38px;border-radius:19px;padding:0 18px;font-weight:800;font-size:14px;display:flex;gap:3px;background:#fff}
+.mi .qty .add svg{width:15px;height:15px}
+.mi .qty.on{background:var(--brand-deep)}.mi .qty.on button{height:38px;width:36px}
+.mi .na{flex:none;align-self:center}
+.rpnote{margin:18px 16px 0;padding:14px 16px;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1.5px #EFE4E0;font-size:12.5px;color:var(--ink3);line-height:1.4}
+.lnk{font:inherit;color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.25);text-underline-offset:3px;min-height:44px;margin:-13px 0;padding:13px 0}
+:root.rp-open .tabbar{visibility:hidden}
 
 /* skeleton */
 .sk{background:linear-gradient(90deg,#F2EAE7 25%,#FBF6F4 50%,#F2EAE7 75%);background-size:200% 100%;animation:sh 1.2s infinite linear;border-radius:24px}
@@ -623,6 +688,10 @@ html,body{overscroll-behavior-y:none}
     <button type="button" data-say="Opens your orders"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 18H7L6 3Z"/><path d="M9 8h6"/></svg>Orders</button>
     <button type="button" data-say="Opens your profile"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Profile</button>
   </nav>
+  <div class="rp" id="rp" role="dialog" aria-modal="true" aria-labelledby="rp-h" aria-hidden="true">
+    <div class="rpbar" id="rpbar"><button class="ibtn press" type="button" id="rpback" aria-label="Back to Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><b id="rpbt"></b><button class="ibtn press" type="button" id="rpfind" aria-label="Search this menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
+    <div class="rpsc" id="rpsc"></div>
+  </div>
   <div class="note" id="note" role="status"></div>
 </div>
 
@@ -763,7 +832,7 @@ function drawPick(anim){
   const d = {...p.d, restaurant:p.r.name, eta:p.r.eta}; DISH.set(keyOf(d), d);
   $("#pick-h").innerHTML = vegMark(d.veg) + esc(title(d.name.replace(/\s*[\[(].*$/,"")));
   const rn = title(p.r.name.split(' - ')[0]); const seg = `Your ${MEAL} pick · ${rn} · ${p.r.eta} min · `; $("#ringT").textContent = seg.repeat(seg.length > 58 ? 1 : 2);
-  $("#pickM").textContent = `${title(p.r.name.split(' - ')[0])} · ★ ${p.r.rating.toFixed(1)} · ${p.r.eta} min`;
+  const rnm = esc(title(p.r.name.split(' - ')[0])); $("#pickM").innerHTML = `${RP_IDS.includes(p.r.id) ? `<button class="lnk" type="button" data-res="${esc(p.r.name)}">${rnm}</button>` : rnm} · ★ ${p.r.rating.toFixed(1)} · ${p.r.eta} min`;
   $("#pickF").innerHTML = `<b class="num">${esc(rs(d.price))}</b><span data-k="${esc(keyOf(d))}">${qtyHTML(d, true)}</span>`;
   $("#pickD").innerHTML = opts.map((_,i) => `<i class="${i===pickI?'on':''}"></i>`).join('');
   $("#pickN").hidden = $("#pickP").hidden = opts.length < 2;
@@ -861,6 +930,69 @@ function rotatePH(){
   if (!names.length || reduce.matches) return; let k = 0; const q = $('#q');
   setInterval(() => { if (document.activeElement === q || q.value) return; q.classList.add('swap'); setTimeout(() => { k = (k+1) % names.length; q.placeholder = `Search “${names[k]}”`; q.classList.remove('swap'); }, 260); }, 3200);
 }
+/* --- restaurant pages (v10): full menus for 3 restaurants --- */
+const RP_IDS = ['RN123397','RN414394','RN125920'];
+const RP_HERO = {RN414394:'RN414394PP1247457465', RN125920:'RN125920PP1293366061'}; // HD pick photos in images/art
+let RM = {}, RP = null;
+const rByName = n => byId[RP_IDS.find(id => byId[id] && byId[id].name === n)];
+function rpMenu(id){
+  // Full live menu where we have one (restaurant-menus.json); otherwise the real dishes we captured for it.
+  if (RM[id]) return RM[id].categories.filter(c => !/packaging/i.test(c.name)).map(c => ({name: title(c.name), items: c.items.map(i => ({...i, tags: i.tags || [], best: !!i.rec}))}));
+  const ds = (M[id] && M[id].dishes || []).filter((d,i,a) => a.findIndex(x => x.name === d.name) === i);
+  return [{name: 'Menu', items: ds.map(d => ({...d, desc: '', best: (d.tags||[]).includes('Bestseller')}))}];
+}
+const miRow = d => { DISH.set(keyOf(d), d); const ph = d.imgLocal;
+  return `<article class="mi"><div class="tx">${vegMark(d.veg)}${d.best?`<span class="bs">★ ${RM[RP]?'Recommended':'Bestseller'}</span>`:''}<h3>${esc(title(d.name))}</h3><div class="pr num">${esc(rs(d.price))}</div>${d.desc?`<p>${esc(d.desc.replace(/\s+\S*$/,'…'))}</p>`:''}</div>
+    ${ph ? `<div class="pw"><div class="ph"><img src="${esc(ph)}" alt="${esc(d.name)}" loading="lazy"></div><span data-k="${esc(keyOf(d))}">${qtyHTML(d, true)}</span></div>` : `<span class="na" data-k="${esc(keyOf(d))}">${qtyHTML(d, true)}</span>`}</article>`; };
+function drawRpList(){
+  const q = ($('#rpq') && $('#rpq').value || '').trim().toLowerCase();
+  const secs = rpMenu(RP).map(c => ({...c, items: c.items.filter(okVeg).filter(d => !q || (d.name+' '+(d.desc||'')).toLowerCase().includes(q))})).filter(c => c.items.length);
+  const n = secs.reduce((a,c) => a + c.items.length, 0);
+  $('#rpchips').innerHTML = secs.length > 1 ? secs.map((c,i) => `<button class="chip" type="button" data-sec="${i}" aria-pressed="${i===0}">${esc(c.name)} <span style="opacity:.55">${c.items.length}</span></button>`).join('') : '';
+  $('#rpl').innerHTML = n ? secs.map((c,i) => `<section class="rpsec" id="rps-${i}" aria-labelledby="rps-h${i}"><h2 id="rps-h${i}">${esc(c.name)}<small>${c.items.length} ${c.items.length===1?'dish':'dishes'}</small></h2>${c.items.map(miRow).join('')}</section>`).join('')
+    : `<div class="empty">No ${state.veg?'veg ':''}dishes match${q?` “${esc(q)}”`:''}.</div>`;
+  $('#rpchips').hidden = secs.length < 2;
+}
+function drawRes(id){
+  const r = byId[id], menu = rpMenu(id), all = menu.flatMap(c => c.items), total = all.length;
+  const loved = uniqPh(all.filter(d => d.imgLocal && d.best && okVeg(d))).slice(0, 8);
+  const heroD = (RP_HERO[id] && all.find(d => d.id === RP_HERO[id])) || all.find(d => d.imgLocal && d.best) || all.find(d => d.imgLocal);
+  const heroSrc = RP_HERO[id] ? `${ART}pick-${RP_HERO[id]}.jpg` : heroD && heroD.imgLocal;
+  const nm = title(r.name.split(' - ')[0]);
+  const ring = `${nm} · ${r.eta} min · ₹${r.price} for one · `;
+  $('#rpbt').textContent = nm;
+  $('#rpsc').innerHTML = `
+    <header class="rphero"><div class="ov">${esc(r.cuisines.map(title).join(' · '))}</div><h1 id="rp-h">${esc(nm)}</h1><p>${esc(title(r.area))} · ${esc(r.km)} km away</p></header>
+    <div class="rpp"><div class="pkst"><svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="rpRing" d="M150,150 m-131,0 a131,131 0 1,1 262,0 a131,131 0 1,1 -262,0"/></defs><text><textPath href="#rpRing" textLength="820" lengthAdjust="spacing">${esc(ring.repeat(ring.length > 58 ? 1 : 2))}</textPath></text></svg><div class="pki">${heroSrc?`<img src="${esc(heroSrc)}" alt="${esc(heroD ? heroD.name : nm)}">`:''}</div></div>
+    ${heroD?`<span class="cap">On the plate: <b>${esc(title(heroD.name.replace(/\s*[\[(].*$/,'')))}</b> · ${esc(rs(heroD.price))}</span>`:''}</div>
+    <div class="rpst" role="group" aria-label="About ${esc(nm)}"><div><b class="num">${star.replace('width="11" height="11"','width="16" height="16"')}${r.rating.toFixed(1)}</b><span>${kfmt(r.ratings)} ratings</span></div><div><b class="num">${esc(r.eta)}<small style="font-size:13px">min</small></b><span>to your door</span></div><div><b class="num">₹${esc(r.price)}</b><span>for one</span></div></div>
+    <div class="rptags">${r.eta<=30?'<span class="pr0">● Delivery promise: 30 min or 50% back</span>':''}${(r.markers||[]).includes('Lowest Price')?'<span class="lo">Lowest price</span>':''}<span>${total} dishes</span><span>₹0 packaging</span></div>
+    <div class="rpfx"><b>0%</b><span>commission from this kitchen. That’s how prices on Ownly stay 5–25% lower than on other apps.</span></div>
+    ${loved.length > 2 ? `<section class="rploved" aria-labelledby="rpl-h"><div class="hd"><div><h2 id="rpl-h">Most loved here</h2></div></div><div class="rail">${loved.map(d => dishCard(d, '', RM[id]?'Recommended':'Bestseller')).join('')}</div></section>` : ''}
+    <div class="rptb"><div class="srow"><label class="search"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="rpq" type="search" placeholder="Search ${total} dishes" aria-label="Search this menu" autocomplete="off"></label><button class="veg press" type="button" data-vegtoggle aria-pressed="${state.veg}" aria-label="Veg only">VEG<span class="sw"></span></button></div><div class="chips" id="rpchips"></div></div>
+    <div id="rpl"></div>
+    ${RM[id] ? '' : `<div class="rpnote">This page shows the ${total} dishes we captured from ${esc(nm)}’s menu on 22 Dec. Prices and photos are real.</div>`}`;
+  drawRpList();
+  $('#rpq').addEventListener('input', drawRpList);
+}
+function openRes(id, push=true){
+  RP = id; drawRes(id); $('#rpsc').scrollTop = 0; $('#rpbar').classList.remove('solid');
+  const p = $('#rp'); p.setAttribute('aria-hidden','false'); p.classList.add('on'); document.documentElement.classList.add('rp-open');
+  document.body.style.overflow = 'hidden';
+  if (push) history.pushState({r:id}, '', '#r/'+id);
+  setTimeout(() => $('#rpback').focus({preventScroll:true}), 60);
+}
+function closeRes(){
+  if (!RP) return; const id = RP; RP = null; const p = $('#rp'); p.classList.remove('on'); p.setAttribute('aria-hidden','true'); document.documentElement.classList.remove('rp-open'); document.body.style.overflow = '';
+  const back = $$('[data-res]').find(b => b.dataset.res === byId[id].name && !b.closest('#rp')); if (back) back.focus({preventScroll:true});
+}
+addEventListener('popstate', () => { const m = location.hash.match(/^#r\/(RN\d+)/); if (m && RP_IDS.includes(m[1]) && byId[m[1]]) openRes(m[1], false); else closeRes(); });
+$('#rpsc').addEventListener('scroll', () => { const sc = $('#rpsc'); $('#rpbar').classList.toggle('solid', sc.scrollTop > 120);
+  const secs = $$('#rpl .rpsec'); let cur = 0; const lim = $('.rptb').getBoundingClientRect().bottom + 48; secs.forEach((s,i) => { if (s.getBoundingClientRect().top <= lim) cur = i; });
+  const ch = $$('#rpchips .chip'); ch.forEach((c,i) => c.setAttribute('aria-pressed', i===cur)); if (ch[cur] && cur !== drawRpList.cur) { drawRpList.cur = cur; const bar = $('#rpchips'); bar.scrollTo({left: ch[cur].offsetLeft - 16, behavior: reduce.matches ? 'auto' : 'smooth'}); } }, {passive:true});
+const rpBack = () => { if (history.state && history.state.r) history.back(); else { closeRes(); history.replaceState(null, '', location.pathname + location.search); } };
+$('#rp').addEventListener('keydown', e => { if (e.key === 'Escape') rpBack(); });
+function toggleVeg(){ state.veg = !state.veg; $('#veg').setAttribute('aria-pressed', state.veg); document.documentElement.dataset.veg = state.veg ? '1' : ''; pickI = 0; drawPick(); drawPromise(); drawGP(); drawBest(); drawYK(); drawKL(); drawList(); if (RP) { const st = $('#rpsc').scrollTop; const q = $('#rpq').value; drawRes(RP); $('#rpq').value = q; drawRpList(); $('#rpsc').scrollTop = st; } note(state.veg?'Veg mode on':'Veg mode off'); }
 function all(){ drawPick(); drawCols(); drawYK(); drawPromise(); drawBest(); drawCuis(); drawGP(); drawKL(); drawChips(); drawList(); drawCart(); }
 const goList = () => $('#all-h').scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'start'});
 
@@ -869,7 +1001,10 @@ document.addEventListener('click', e => {
   const ds = t.dataset;
   if (t.id === 'pickN') { stepPick(1); }
   else if (t.id === 'pickP') { stepPick(-1); }
-  else if (t.id === 'veg') { state.veg = !state.veg; t.setAttribute('aria-pressed', state.veg); document.documentElement.dataset.veg = state.veg ? '1' : ''; pickI = 0; drawPick(); drawPromise(); drawGP(); drawBest(); drawYK(); drawKL(); drawList(); note(state.veg?'Veg mode on':'Veg mode off'); }
+  else if (t.id === 'veg' || 'vegtoggle' in ds) { toggleVeg(); }
+  else if (t.id === 'rpback') { rpBack(); }
+  else if (t.id === 'rpfind') { const q = $('#rpq'); q.scrollIntoView({block:'center', behavior: reduce.matches ? 'auto' : 'smooth'}); q.focus({preventScroll:true}); }
+  else if (ds.sec) { const s = document.getElementById('rps-'+ds.sec); if (s) s.scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'start'}); }
   else if (ds.add) { fly(t); addItem(DISH.get(ds.add)); refreshQty(ds.add); }
   else if (ds.inc) { setQty(ds.inc, 1); refreshQty(ds.inc); }
   else if (ds.dec) { setQty(ds.dec, -1); refreshQty(ds.dec); }
@@ -881,7 +1016,7 @@ document.addEventListener('click', e => {
   else if ('clearcu' in ds) { state.cuisine=null; drawCuis(); drawChips(); drawList(); }
   else if (ds.focus) { scrollTo({top:0, behavior: reduce.matches ? 'auto' : 'smooth'}); $('#'+ds.focus).focus({preventScroll:true}); }
   else if (ds.scroll) document.getElementById(ds.scroll).scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'center'});
-  else if (ds.res) note(`Opens ${title(ds.res)}`);
+  else if (ds.res) { const r = rByName(ds.res); if (r) openRes(r.id); else note(`Opens ${title(ds.res)}`); }
   else if (ds.say) note(ds.say);
 });
 { let x0 = null; const pk = $('#pick');
@@ -897,8 +1032,8 @@ $('#yk').innerHTML = `<div class="rail">${skel(296,160)}</div>`;
 $('#list').innerHTML = skel(398,280,2).replace(/width:398px/g,'width:100%');
 
 const getJSON = u => fetch(u).then(r => r.json()).catch(() => ({}));
-Promise.all([fetch('data/home-feed.json').then(r => r.json()), getJSON('data/menus.json'), getJSON('data/dishes-by-res.json'), getJSON('data/photo-groups.json')])
-  .then(([d, m, g, pg]) => { D = d; M = {...m, ...g}; PG = pg || {}; [...D.knownLoved.items, ...D.restaurants].forEach(r => byId[r.id] = r); buildSignedIn(); all(); banners(); rotatePH(); })
+Promise.all([fetch('data/home-feed.json').then(r => r.json()), getJSON('data/menus.json'), getJSON('data/dishes-by-res.json'), getJSON('data/photo-groups.json'), getJSON('data/restaurant-menus.json')])
+  .then(([d, m, g, pg, rm]) => { D = d; M = {...m, ...g}; PG = pg || {}; RM = rm || {}; [...D.knownLoved.items, ...D.restaurants].forEach(r => byId[r.id] = r); buildSignedIn(); all(); banners(); rotatePH(); const h = location.hash.match(/^#r\/(RN\d+)/); if (h && RP_IDS.includes(h[1]) && byId[h[1]]) openRes(h[1], false); })
   .catch(() => { $('#list').innerHTML = '<div class="empty">Couldn’t load the menu data.</div>'; });
 }
 </script>

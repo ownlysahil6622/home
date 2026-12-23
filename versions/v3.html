@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ownly Home redesign</title>
+<meta name="claude:search" content="A phone-sized prototype of a redesigned food delivery home screen. It has a location header, search, offer banners, delivery promise and best-price restaurant rails, bestseller dishes, cuisine shortcuts, a personal food section with reorder and favourites tabs, an explainer on why prices are lower, and a filterable restaurant list with dish previews. Pink brand colour on white, like a shipped mobile app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pink:#FF297D;--pink-deep:#D9105F;--blush:#FFF0F6;--ink:#1A1A1A;--ink2:#555;--ink3:#737373;--line:#EDEDED;--bg:#F4F4F4;--card:#fff;--green:#12862A;--teal:#077F96;--teal-deep:#05586A;--mint:#EAF8F0}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#E9E6E8}
+body{font:15px/1.45 Figtree,system-ui,-apple-system,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+img{display:block;max-width:100%}
+.app{max-width:430px;margin:0 auto;background:var(--bg);min-height:100vh;position:relative;overflow-x:clip}
+h2{font-size:20px;line-height:1.15;font-weight:800;margin:0;letter-spacing:-.01em}
+h3{margin:0}
+.sub{color:var(--ink3);font-size:13px;margin-top:2px}
+.ico{flex:none}
+
+/* header */
+.top{background:var(--pink);color:#fff;padding:14px 16px 16px}
+.loc{display:flex;align-items:center;gap:10px}
+.where{flex:1;text-align:left;display:flex;flex-direction:column;min-height:44px;justify-content:center}
+.where b{font-size:18px;font-weight:800;display:flex;align-items:center;gap:4px}
+.where span{font-size:13px;opacity:.88;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.refer{display:flex;align-items:center;gap:6px;background:#fff;color:var(--pink-deep);font-weight:800;font-size:12.5px;border-radius:20px;padding:0 12px;height:34px;white-space:nowrap}
+.me{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.2);color:#fff;display:grid;place-items:center;flex:none}
+.srow{margin-top:12px;display:flex;gap:10px;align-items:center}
+.search{flex:1;display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:0 14px;height:48px;color:var(--ink3)}
+.search input{flex:1;border:0;outline:0;font:inherit;font-size:16px;color:var(--ink);background:none}
+.veg{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:800;min-width:44px;min-height:48px;justify-content:center}
+.sw{width:34px;height:20px;border-radius:20px;background:rgba(255,255,255,.35);position:relative;transition:background .2s}
+.sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.veg[aria-pressed=true] .sw{background:#1FB141}.veg[aria-pressed=true] .sw::after{transform:translateX(14px)}
+
+/* banners */
+.banners{background:var(--pink);padding:0 0 18px}
+.slides{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;scroll-padding:0 16px;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 calc(100% - 28px);scroll-snap-align:start;border-radius:20px;overflow:hidden;position:relative;height:150px;display:flex;align-items:center;padding:18px;text-align:left}
+.slide .tx{position:relative;z-index:1;max-width:62%}
+.slide small{display:block;font-size:12.5px;font-weight:700;opacity:.85}
+.slide strong{display:block;font-size:24px;line-height:1.05;font-weight:900;margin:4px 0 8px;letter-spacing:-.01em}
+.slide .cta{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:800;border-radius:16px;padding:6px 12px}
+.slide img{position:absolute;right:-28px;top:50%;transform:translateY(-50%);width:150px;height:150px;object-fit:cover;border-radius:50%;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.s1{background:#FFE7A3;color:#3B2600}.s1 .cta{background:#3B2600;color:#FFE7A3}
+.s2{background:#0E6B3A;color:#fff}.s2 .cta{background:#fff;color:#0E6B3A}
+.s3{background:#fff;color:var(--ink)}.s3 .cta{background:var(--pink);color:#fff}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.dots i{width:6px;height:6px;border-radius:3px;background:rgba(255,255,255,.45);transition:width .2s}
+.dots i.on{width:18px;background:#fff}
+
+/* sections */
+.sec{background:var(--card);margin-top:10px;padding:20px 0 22px}
+.sec>.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding:0 16px 14px}
+.more{color:var(--pink-deep);font-weight:700;font-size:14px;display:flex;align-items:center;gap:2px;min-height:44px;white-space:nowrap}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;scroll-padding:0 16px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:none}
+.tint-pink{background:var(--blush)}
+.tint-mint{background:var(--mint)}
+
+/* dish card */
+.dish{width:168px;text-align:left;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.05)}
+.dish .ph{position:relative;aspect-ratio:1/1;background:#f3e9ee}
+.dish .ph img{width:100%;height:100%;object-fit:cover}
+.add{position:absolute;right:8px;bottom:8px;background:#fff;color:var(--pink-deep);font-weight:800;font-size:13px;border-radius:10px;padding:0 14px;height:34px;display:flex;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.18);border:1px solid #FFD0E2}
+.dish .bd{padding:9px 11px 12px}
+.vg{width:14px;height:14px;border:1.5px solid var(--green);border-radius:3px;display:inline-grid;place-items:center;flex:none;vertical-align:-2px;margin-right:6px}
+.vg::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--green)}
+.vg.nv{border-color:#B5452B}.vg.nv::after{background:none;border-radius:0;width:0;height:0;border:4px solid transparent;border-bottom:7px solid #B5452B;border-top:0}
+.dish .nm{font-weight:700;font-size:14.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.dish .pr{font-size:16px;font-weight:800;margin-top:5px}
+.dish .meta{font-size:12.5px;color:var(--ink3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick{position:absolute;left:8px;top:8px;background:#fff;color:var(--ink);font-weight:800;font-size:11px;border-radius:8px;padding:3px 7px}
+
+/* restaurant tiles */
+.rt-card{width:240px;text-align:left}
+.rt-card .ph{position:relative;aspect-ratio:16/10;border-radius:16px;overflow:hidden;background:#eee}
+.ph img{width:100%;height:100%;object-fit:cover}
+.rt-card h3{font-size:16px;margin-top:10px;font-weight:800;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink2);margin-top:3px;white-space:nowrap;overflow:hidden}
+.rt{display:inline-flex;align-items:center;gap:3px;background:var(--green);color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:1px 6px;height:20px;flex:none}
+.rt.new{background:#6B6B6B}
+.dot{width:3px;height:3px;border-radius:50%;background:#AAA;flex:none}
+.save{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--green);font-weight:800;font-size:12px;border-radius:8px;padding:4px 8px;display:flex;align-items:center;gap:4px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.tag{position:absolute;left:10px;top:10px;background:rgba(26,26,26,.78);color:#fff;font-weight:700;font-size:11.5px;border-radius:8px;padding:3px 8px}
+.promise-tag{position:absolute;left:10px;top:10px;background:#0E6B3A;color:#fff;font-weight:800;font-size:11.5px;border-radius:8px;padding:3px 8px;display:flex;gap:4px;align-items:center}
+.sechd-ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none}
+.hdl{display:flex;gap:10px;align-items:center}
+
+/* collections */
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:0 12px}
+.col{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:12px;font-weight:700;line-height:1.2}
+.col .ic{width:100%;aspect-ratio:1;border-radius:16px;background:#F2F2F2;overflow:hidden}
+.col .ic img{width:140%;max-width:none;margin-left:-20%}
+
+/* cuisines */
+.cuis{display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,auto);grid-auto-columns:76px;gap:14px 10px;overflow-x:auto;padding:0 16px;scrollbar-width:none}
+.cuis::-webkit-scrollbar{display:none}
+.cu{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.cu .ic{width:72px;height:72px;border-radius:50%;background:#F7F3F5;display:grid;place-items:center;border:2px solid transparent}
+.cu .ic img{width:62px;height:62px;object-fit:contain}
+.cu[aria-pressed=true] .ic{border-color:var(--pink)}
+.cu[aria-pressed=true]{color:var(--pink-deep);font-weight:800}
+
+/* your kind of food */
+.tabs{display:flex;gap:8px;padding:0 16px 14px}
+.tab{flex:1;height:40px;border-radius:12px;border:1px solid #DDD;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px}
+.tab[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.signin{margin:0 16px;border:1.5px dashed #DCDCDC;border-radius:18px;padding:22px 18px;display:flex;gap:14px;align-items:center}
+.signin p{margin:0;font-size:14px;color:var(--ink2)}
+.signin b{display:block;font-size:16px;color:var(--ink);margin-bottom:2px}
+.btn{background:var(--pink);color:#fff;font-weight:800;font-size:14px;border-radius:12px;height:44px;padding:0 18px;white-space:nowrap}
+
+/* why lower */
+.why{background:var(--teal-deep);color:#fff;margin-top:10px;padding:26px 16px 24px}
+.why h2{font-size:24px;line-height:1.1}
+.why .lead{font-size:15px;opacity:.9;margin:8px 0 18px}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cmp>div{border-radius:16px;padding:14px;background:rgba(255,255,255,.08)}
+.cmp>div.us{background:#fff;color:var(--ink)}
+.cmp h3{font-size:13px;font-weight:800;opacity:.85;margin-bottom:10px}
+.cmp ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:13.5px;line-height:1.3}
+.cmp li{display:flex;gap:8px}
+.cmp li i{flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:900;background:rgba(255,255,255,.18)}
+.cmp .us li i{background:var(--mint);color:var(--green)}
+.cmp .big{font-size:22px;font-weight:900;margin-top:12px;line-height:1}
+.cmp .us .big{color:var(--green)}
+
+/* all restaurants */
+.bar{position:sticky;top:0;z-index:5;background:#fff;padding:10px 0;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:36px;padding:0 14px;border-radius:18px;border:1px solid #DADADA;background:#fff;font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.list{padding:16px;display:grid;gap:24px;background:#fff}
+.count{padding:20px 16px 4px;background:#fff}
+.rc{text-align:left;display:block;width:100%}
+.rc .ph{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#eee}
+.rc .l1{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.rc h3{font-size:17px;font-weight:800;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cz{font-size:13.5px;color:var(--ink3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu-card{border:1px solid var(--line);border-radius:20px;padding:14px 0 14px}
+.menu-card .hd2{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 14px 12px;text-align:left;width:100%}
+.menu-card .rail{padding:0 14px;gap:10px}
+.menu-card .dish{width:136px;box-shadow:none;border:1px solid var(--line)}
+.menu-card .dish .nm{font-size:13.5px}
+.empty{padding:40px 16px;text-align:center;color:var(--ink3);background:#fff}
+.foot{padding:28px 16px 48px;color:#999;font-size:12px;text-align:center}
+.foot b{display:block;font-size:26px;color:#CFCFCF;font-weight:900;line-height:1.1;margin-bottom:6px}
+.note{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:13px;border-radius:12px;padding:10px 14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10;max-width:90vw}
+.note.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <!-- 1 · Header -->
+  <header class="top">
+    <div class="loc">
+      <button class="where" type="button" aria-label="Change delivery location">
+        <b>Koramangala <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></b>
+        <span>Koramangala, Bengaluru, Karnataka</span>
+      </button>
+      <button class="refer" type="button" data-say="Opens Refer &amp; earn"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8c-2-4-6-4-6-1s6 1 6 1Zm0 0c2-4 6-4 6-1s-6 1-6 1Z"/></svg>Refer</button>
+      <button class="me" type="button" aria-label="Profile"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
+    </div>
+    <div class="srow">
+      <label class="search">
+        <svg class="ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search “dosa”" aria-label="Search dishes and restaurants" autocomplete="off">
+      </label>
+      <button class="veg" id="veg" type="button" aria-pressed="false" aria-label="Veg only">VEG<span class="sw"></span></button>
+    </div>
+  </header>
+
+  <!-- 2 · Offer banners -->
+  <section class="banners" aria-label="Offers">
+    <div class="slides" id="slides">
+      <button class="slide s1" type="button" data-say="Opens offer details">
+        <span class="tx"><small>On every order</small><strong>No packaging fee</strong><span class="cta">Order now</span></span>
+        <img id="b1" alt="">
+      </button>
+      <button class="slide s2" type="button" data-scroll="promise-h">
+        <span class="tx"><small>Delivery promise</small><strong>In 30 min, or 50% back</strong><span class="cta">See restaurants</span></span>
+        <img id="b2" alt="">
+      </button>
+      <button class="slide s3" type="button" data-say="Opens Refer &amp; earn">
+        <span class="tx"><small>Refer a friend</small><strong>Share Ownly, both of you save</strong><span class="cta">Invite</span></span>
+        <img id="b3" alt="">
+      </button>
+    </div>
+    <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+  </section>
+
+  <!-- 3 · Pick your cravings (collections) -->
+  <section class="sec" aria-labelledby="col-h" style="margin-top:0">
+    <div class="hd"><h2 id="col-h">Pick your cravings</h2></div>
+    <div class="cols" id="cols"></div>
+  </section>
+
+  <!-- 4 · Delivery promise -->
+  <section class="sec tint-mint" aria-labelledby="promise-h">
+    <div class="hd">
+      <div class="hdl"><span class="sechd-ic" style="background:#0E6B3A;color:#fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span>
+        <div><h2 id="promise-h">Delivery promise</h2><div class="sub">In 30 min, or 50% back</div></div></div>
+      <button class="more" type="button" data-filter="promise">See all <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <div class="rail" id="promise"></div>
+  </section>
+
+  <!-- 5 · Bestsellers under ₹149 -->
+  <section class="sec tint-pink" aria-labelledby="best-h">
+    <div class="hd">
+      <div><h2 id="best-h">Bestsellers under ₹149</h2><div class="sub">Start your day with a good deal</div></div>
+      <button class="more" type="button" data-say="Opens all bestsellers">See all <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <div class="rail" id="best"></div>
+  </section>
+
+  <!-- 6 · Your kind of food -->
+  <section class="sec" aria-labelledby="yk-h">
+    <div class="hd"><h2 id="yk-h">Your kind of food</h2></div>
+    <div class="tabs" role="tablist" aria-label="Your kind of food">
+      <button class="tab" role="tab" type="button" data-tab="reorder" aria-selected="false">Reorder</button>
+      <button class="tab" role="tab" type="button" data-tab="foryou" aria-selected="true">For you</button>
+      <button class="tab" role="tab" type="button" data-tab="fav" aria-selected="false">Favourites</button>
+    </div>
+    <div id="yk" role="tabpanel"></div>
+  </section>
+
+  <!-- 7 · What's on your mind -->
+  <section class="sec" aria-labelledby="cu-h">
+    <div class="hd"><h2 id="cu-h">What’s on your mind?</h2></div>
+    <div class="cuis" id="cuis"></div>
+  </section>
+
+  <!-- 8 · Good food, better prices -->
+  <section class="sec" aria-labelledby="gp-h">
+    <div class="hd">
+      <div class="hdl"><span class="sechd-ic" style="background:var(--mint);color:var(--green)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
+        <div><h2 id="gp-h">Good food, better prices</h2><div class="sub">Lowest prices in your area</div></div></div>
+      <button class="more" type="button" data-filter="deal">See all <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <div class="rail" id="gp"></div>
+  </section>
+
+  <!-- 9 · Known & loved -->
+  <section class="sec" aria-labelledby="kl-h">
+    <div class="hd">
+      <div class="hdl"><span class="sechd-ic" style="background:var(--blush);color:var(--pink-deep)"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.4-8 11-8 11Z"/></svg></span>
+        <div><h2 id="kl-h">Known &amp; loved</h2><div class="sub">Big names, delivered fast</div></div></div>
+      <button class="more" type="button" data-say="Opens Known &amp; loved">See all <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <div class="rail" id="kl"></div>
+  </section>
+
+  <!-- 10 · Why are our prices lower -->
+  <section class="why" aria-labelledby="why-h">
+    <h2 id="why-h">Why are our prices lower?</h2>
+    <p class="lead">Restaurants pay 0% commission on Ownly, so they don’t have to inflate menu prices.</p>
+    <div class="cmp">
+      <div>
+        <h3>Other apps</h3>
+        <ol><li><i>1</i>App takes a cut of every order</li><li><i>2</i>Restaurant raises menu prices to cover it</li><li><i>3</i>You pay the difference</li></ol>
+      </div>
+      <div class="us">
+        <h3>Ownly</h3>
+        <ol><li><i>✓</i>0% commission for restaurants</li><li><i>✓</i>Menu prices stay honest</li><li><i>✓</i>No packaging fee</li></ol>
+        <div class="big">5–25% lower</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 · All restaurants -->
+  <section aria-labelledby="all-h" style="margin-top:10px">
+    <div class="count"><h2 id="all-h">All restaurants</h2><div class="sub" id="cnt"></div></div>
+    <div class="bar"><div class="chips" id="chips"></div></div>
+    <div class="list" id="list"></div>
+  </section>
+
+  <footer class="foot"><b>Eat well,<br>pay less.</b>Prototype · live Koramangala menu captured 22 Dec 2026</footer>
+  <div class="note" id="note" role="status"></div>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const small = new Set(['and','of','on','with','by']);
+const title = s => String(s||'').replace(/\s+/g,' ').replace(/\.+$/,'').split(' ').map((w,i)=> /^[A-Z]{2,3}$/.test(w) ? w : (w=w.toLowerCase(), i && small.has(w) ? w : w.charAt(0).toUpperCase()+w.slice(1))).join(' ');
+const cz = a => (a||[]).slice(0,3).map(title).join(', ');
+const star = '<svg width="11" height="11" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>';
+const down = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 12-7 7-7-7M12 19V5"/></svg>';
+const clock = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+const chev = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+const colNames = {top_brands:'Top brands','20%_lower_prices':'20% lower',new_on_ownly:'New on Ownly',healthy_options:'Healthy',hidden_gems:'Hidden gems'};
+const state = { veg:false, q:'', chip:null, cuisine:null, tab:'foryou' };
+let D, M = {}, byId = {};
+
+const rating = r => r.rating ? `<span class="rt">${star}${r.rating.toFixed(1)}</span>` : '<span class="rt new">New</span>';
+const img = (o, alt='') => o && o.imgLocal ? `<img src="../${esc(o.imgLocal)}" alt="${esc(alt)}" loading="lazy">` : '';
+const vegMark = v => `<span class="vg ${v==='veg'?'':'nv'}" role="img" aria-label="${v==='veg'?'Veg':'Non-veg'}"></span>`;
+function note(t){ const n=$('#note'); n.textContent=t; n.classList.add('on'); clearTimeout(note.t); note.t=setTimeout(()=>n.classList.remove('on'),1600); }
+
+const dishCard = (d, meta, pick) => `
+  <article class="dish">
+    <div class="ph">${img(d, d.name)}${pick?`<span class="pick">${esc(pick)}</span>`:''}<button class="add" type="button" data-add="${esc(d.name)}">ADD</button></div>
+    <div class="bd"><div class="nm">${vegMark(d.veg)}${esc(title(d.name))}</div><div class="pr">₹${esc(d.price)}</div>${meta?`<div class="meta">${esc(meta)}</div>`:''}</div>
+  </article>`;
+
+const resTile = (r, extra='') => `
+  <button class="rt-card" type="button" data-res="${esc(r.name)}">
+    <div class="ph">${img(r, r.name)}${extra}${r.lower?`<span class="save">${down}${esc(r.lower)}</span>`:''}</div>
+    <h3>${esc(title(r.name))}</h3>
+    <div class="row">${rating(r)}<span>${esc(r.eta)} min</span><span class="dot"></span><span>${esc(r.km)} km</span></div>
+  </button>`;
+
+const isVeg = d => d.veg === 'veg';
+const withImg = a => a.filter(x => x.imgLocal);
+
+function drawCols(){
+  $('#cols').innerHTML = D.collections.map(c => `<button class="col" type="button" data-say="Opens ${esc(colNames[c.label]||c.label)}"><span class="ic">${img(c)}</span>${esc(colNames[c.label] || title(c.label.replace(/_/g,' ')))}</button>`).join('');
+}
+function drawPromise(){
+  const rows = withImg(D.restaurants).filter(r => r.eta <= 30).sort((a,b)=>a.eta-b.eta);
+  $('#promise').innerHTML = rows.map(r => resTile(r, `<span class="promise-tag">${clock}${esc(r.eta)} min</span>`)).join('');
+}
+function drawBest(){
+  const items = D.bestsellers.items.filter(d => !state.veg || isVeg(d));
+  $('#best').innerHTML = items.map(d => dishCard(d, `${title(d.restaurant)} · ${d.eta} min`)).join('');
+}
+function forYouDishes(){
+  const seen = new Set(), out = [];
+  // one standout dish per top-rated restaurant, for variety
+  const rids = Object.keys(M).filter(id => byId[id]).sort((a,b)=>(byId[b].rating||0)-(byId[a].rating||0));
+  for (const rid of rids) {
+    const d = M[rid].dishes.find(x => (!state.veg || isVeg(x)) && !seen.has(x.name.trim().toLowerCase()));
+    if (!d) continue; seen.add(d.name.trim().toLowerCase());
+    out.push({...d, rec: d.rec || (d.tags||[]).includes('Bestseller'), restaurant: byId[rid].name, eta: byId[rid].eta});
+    if (out.length >= 12) break;
+  }
+  return out;
+}
+function drawYK(){
+  document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t.dataset.tab===state.tab));
+  if (state.tab === 'foryou') {
+    $('#yk').innerHTML = `<div class="rail">${forYouDishes().map(d => dishCard(d, `${title(d.restaurant)}${d.eta?` · ${d.eta} min`:''}`, d.rec?'Bestseller':'')).join('')}</div>`;
+  } else {
+    const [h, p] = state.tab==='reorder' ? ['Your past orders live here','Sign in to reorder in one tap.'] : ['Save dishes you love','Sign in to keep your favourites.'];
+    $('#yk').innerHTML = `<div class="signin"><p><b>${h}</b>${p}</p><button class="btn" type="button" data-say="Opens sign in">Sign in</button></div>`;
+  }
+}
+function drawCuis(){
+  $('#cuis').innerHTML = D.cuisines.map(c => `<button class="cu" type="button" data-cu="${esc(c.label)}" aria-pressed="${state.cuisine===c.label}"><span class="ic">${img(c)}</span>${esc(c.label)}</button>`).join('');
+}
+function drawGP(){
+  const rows = withImg(D.restaurants).filter(r => (r.markers||[]).includes('Lowest Price')).sort((a,b)=>(b.rating||0)-(a.rating||0));
+  $('#gp').innerHTML = rows.map(r => resTile(r)).join('');
+}
+function drawKL(){ $('#kl').innerHTML = withImg(D.knownLoved.items).map(r => resTile(r)).join(''); }
+
+const chips = [
+  {id:'top', label:'Rating 4+', test:r=>(r.rating||0)>=4},
+  {id:'promise', label:'Delivery promise', test:r=>r.eta<=30},
+  {id:'deal', label:'Lowest price', test:r=>(r.markers||[]).includes('Lowest Price')},
+  {id:'cheap', label:'Under ₹200', test:r=>r.price<200},
+  {id:'near', label:'Within 3 km', test:r=>r.km<=3},
+];
+function drawChips(){
+  $('#chips').innerHTML = chips.map(c => `<button class="chip" type="button" data-chip="${c.id}" aria-pressed="${state.chip===c.id}">${esc(c.label)}</button>`).join('')
+    + (state.cuisine ? `<button class="chip" type="button" data-clearcu aria-pressed="true">${esc(state.cuisine)} ✕</button>` : '');
+}
+function resRow(r){
+  const dishes = M[r.id].dishes.filter((d,i,a)=>a.findIndex(x=>x.name.trim().toLowerCase()===d.name.trim().toLowerCase())===i).filter(d=>!state.veg||isVeg(d));
+  if (!dishes.length) return '';
+  return `<div class="menu-card">
+      <button class="hd2" type="button" data-res="${esc(r.name)}">
+        <span><h3 style="font-size:17px;font-weight:800">${esc(title(r.name))}</h3>
+        <span class="row">${rating(r)}<span>${esc(r.eta)} min</span><span class="dot"></span><span>₹${esc(r.price)} for one</span>${r.eta<=30?'<span class="dot"></span><span style="color:#0E6B3A;font-weight:700">Promise</span>':''}</span></span>${chev}
+      </button>
+      <div class="rail">${dishes.map(d => dishCard(d)).join('')}</div>
+    </div>`;
+}
+function listSource(){
+  const seen = new Set();
+  return [...D.restaurants, ...D.knownLoved.items].filter(r => M[r.id] && !seen.has(r.id) && seen.add(r.id));
+}
+function drawList(){
+  const q = state.q.trim().toLowerCase();
+  const cu = state.cuisine && state.cuisine.toLowerCase().split(' ')[0];
+  const chip = chips.find(c=>c.id===state.chip);
+  const dishText = r => M[r.id].dishes.map(d => d.name + ' ' + (d.dish||'')).join(' ').toLowerCase();
+  const rows = listSource()
+    .filter(r => !chip || chip.test(r))
+    .filter(r => !cu || (r.cuisines||[]).some(k=>k.toLowerCase().includes(cu)) || r.name.toLowerCase().includes(cu) || dishText(r).includes(cu))
+    .filter(r => !q || r.name.toLowerCase().includes(q) || (r.cuisines||[]).join(' ').toLowerCase().includes(q) || dishText(r).includes(q))
+    .map(resRow).filter(Boolean);
+  $('#cnt').textContent = `${rows.length} restaurants delivering to Koramangala`;
+  $('#list').innerHTML = rows.length ? rows.join('') : `<div class="empty">Nothing matches yet. Try another filter.</div>`;
+}
+
+function banners(){
+  const pickImg = (pred) => (D.bestsellers.items.find(pred)||{}).imgLocal;
+  const set = (id, src) => { const el = $(id); if (src) el.src = '../'+src; else el.remove(); };
+  set('#b1', pickImg(d => /burger/i.test(d.name)) || pickImg(()=>true));
+  set('#b2', pickImg(d => /dosa/i.test(d.name)));
+  set('#b3', (forYouDishes()[0]||{}).imgLocal);
+  const sl = $('#slides'), dots = [...document.querySelectorAll('#dots i')];
+  sl.addEventListener('scroll', () => { const i = Math.round(sl.scrollLeft / (sl.firstElementChild.offsetWidth + 10)); dots.forEach((d,j)=>d.classList.toggle('on', j===i)); }, {passive:true});
+}
+
+function all(){ drawCols(); drawPromise(); drawBest(); drawYK(); drawCuis(); drawGP(); drawKL(); drawChips(); drawList(); }
+const goList = () => $('#all-h').scrollIntoView({behavior:'smooth'});
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.id === 'veg') { state.veg = !state.veg; t.setAttribute('aria-pressed', state.veg); drawBest(); drawYK(); drawList(); note(state.veg?'Showing veg dishes only':'Showing all dishes'); }
+  else if (t.dataset.add) note(`Added ${title(t.dataset.add)}`);
+  else if (t.dataset.tab) { state.tab = t.dataset.tab; drawYK(); }
+  else if (t.dataset.chip) { state.chip = state.chip===t.dataset.chip ? null : t.dataset.chip; drawChips(); drawList(); }
+  else if (t.dataset.filter) { state.chip = t.dataset.filter; drawChips(); drawList(); goList(); }
+  else if (t.dataset.cu) { state.cuisine = state.cuisine===t.dataset.cu ? null : t.dataset.cu; drawCuis(); drawChips(); drawList(); goList(); }
+  else if ('clearcu' in t.dataset) { state.cuisine=null; drawCuis(); drawChips(); drawList(); }
+  else if (t.dataset.scroll) document.getElementById(t.dataset.scroll).scrollIntoView({behavior:'smooth', block:'center'});
+  else if (t.dataset.res) note(`Opens ${title(t.dataset.res)}`);
+  else if (t.dataset.say) note(t.dataset.say);
+});
+$('#q').addEventListener('input', e => { state.q = e.target.value; drawList(); });
+
+const getJSON = u => fetch(u).then(r => r.json()).catch(() => ({}));
+Promise.all([fetch('../data/home-feed.json').then(r => r.json()), getJSON('../data/menus.json'), getJSON('../data/dishes-by-res.json')])
+  .then(([d, m, g]) => { D = d; M = {...m, ...g}; [...D.knownLoved.items, ...D.restaurants].forEach(r => byId[r.id] = r); all(); banners(); })
+  .catch(() => { $('#list').innerHTML = '<div class="empty">Couldn’t load the menu data.</div>'; });
+}
+</script>
+</body>
+</html>

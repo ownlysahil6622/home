@@ -1,0 +1,132 @@
+{
+ "RN123397": {
+  "total": 232,
+  "dishes": [
+   {
+    "id": "RN123397PP162584617",
+    "name": "Dryfruit Lassi",
+    "price": 149,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP162584617_20260813225056.jpeg",
+    "veg": "veg",
+    "rec": true,
+    "cat": "Kulhad Kesar",
+    "imgLocal": "images/30e9221efb6c.jpg"
+   },
+   {
+    "id": "RN123397PP1304856969",
+    "name": "Punjabi Samosa (1 Pc)",
+    "price": 32,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1304856969_20260813225101.PNG",
+    "veg": "veg",
+    "rec": true,
+    "cat": "Quick Bites",
+    "imgLocal": "images/16587481c8fa.jpg"
+   },
+   {
+    "id": "RN123397PP162584678",
+    "name": "Oriya  Samosa [1 Piece]",
+    "price": 32,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP162584678_20260813225101.jpg",
+    "veg": "veg",
+    "rec": true,
+    "cat": "Quick Bites",
+    "imgLocal": "images/3cf0f9b7af20.jpg"
+   },
+   {
+    "id": "RN123397PP1310617484",
+    "name": "Special Amritsari Combo  (Chole Bhature + Lassi)",
+    "price": 289,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1310617484_20260813225043.png",
+    "veg": "veg",
+    "rec": false,
+    "cat": "Combo Specials",
+    "imgLocal": "images/15898431b365.jpg"
+   },
+   {
+    "id": "RN123397PP1307836482",
+    "name": "Combo(Sattu Poori + Aloo Sabzi + Crispy Jalebis)",
+    "price": 170,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1307836482_20260813225043.PNG",
+    "veg": "veg",
+    "rec": false,
+    "cat": "Combo Specials",
+    "imgLocal": "images/34f6ded64bfb.jpg"
+   },
+   {
+    "id": "RN123397PP1313324684",
+    "name": "Poori Aloo Sabzi [4 Pc] + Ghee Jalebi [4 Pc]",
+    "price": 149,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1313324684_20260813225044.png",
+    "veg": "veg",
+    "rec": false,
+    "cat": "Combo Specials",
+    "imgLocal": "images/20c6c860512e.jpg"
+   }
+  ]
+ },
+ "RN123571": {
+  "total": 134,
+  "dishes": [
+   {
+    "id": "RN123571UPitm_594010_5645783",
+    "name": "Aloo paratha (1 Pc) With Omelette",
+    "price": 69,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594010_5645783_20260612155013.jpeg",
+    "veg": "non veg",
+    "rec": false,
+    "cat": "Top Picks",
+    "imgLocal": "images/8c016b550520.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594011_5645785",
+    "name": "1 + 1 Dabba at 209 (Veg)",
+    "price": 179,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594011_5645785_20260612155015.jpeg",
+    "veg": "veg",
+    "rec": false,
+    "cat": "Top Picks",
+    "imgLocal": "images/b76238fc5d23.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594014_5645808",
+    "name": "Dal Makhani & Rice Dabba",
+    "price": 119,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594014_5645808_20260612155015.jpeg",
+    "veg": "veg",
+    "rec": false,
+    "cat": "Top Picks",
+    "imgLocal": "images/2d6a447f6a7f.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594010_5645783",
+    "name": "Aloo paratha (1 Pc) With Omelette",
+    "price": 69,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594010_5645783_20260612155013.jpeg",
+    "veg": "non veg",
+    "rec": false,
+    "cat": "Breakfast Specials",
+    "imgLocal": "images/8c016b550520.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594017_6073061",
+    "name": "Dal Khichdi",
+    "price": 139,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594017_6073061_20260612155014.jpeg",
+    "veg": "veg",
+    "rec": false,
+    "cat": "Dal Khichdi Bowls",
+    "imgLocal": "images/1b7aadae54b9.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594011_5645785",
+    "name": "1 + 1 Dabba at 209 (Veg)",
+    "price": 179,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594011_5645785_20260612155015.jpeg",
+    "veg": "veg",
+    "rec": false,
+    "cat": "1+1 Meals Starts at 209",
+    "imgLocal": "images/b76238fc5d23.jpg"
+   }
+  ]
+ }
+}

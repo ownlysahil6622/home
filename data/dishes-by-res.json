@@ -1,0 +1,2722 @@
+{
+ "RN414394": {
+  "name": "Babai Tiffins",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN414394PP1237073149",
+    "name": "Plain Dosa (2 Pcs)",
+    "price": 89,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/6wshopmk_item_RN414394PP1237073149_20260208131255.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-c0e4a7fc9f.jpg"
+   },
+   {
+    "id": "RN414394PP1247457465",
+    "name": "Idli (3 Pcs)",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/6wshopmk_item_RN414394PP1247457465_20260208131252.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "idli",
+    "imgLocal": "images/d-064f958041.jpg"
+   },
+   {
+    "id": "RN414394PP1237073141",
+    "name": "Ghee Karam Idli (2 Pcs)",
+    "price": 89,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/6wshopmk_item_RN414394PP1237073141_20260208131252.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "idli",
+    "imgLocal": "images/d-4fd225091a.jpg"
+   },
+   {
+    "id": "RN414394PP1274166551",
+    "name": "Ghee Podi Pesarattu",
+    "price": 109,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/6wshopmk_item_RN414394PP1274166551_20260208131259.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-fce60050ef.jpg"
+   },
+   {
+    "id": "RN414394PP1237073157",
+    "name": "Ghee Karam Dosa",
+    "price": 109,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/6wshopmk_item_RN414394PP1237073157_20260208131256.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-464d5f1824.jpg"
+   },
+   {
+    "id": "RN414394PP1237073156",
+    "name": "Ghee Podi Onion Dosa",
+    "price": 95,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/6wshopmk_item_RN414394PP1237073156_20260208131257.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-70efc4c1b9.jpg"
+   }
+  ]
+ },
+ "RN124143": {
+  "name": "Namma Davanagere benne Dosa",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124143PP1287877529",
+    "name": "Benne Paddu (7Pcs)",
+    "price": 113,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124143PP1287877529_20260131174934.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-3eec3439d5.jpg"
+   },
+   {
+    "id": "RN124143PP1287837295",
+    "name": "Benne Masala Dosa",
+    "price": 113,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124143PP1287837295_20260131174843.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-9ffec8251e.jpg"
+   },
+   {
+    "id": "RN124143PP1287877530",
+    "name": "Ghee Paddu (7Pcs)",
+    "price": 125,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124143PP1287877530_20260131174802.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-5ce6542400.jpg"
+   },
+   {
+    "id": "RN124143PP1287838244",
+    "name": "Benne Onion Dosa",
+    "price": 150,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124143PP1287838244_20260131174442.webp",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-96db212416.jpg"
+   },
+   {
+    "id": "RN124143PP1287838309",
+    "name": "Benne Paneer Dosa",
+    "price": 175,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124143PP1287838309_20260131174108.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-57bccf0198.jpg"
+   },
+   {
+    "id": "RN124143PP1287838806",
+    "name": "Onion Open Dosa",
+    "price": 175,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124143PP1287838806_20260131174021.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-e4544f2738.jpg"
+   }
+  ]
+ },
+ "RN124814": {
+  "name": "Eshwari Canteen",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124814PP161015237",
+    "name": "Masala Dosa",
+    "price": 99,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/i172pkzjq9_item_RN124814PP161015237_20260319084830.jpeg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-6cf8ff6119.jpg"
+   },
+   {
+    "id": "RN124814PP161015240",
+    "name": "Dosa With Chicken Curry",
+    "price": 169,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/i172pkzjq9_item_RN124814PP161015240_20260319084831.jpeg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-54dae34dda.jpg"
+   },
+   {
+    "id": "RN124814PP161015239",
+    "name": "Dosa With Veg Curry",
+    "price": 109,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/i172pkzjq9_item_RN124814PP161015239_20260319084829.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-ec78c298d5.jpg"
+   },
+   {
+    "id": "RN124814PP161015238",
+    "name": "Veg Dosa",
+    "price": 109,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/i172pkzjq9_item_RN124814PP161015238_20260319084829.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-4d6fe5bfe8.jpg"
+   },
+   {
+    "id": "RN124814PP161015236",
+    "name": "Ghee Roast Dosa",
+    "price": 89,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/i172pkzjq9_item_RN124814PP161015236_20260319084830.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-928a80bfae.jpg"
+   },
+   {
+    "id": "RN124814PP161015241",
+    "name": "Dosa With Chicken Combo",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/i172pkzjq9_item_RN124814PP161015241_20260319084830.webp",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-c2f2a7e1ef.jpg"
+   }
+  ]
+ },
+ "RN414262": {
+  "name": "SLV Grand",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN414262_98340",
+    "name": "RAVA MASALA DOSA",
+    "price": 124,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN414262_98340_20260220114513.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-c129367eb2.jpg"
+   },
+   {
+    "id": "RN414262_12898",
+    "name": "OPEN BUTTER MASALA DOSA",
+    "price": 123.2,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN414262_12898_20260220120121.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-b487ddaf6b.jpg"
+   },
+   {
+    "id": "RN414262_96356",
+    "name": "ONION DOSA",
+    "price": 116,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN414262_96356_20260220114406.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-38afaf8210.jpg"
+   },
+   {
+    "id": "RN414262_79684",
+    "name": "RAVA INION DOSA",
+    "price": 124,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN414262_79684_20260220115838.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-e5d7ea8411.jpg"
+   },
+   {
+    "id": "RN414262_77686",
+    "name": "RAVA INION MASALA DOSA",
+    "price": 136,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN414262_77686_20260220115901.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-911be7b96f.jpg"
+   },
+   {
+    "id": "RN414262_96663",
+    "name": "IDLI (2) VADA (1)",
+    "price": 104,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN414262_96663_20260220121326.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "idli",
+    "imgLocal": "images/d-6ae940a881.jpg"
+   }
+  ]
+ },
+ "RN414034": {
+  "name": "sandhya veg",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN41403427119933",
+    "name": "Special Masala Dosa",
+    "price": 116,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/RN414034_item_RN41403427119933_20260108124350.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-6864c70eb0.jpg"
+   },
+   {
+    "id": "RN414034148291700",
+    "name": "Paper Butter Masala",
+    "price": 128,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/RN414034_item_RN414034148291700_20260108124348.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-8b4b34a79d.jpg"
+   },
+   {
+    "id": "RN414034148291705",
+    "name": "Rava Masala Dosa",
+    "price": 108,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/RN414034_item_RN414034148291705_20260108124351.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-74ebc5576d.jpg"
+   },
+   {
+    "id": "RN41403427119926",
+    "name": "Masala Dosa",
+    "price": 78.4,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/RN414034_item_RN41403427119926_20260108124347.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-505f7d9793.jpg"
+   },
+   {
+    "id": "RN41403427119936",
+    "name": "Paper Plain Dosa",
+    "price": 108,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/RN414034_item_RN41403427119936_20260108124350.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-983fb94b98.jpg"
+   },
+   {
+    "id": "RN414034148291687",
+    "name": "Idli [1 Pc] Vada [1 Pc]",
+    "price": 64,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/RN414034_item_RN414034148291687_20260108124344.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "idli",
+    "imgLocal": "images/d-dd429722fb.jpg"
+   }
+  ]
+ },
+ "RN124705": {
+  "name": "Mandya Gowdru Donne Biriyani",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124705PP150084037",
+    "name": "Egg Dosa",
+    "price": 48,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124705PP150084037_20260107045302.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-daec1e66c6.jpg"
+   },
+   {
+    "id": "RN124705PP150084101",
+    "name": "Donne Egg Biryani",
+    "price": 118.8,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/w65dn81q_item_RN124705PP150084101_20251108203515.png",
+    "veg": "egg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-a9531d3f8f.jpg"
+   },
+   {
+    "id": "RN124705PP150084099",
+    "name": "Donne Chicken Biryani",
+    "price": 186,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/w65dn81q_item_RN124705PP150084099_20251108203514.png",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-25e50232dd.jpg"
+   },
+   {
+    "id": "RN124705PP150084106",
+    "name": "Chicken Kebab Biryani",
+    "price": 204,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/w65dn81q_item_RN124705PP150084106_20251108203515.png",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-575dee19e5.jpg"
+   },
+   {
+    "id": "RN124705PP150084102",
+    "name": "Donne Biryani Rice",
+    "price": 105.6,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124705PP150084102_20260107045304.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-a270c24aba.jpg"
+   },
+   {
+    "id": "RN124705PP150084038",
+    "name": "Chicken Keema Dosa",
+    "price": 162,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN124705PP150084038_20260107045306.jpeg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-2a3318086d.jpg"
+   }
+  ]
+ },
+ "RN419616": {
+  "name": "Srinidhi Sagar Deluxe",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN419616PP135787499",
+    "name": "Set Dosa",
+    "price": 92.65,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN419616PP135787499_20260316110936.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-9518d33c65.jpg"
+   },
+   {
+    "id": "RN419616PP135787491",
+    "name": "Masala Dosa",
+    "price": 79.9,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ux6w5oa4_item_RN419616PP135787491_20260219145420.jpeg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-c3a9803967.jpg"
+   },
+   {
+    "id": "RN419616PP1265923999",
+    "name": "Dal Kichadi",
+    "price": 168.3,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ux6w5oa4_item_RN419616PP1265923999_20260219145431.png",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "khichdi",
+    "imgLocal": "images/d-43e1735064.jpg"
+   },
+   {
+    "id": "RN419616PP135787492",
+    "name": "Plain Dosa",
+    "price": 73.95,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ux6w5oa4_item_RN419616PP135787492_20260219145420.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-72cf48d8bf.jpg"
+   },
+   {
+    "id": "RN419616PP135787497",
+    "name": "Onion Dosa",
+    "price": 92.65,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ux6w5oa4_item_RN419616PP135787497_20260219145419.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-e334bcf469.jpg"
+   },
+   {
+    "id": "RN419616PP135787493",
+    "name": "Butter Masala Dosa",
+    "price": 112.2,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ux6w5oa4_item_RN419616PP135787493_20260219145418.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-abe5a76c1e.jpg"
+   }
+  ]
+ },
+ "RN132690": {
+  "name": "Namaste",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN132690PP1294669828",
+    "name": "Onion Dosa",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/q10wxu8d_item_RN132690PP1294669828_20260323192828.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-ee06b0181b.jpg"
+   },
+   {
+    "id": "RN132690PP1294858096",
+    "name": "2 Idli + 1 Masala Dosa",
+    "price": 99,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/q10wxu8d_item_RN132690PP1294858096_20260323192824.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-f544b48063.jpg"
+   },
+   {
+    "id": "RN132690PP1294672406",
+    "name": "Ghee Pudi Masala Dosa",
+    "price": 119,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/q10wxu8d_item_RN132690PP1294672406_20260323192826.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-3d6bdaa5de.jpg"
+   },
+   {
+    "id": "RN132690PP1294669380",
+    "name": "Masala Dosa",
+    "price": 59,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/q10wxu8d_item_RN132690PP1294669380_20260323192826.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-126c61fd1a.jpg"
+   },
+   {
+    "id": "RN132690PP1294670185",
+    "name": "Plain Dosa (Served With Only Chutney)",
+    "price": 59,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/q10wxu8d_item_RN132690PP1294670185_20260323192829.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-f11478b03e.jpg"
+   },
+   {
+    "id": "RN132690PP1294669352",
+    "name": "Vada (2pc)",
+    "price": 49,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/q10wxu8d_item_RN132690PP1294669352_20260323192825.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "vada",
+    "imgLocal": "images/d-de8ec0d5a1.jpg"
+   }
+  ]
+ },
+ "RN124138": {
+  "name": "Go Native",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124138PP1260911612",
+    "name": "Spinach Neer Dosa With Gassi ( Vegan / Jain / Gluten Free )",
+    "price": 345,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/urg0s76t_item_RN124138PP1260911612_20260218111931.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "dosa",
+    "imgLocal": "images/d-0a979ab3a8.jpg"
+   },
+   {
+    "id": "RN124138PP1260911907",
+    "name": "Rajma Rice Bowl ( High Protein / Gluten Free )",
+    "price": 400,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/urg0s76t_item_RN124138PP1260911907_20260218111913.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-22b68cd21b.jpg"
+   },
+   {
+    "id": "RN124138PP1240111447",
+    "name": "Wheat Pav With Sprout Bhaji",
+    "price": 279,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/urg0s76t_item_RN124138PP1240111447_20260218111932.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "pav bhaji",
+    "imgLocal": "images/d-bcb8ba1706.jpg"
+   },
+   {
+    "id": "RN124138PP1298727690",
+    "name": "Origin Protein Dosa With Paneer Bhurji",
+    "price": 378,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/urg0s76t_item_RN124138PP1298727690_20260218111929.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-49936fb64f.jpg"
+   },
+   {
+    "id": "RN124138PP1264672743",
+    "name": "Go Native Guntur Idli ( Jain / Gluten Free )",
+    "price": 221,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/urg0s76t_item_RN124138PP1264672743_20260218111932.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "idli",
+    "imgLocal": "images/d-ddc4ca3a9d.jpg"
+   },
+   {
+    "id": "RN124138PP1282270024",
+    "name": "Corn Tikki Pizza ( Jain )",
+    "price": 486,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/urg0s76t_item_RN124138PP1282270024_20260218111928.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pizza",
+    "imgLocal": "images/d-b69d3ba9de.jpg"
+   }
+  ]
+ },
+ "RN123397": {
+  "name": "1966 The Mumbai Cafe",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123397PP1279145199",
+    "name": "Cheese Pav Bhaji",
+    "price": 180,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/pjurwahkcx_item_RN123397PP1279145199_20260323175529.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "pav bhaji",
+    "imgLocal": "images/d-20de550f9e.jpg"
+   },
+   {
+    "id": "RN123397PP1279145198",
+    "name": "Butter Pav Bhaji",
+    "price": 150,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/pjurwahkcx_item_RN123397PP1279145198_20260323175529.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "pav bhaji",
+    "imgLocal": "images/d-220905bc6b.jpg"
+   },
+   {
+    "id": "RN123397PP1300892757",
+    "name": "Masala Dosa",
+    "price": 130,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1300892757_20260813225108.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-45ccd69ebf.jpg"
+   },
+   {
+    "id": "RN123397PP162584660",
+    "name": "Benne Podi Dosa",
+    "price": 130,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP162584660_20260813225108.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-99281347cd.jpg"
+   },
+   {
+    "id": "RN123397PP162584661",
+    "name": "Benne Plain Dosa",
+    "price": 115,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP162584661_20260813225108.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-60c1f0a04e.jpg"
+   },
+   {
+    "id": "RN123397PP1310034693",
+    "name": "Onion Masala Dosa",
+    "price": 145,
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1310034693_20260813225108.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dosa",
+    "imgLocal": "images/d-237d14fd68.jpg"
+   }
+  ]
+ },
+ "RN133654": {
+  "name": "RNR Biryani - Taste of 1953",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN133654DPSRR1420",
+    "name": "Bowl Donne Chicken 65 Boneless Biryani",
+    "price": 237,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a0356c2c154_item_RN133654DPSRR1420_20260314183824.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-29c48fc129.jpg"
+   },
+   {
+    "id": "RN133654DPSRR132",
+    "name": "Donne Chicken Kabab Biryani (Regular Packaging)",
+    "price": 315,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a0356c2c154_item_RN133654DPSRR132_20260314183833.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-545463696e.jpg"
+   },
+   {
+    "id": "RN133654DPSRR110",
+    "name": "Donne Chicken Biryani Bucket (Serves 3 to 4)",
+    "price": 923,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a0356c2c154_item_RN133654DPSRR110_20260314183835.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-e5aff7763b.jpg"
+   },
+   {
+    "id": "RN133654DPSRR1039",
+    "name": "Donne Mushroom Biryani Bucket (Serves 3 to 4)",
+    "price": 914,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a0356c2c154_item_RN133654DPSRR1039_20260314183835.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-7f0be67c3a.jpg"
+   },
+   {
+    "id": "RN133654DPSRR111",
+    "name": "Donne Mutton Biryani Bucket (Serves 3 to 4)",
+    "price": 1226,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a0356c2c154_item_RN133654DPSRR111_20260314183835.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-5ec2154351.jpg"
+   },
+   {
+    "id": "RN133654DPSRR1008",
+    "name": "Muskmelon Juice",
+    "price": 132,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a0356c2c154_item_RN133654DPSRR1008_20260314183830.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-6dcaa461f5.jpg"
+   }
+  ]
+ },
+ "RN123903": {
+  "name": "Biryani By Kilo",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123903UP119229092",
+    "name": "Chicken Lucknowi Dum Biryani [1/2 kg]",
+    "price": 279.3,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/39157_item_RN123903UP119229092_20260320165839.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-e10baa891f.jpg"
+   },
+   {
+    "id": "RN123903UP119229094",
+    "name": "Chicken Hyderabadi Dum Biryani [1/2 Kg]. Serves 1-2.",
+    "price": 279.3,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/39157_item_RN123903UP119229094_20260320165846.jpeg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-04a2e84aff.jpg"
+   },
+   {
+    "id": "RN123903UP119229088",
+    "name": "Veg Hyderabadi Dum Biryani [1/2 Kg] Serves 1-2",
+    "price": 279.3,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/39157_item_RN123903UP119229088_20260320165840.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-41d9eba0ee.jpg"
+   },
+   {
+    "id": "RN123903UP119229087",
+    "name": "Paneer Dum Biryani [1/2 Kg] Serves 1-2",
+    "price": 293.3,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/39157_item_RN123903UP119229087_20260320165840.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-ddcf8337af.jpg"
+   },
+   {
+    "id": "RN123903UP122421307",
+    "name": "Biryani Handi Aanch Box",
+    "price": 7,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/39157_item_RN123903UP122421307_20260320165840.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-68935327b5.jpg"
+   },
+   {
+    "id": "RN123903UP119229096",
+    "name": "Paneer Biryani [1/2 Kg] Serves 1-2.",
+    "price": 293.3,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/39157_item_RN123903UP119229096_20260320165846.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-e4e673c23f.jpg"
+   }
+  ]
+ },
+ "RN123710": {
+  "name": "Andhra Gunpowder",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123710UP114729818",
+    "name": "Rasam and Poriyal Rice Bowl",
+    "price": 122.2,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/37179_item_RN123710UP114729818_20260323103947.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-053a090fd7.jpg"
+   },
+   {
+    "id": "RN123710UP114729749",
+    "name": "Sambar Rice Bowl",
+    "price": 148.19,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/37179_item_RN123710UP114729749_20260323103947.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-a1016daf7b.jpg"
+   },
+   {
+    "id": "RN123710UP114729712",
+    "name": "Egg Biryani",
+    "price": 181.35,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/37179_item_RN123710UP114729712_20260323104000.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-c0dfec4f5b.jpg"
+   },
+   {
+    "id": "RN123710UP114729785",
+    "name": "Masala Moru (Buttermilk) (For 2)",
+    "price": 31.85,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/37179_item_RN123710UP114729785_20260323103955.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-143984b543.jpg"
+   },
+   {
+    "id": "RN123710UP114729798",
+    "name": "Chicken Keema Bagara Biryani",
+    "price": 246.35,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/37179_item_RN123710UP114729798_20260323104002.png",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-67b440e567.jpg"
+   },
+   {
+    "id": "RN123710UP114729716",
+    "name": "Boneless Chicken Bagara Biryani",
+    "price": 246.35,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/37179_item_RN123710UP114729716_20260323104002.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-312b3498cd.jpg"
+   }
+  ]
+ },
+ "RN133629": {
+  "name": "Mani's Dum Biryani",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN133629DPSI354",
+    "name": "Egg Biryani Half (Serves 1)",
+    "price": 189,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a03b1b0340b_item_RN133629DPSI354_20260317193825.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-15035dc41f.jpg"
+   },
+   {
+    "id": "RN133629DPSI310",
+    "name": "Chicken Biryani Value (Serves 1)",
+    "price": 149,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a03b1b0340b_item_RN133629DPSI310_20260317193821.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-24a19d3f9a.jpg"
+   },
+   {
+    "id": "RN133629DPSI315",
+    "name": "Chicken Biryani Half (Serves 1)",
+    "price": 249,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a03b1b0340b_item_RN133629DPSI315_20260317193820.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-009d1fade3.jpg"
+   },
+   {
+    "id": "RN133629DPSI515",
+    "name": "Egg Masaledar Biryani",
+    "price": 219,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a03b1b0340b_item_RN133629DPSI515_20260317193816.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-cd7999367a.jpg"
+   },
+   {
+    "id": "RN133629DPSI357",
+    "name": "Egg Biryani Regular (Serves 1)",
+    "price": 209,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a03b1b0340b_item_RN133629DPSI357_20260317193825.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-9fc3d1ba84.jpg"
+   },
+   {
+    "id": "RN133629DPSI387",
+    "name": "Veg Biryani Half (Serves 1)",
+    "price": 219,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69a03b1b0340b_item_RN133629DPSI387_20260317193828.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-3ce02fb651.jpg"
+   }
+  ]
+ },
+ "RN129447": {
+  "name": "Empire Restaurant - Since 1966",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN129447RW654d1f0fd32767f522e3421a",
+    "name": "Biryani Rice (Non Veg)",
+    "price": 128,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e8a04c937a9e5f8fde12dd4b0a5e8621a5d9ecab9da3121f4d74819d27e68aef8f85b5352380e3db4f08217a2ad140b9_item_RN129447RW654d1f0fd32767f522e3421a_20260317131513.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-09a07dbe83.jpg"
+   },
+   {
+    "id": "RN129447RW655afdad3d846cb83193d3c0",
+    "name": "Chicken Biryani",
+    "price": 195,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e8a04c937a9e5f8fde12dd4b0a5e8621a5d9ecab9da3121f4d74819d27e68aef8f85b5352380e3db4f08217a2ad140b9_item_RN129447RW655afdad3d846cb83193d3c0_20260317131509.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "biryani",
+    "imgLocal": "images/d-ce47d3d6cd.jpg"
+   },
+   {
+    "id": "RN129447RW69b2ed8a4d5da5110100e5a1",
+    "name": "Biryani Rice, Raita & Murgh Tikka (2 Pcs)",
+    "price": 229,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e8a04c937a9e5f8fde12dd4b0a5e8621a5d9ecab9da3121f4d74819d27e68aef8f85b5352380e3db4f08217a2ad140b9_item_RN129447RW69b2ed8a4d5da5110100e5a1_20260317131517.jpeg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-782769d1d1.jpg"
+   },
+   {
+    "id": "RN129447RW654d1f10d32767f522e34229",
+    "name": "Chicken Biryani (Regular), Raita & Popcorn Kebab",
+    "price": 249,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e8a04c937a9e5f8fde12dd4b0a5e8621a5d9ecab9da3121f4d74819d27e68aef8f85b5352380e3db4f08217a2ad140b9_item_RN129447RW654d1f10d32767f522e34229_20260317131515.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-479c226d43.jpg"
+   },
+   {
+    "id": "RN129447RW66aa7ef3f419048e238e1f88",
+    "name": "Empire Special Tandoori Chicken Biryani Single",
+    "price": 375,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e8a04c937a9e5f8fde12dd4b0a5e8621a5d9ecab9da3121f4d74819d27e68aef8f85b5352380e3db4f08217a2ad140b9_item_RN129447RW66aa7ef3f419048e238e1f88_20260317131510.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-20e2604fb6.jpg"
+   },
+   {
+    "id": "RN129447RW6675b2884e57a33e2b3030b3",
+    "name": "Empire Special Chicken Tikka Biryani",
+    "price": 499,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e8a04c937a9e5f8fde12dd4b0a5e8621a5d9ecab9da3121f4d74819d27e68aef8f85b5352380e3db4f08217a2ad140b9_item_RN129447RW6675b2884e57a33e2b3030b3_20260317131510.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "biryani",
+    "imgLocal": "images/d-c87f4ff3c7.jpg"
+   }
+  ]
+ },
+ "RN129012": {
+  "name": "Easybites By Empire",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN129012RW6555b1ad328a49e64fc83921",
+    "name": "Aloo Tikki Masti Burger + Drink Combo",
+    "price": 110,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/22c978d08d617ca124194060028dc1843e4837adedc4f0f80cfe77b900a2c88cd0b7db72db10e8c4b1127085b9c60f6c_item_RN129012RW6555b1ad328a49e64fc83921_20260316144136.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "burger",
+    "imgLocal": "images/d-530f17c8c2.jpg"
+   },
+   {
+    "id": "RN129012RW6555b1aa97a50c5b6a728b82",
+    "name": "Cajun Crispy Chicken Burger",
+    "price": 159,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/22c978d08d617ca124194060028dc1843e4837adedc4f0f80cfe77b900a2c88cd0b7db72db10e8c4b1127085b9c60f6c_item_RN129012RW6555b1aa97a50c5b6a728b82_20260316144132.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "burger",
+    "imgLocal": "images/d-daffd77ab0.jpg"
+   },
+   {
+    "id": "RN129012RW6555b1ac7c405a63335d4a91",
+    "name": "Aloo Tikki Masti Burger Combo",
+    "price": 107,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/22c978d08d617ca124194060028dc1843e4837adedc4f0f80cfe77b900a2c88cd0b7db72db10e8c4b1127085b9c60f6c_item_RN129012RW6555b1ac7c405a63335d4a91_20260316144136.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "burger",
+    "imgLocal": "images/d-395a97b1e2.jpg"
+   },
+   {
+    "id": "RN129012RW677b62c44fd0ed7570a74299",
+    "name": "Tandoori Paneer Roll",
+    "price": 149,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/22c978d08d617ca124194060028dc1843e4837adedc4f0f80cfe77b900a2c88cd0b7db72db10e8c4b1127085b9c60f6c_item_RN129012RW677b62c44fd0ed7570a74299_20260316144133.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "roll",
+    "imgLocal": "images/d-ce0e6f49ca.jpg"
+   },
+   {
+    "id": "RN129012RW6555ca8773cb2b9b7e8f4956",
+    "name": "Chicken Popcorn",
+    "price": 129,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/22c978d08d617ca124194060028dc1843e4837adedc4f0f80cfe77b900a2c88cd0b7db72db10e8c4b1127085b9c60f6c_item_RN129012RW6555ca8773cb2b9b7e8f4956_20260316144131.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "chicken",
+    "imgLocal": "images/d-17a3e6e8bf.jpg"
+   },
+   {
+    "id": "RN129012RW6555d00de44a0a7f6e9355a2",
+    "name": "Peri Peri Popcorn",
+    "price": 139,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/22c978d08d617ca124194060028dc1843e4837adedc4f0f80cfe77b900a2c88cd0b7db72db10e8c4b1127085b9c60f6c_item_RN129012RW6555d00de44a0a7f6e9355a2_20260316144131.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "chicken",
+    "imgLocal": "images/d-5226650cd2.jpg"
+   }
+  ]
+ },
+ "RN124683": {
+  "name": "Good Flippin' Burgers",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124683PP1277420399",
+    "name": "The Habibi Burger",
+    "price": 265,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/bjgs14n7_item_RN124683PP1277420399_20260323141813.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "burger",
+    "imgLocal": "images/d-9f8c7392b3.jpg"
+   },
+   {
+    "id": "RN124683PP1277420397",
+    "name": "The Cheese Bomb",
+    "price": 295,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/bjgs14n7_item_RN124683PP1277420397_20260323141813.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "burger",
+    "imgLocal": "images/d-c30634396e.jpg"
+   },
+   {
+    "id": "RN124683PP1280335570",
+    "name": "Hot Potahto",
+    "price": 225,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/bjgs14n7_item_RN124683PP1280335570_20260323141813.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-0e8ec219f3.jpg"
+   },
+   {
+    "id": "RN124683PP1280335569",
+    "name": "Couch Potahto",
+    "price": 225,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/bjgs14n7_item_RN124683PP1280335569_20260323141812.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-3cc811ec67.jpg"
+   },
+   {
+    "id": "RN124683PP1277420391",
+    "name": "Peri Single Clucker",
+    "price": 245,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/bjgs14n7_item_RN124683PP1277420391_20260323141811.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-cb7908e9e3.jpg"
+   },
+   {
+    "id": "RN124683PP1277420383",
+    "name": "Cluckin' Standard",
+    "price": 245,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/bjgs14n7_item_RN124683PP1277420383_20260323141810.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-91277696ee.jpg"
+   }
+  ]
+ },
+ "RN417726": {
+  "name": "Yummy bee",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN417726PP1293571743",
+    "name": "Chicken Tikka Pizza ( No Maida, Gluten Free)",
+    "price": 549,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/atr6xh91nv5500_item_RN417726PP1293571743_20260203112419.JPG",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "pizza",
+    "imgLocal": "images/d-562031bce0.jpg"
+   },
+   {
+    "id": "RN417726PP1293571753",
+    "name": "Americano",
+    "price": 169,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/atr6xh91nv5500_item_RN417726PP1293571753_20260203112412.png",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "coffee",
+    "imgLocal": "images/d-398106f609.jpg"
+   },
+   {
+    "id": "RN417726PP1293571855",
+    "name": "Ultimate Veg Mini Burger ( No Maida Gluten Free)",
+    "price": 249,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/atr6xh91nv5500_item_RN417726PP1293571855_20260203112415.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-fab2641be5.jpg"
+   },
+   {
+    "id": "RN417726PP1293571891",
+    "name": "Grilled BBQ Chicken Burger ( No Maida Gluten Free)",
+    "price": 299,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/atr6xh91nv5500_item_RN417726PP1293571891_20260203112416.png",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-6ad3ecba19.jpg"
+   },
+   {
+    "id": "RN417726PP1293571856",
+    "name": "Smoky Lamb Burger ( No Maida Gluten Free)",
+    "price": 349,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/atr6xh91nv5500_item_RN417726PP1293571856_20260203112416.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "burger",
+    "imgLocal": "images/d-1442c3470d.jpg"
+   },
+   {
+    "id": "RN417726PP1293571741",
+    "name": "Farmhouse Pizza ( No Maida, Gluten Free)",
+    "price": 499,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/atr6xh91nv5500_item_RN417726PP1293571741_20260203112420.JPG",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pizza",
+    "imgLocal": "images/d-753ab44d51.jpg"
+   }
+  ]
+ },
+ "RN124902": {
+  "name": "Third Wave Coffee",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124902UP130241384",
+    "name": "Hot Latte",
+    "price": 209,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/173286_item_RN124902UP130241384_20260320124621.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "coffee",
+    "imgLocal": "images/d-ebc6ba48f4.jpg"
+   },
+   {
+    "id": "RN124902UP130241324",
+    "name": "Cinnamon Roll",
+    "price": 219,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/173286_item_RN124902UP130241324_20260320124629.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "roll",
+    "imgLocal": "images/d-378703b6d3.jpg"
+   },
+   {
+    "id": "RN124902UP130241295",
+    "name": "Banana Walnut Tea Cake",
+    "price": 189,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/173286_item_RN124902UP130241295_20260320124628.jpg_compressed",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "cake",
+    "imgLocal": "images/d-b0d1cf6821.jpg"
+   },
+   {
+    "id": "RN124902UP130241493",
+    "name": "Veg Bonanza Pizza",
+    "price": 299,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/173286_item_RN124902UP130241493_20260320124700.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pizza",
+    "imgLocal": "images/d-8feb875ac8.jpg"
+   },
+   {
+    "id": "RN124902UP130241492",
+    "name": "Vanilla Matcha Bubble Tea",
+    "price": 269,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/173286_item_RN124902UP130241492_20260320124724.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pizza",
+    "imgLocal": "images/d-777a3175ac.jpg"
+   },
+   {
+    "id": "RN124902UP130241478",
+    "name": "Tandoori Chicken Pizza",
+    "price": 315,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/173286_item_RN124902UP130241478_20260320124700.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "pizza",
+    "imgLocal": "images/d-a21f2ddc42.jpg"
+   }
+  ]
+ },
+ "RN129392": {
+  "name": "Suchali's Artisan Bakehouse",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN129392DP1083702",
+    "name": "Spicy Mushroom Sourdough Sandwich",
+    "price": 300,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69749d6f3bfe8_item_RN129392DP1083702_20260309163653.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-e82f60883f.jpg"
+   },
+   {
+    "id": "RN129392DP1083706",
+    "name": "Smoked Chicken Ham and Egg Sourdough Sandwich",
+    "price": 370,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69749d6f3bfe8_item_RN129392DP1083706_20260309163653.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-ef70c1ca80.jpg"
+   },
+   {
+    "id": "RN129392DP384471",
+    "name": "Paprika Grilled Chicken Sandwich",
+    "price": 390,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69749d6f3bfe8_item_RN129392DP384471_20260309163652.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-b499007508.jpg"
+   },
+   {
+    "id": "RN129392DP1340359",
+    "name": "Traditional Butter Croissant",
+    "price": 200,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69749d6f3bfe8_item_RN129392DP1340359_20260309163640.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "croissant",
+    "imgLocal": "images/d-c402bbb521.jpg"
+   },
+   {
+    "id": "RN129392DP1340353",
+    "name": "Pain Au Chocolat",
+    "price": 250,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69749d6f3bfe8_item_RN129392DP1340353_20260309163639.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "croissant",
+    "imgLocal": "images/d-c5d814e676.jpg"
+   },
+   {
+    "id": "RN129392DP1340330",
+    "name": "Chocolate & Salted Caramel Croissant",
+    "price": 260,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_69749d6f3bfe8_item_RN129392DP1340330_20260309163639.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "croissant",
+    "imgLocal": "images/d-9c47bb07ae.jpg"
+   }
+  ]
+ },
+ "RN421168": {
+  "name": "The Bangalore Creamery",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN421168PP1274105299",
+    "name": "Coffee Ice Cream.",
+    "price": 75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN421168PP1274105299_20260323100444.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-dbf3fef3d8.jpg"
+   },
+   {
+    "id": "RN421168PP1256521733",
+    "name": "Oreo Cold Coffee",
+    "price": 200,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh889_item_RN421168PP1256521733_20260306112619.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-c3b63a9a60.jpg"
+   },
+   {
+    "id": "RN421168PP1256521724",
+    "name": "Chocolate Cold Coffee",
+    "price": 190,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh889_item_RN421168PP1256521724_20260306112619.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-68f01acac7.jpg"
+   },
+   {
+    "id": "RN421168PP1256521747",
+    "name": "Irish Coffee Cupcake",
+    "price": 65,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh889_item_RN421168PP1256521747_20260306112630.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-4e6ae37e36.jpg"
+   },
+   {
+    "id": "RN421168PP1256521686",
+    "name": "Coffee Caramel Smoothie",
+    "price": 180,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh889_item_RN421168PP1256521686_20260306112625.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-ebba193259.jpg"
+   },
+   {
+    "id": "RN421168PP1256521732",
+    "name": "Classic Cold Coffee",
+    "price": 180,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh889_item_RN421168PP1256521732_20260306112620.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-6c930a18c5.jpg"
+   }
+  ]
+ },
+ "RN421165": {
+  "name": "ShakeShack",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN421165PP1274105353",
+    "name": "Oreo Cold Coffee.",
+    "price": 200,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh260_item_RN421165PP1274105353_20260306112850.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-348cf39e0f.jpg"
+   },
+   {
+    "id": "RN421165PP1256521642",
+    "name": "Chocolate Cold Coffee",
+    "price": 190,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh260_item_RN421165PP1256521642_20260306112839.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-2dc11dbdbf.jpg"
+   },
+   {
+    "id": "RN421165PP1256521643",
+    "name": "Classic Cold Coffee",
+    "price": 180,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh260_item_RN421165PP1256521643_20260306112839.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-5c8bad09bb.jpg"
+   },
+   {
+    "id": "RN421165PP1256521666",
+    "name": "Irish Coffee Cupcake",
+    "price": 65,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh260_item_RN421165PP1256521666_20260306112848.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-d25869859e.jpg"
+   },
+   {
+    "id": "RN421165PP1256521644",
+    "name": "Coffee Caramel Smoothie",
+    "price": 180,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh260_item_RN421165PP1256521644_20260306112844.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-34712cf50a.jpg"
+   },
+   {
+    "id": "RN421165PP1301396170",
+    "name": "Carrot Cake Slice",
+    "price": 90,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/1avecngh260_item_RN421165PP1301396170_20260306112837.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "cake",
+    "imgLocal": "images/d-933929d41b.jpg"
+   }
+  ]
+ },
+ "RN124505": {
+  "name": "Bakingo",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124505UP122058532",
+    "name": "Filter Coffee Mousse",
+    "price": 119.25,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/26936_item_RN124505UP122058532_20260324130820.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-99162e4d72.jpg"
+   },
+   {
+    "id": "RN124505UP122058271",
+    "name": "Coffee Cup Cake",
+    "price": 66.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/26936_item_RN124505UP122058271_20260324130822.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-c187d90f05.jpg"
+   },
+   {
+    "id": "RN124505UP122058269",
+    "name": "Coffee Cake",
+    "price": 396.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/26936_item_RN124505UP122058269_20260324130823.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-72c6d1a1f4.jpg"
+   },
+   {
+    "id": "RN124505UP122058453",
+    "name": "Coffee Opera Cake (500 gm)",
+    "price": 636.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/26936_item_RN124505UP122058453_20260324130813.jpg",
+    "veg": "egg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-b87028bff3.jpg"
+   },
+   {
+    "id": "RN124505UP122058675",
+    "name": "Pista Cookies (150 gm)",
+    "price": 213.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/26936_item_RN124505UP122058675_20260324130816.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-53cb748e50.jpg"
+   },
+   {
+    "id": "RN124505UP122058792",
+    "name": "Assorted Cup Cakes - Pack of 4",
+    "price": 186.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/26936_item_RN124505UP122058792_20260324130822.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dessert",
+    "imgLocal": "images/d-4030b01cbb.jpg"
+   }
+  ]
+ },
+ "RN128242": {
+  "name": "Subway",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN128242DP930023839",
+    "name": "Veg Shammi Sandwich",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697a0459e1553_item_RN128242DP930023839_20260309073912.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-7d83a68a2c.jpg"
+   },
+   {
+    "id": "RN128242DP930023850",
+    "name": "Chicken Slice Sandwich",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697a0459e1553_item_RN128242DP930023850_20260309073912.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-dded01a9cc.jpg"
+   },
+   {
+    "id": "RN128242DP930023837",
+    "name": "Corn & Peas Sandwich",
+    "price": 169,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697a0459e1553_item_RN128242DP930023837_20260309073912.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-86905f4fd1.jpg"
+   },
+   {
+    "id": "RN128242DP233001603",
+    "name": "Americano",
+    "price": 49,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697a0459e1553_item_RN128242DP233001603_20260309073914.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-f899ed7223.jpg"
+   },
+   {
+    "id": "RN128242DP233000723",
+    "name": "Cappuccino",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697a0459e1553_item_RN128242DP233000723_20260309073914.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-03192499d6.jpg"
+   },
+   {
+    "id": "RN128242DP123001275",
+    "name": "Cheesy Potato Delight Sandwich 15cm",
+    "price": 169,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697a0459e1553_item_RN128242DP123001275_20260309073916.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-69d737538b.jpg"
+   }
+  ]
+ },
+ "RN123844": {
+  "name": "Polar Bear Ice Cream Sundaes",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123844UP115042511",
+    "name": "Coffee Brazilia Ice Cream",
+    "price": 114.45,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/31403_item_RN123844UP115042511_20260209120902.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-49869a20fc.jpg"
+   },
+   {
+    "id": "RN123844UP115042541",
+    "name": "Biscoff Coffee Shot",
+    "price": 229.95,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/31403_item_RN123844UP115042541_20260209120857.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-e297028937.jpg"
+   },
+   {
+    "id": "RN123844UP115042500",
+    "name": "Cold Coffee Ice Cream Shake",
+    "price": 240.45,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/31403_item_RN123844UP115042500_20260209120901.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-0f21149434.jpg"
+   },
+   {
+    "id": "RN123844UP115042545",
+    "name": "Toffee",
+    "price": 124.95,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/31403_item_RN123844UP115042545_20260209120902.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-d9cf175ee7.jpg"
+   },
+   {
+    "id": "RN123844UP115042505",
+    "name": "Roasted Veggies",
+    "price": 135.44,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/31403_item_RN123844UP115042505_20260209120903.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-cf06dd7614.jpg"
+   },
+   {
+    "id": "RN123844UP115042506",
+    "name": "Peri Peri Paneer Sandwich",
+    "price": 145.94,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/31403_item_RN123844UP115042506_20260209120903.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-5454b97a60.jpg"
+   }
+  ]
+ },
+ "RN125340": {
+  "name": "Mumbai Pav Co",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN125340DPVP01",
+    "name": "Original Mumbai Vada Pav with Chura",
+    "price": 95,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_691ad1348f195_item_RN125340DPVP01_20260321162441.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "vada",
+    "imgLocal": "images/d-5e9cb56c9a.jpg"
+   },
+   {
+    "id": "RN125340DPED03",
+    "name": "OG Vada Pav with Chura + Bhajiya Pav",
+    "price": 169,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_691ad1348f195_item_RN125340DPED03_20260321162444.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "vada",
+    "imgLocal": "images/d-578ac8b79e.jpg"
+   },
+   {
+    "id": "RN125340DPKL07",
+    "name": "Iced Filter Coffee",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_691ad1348f195_item_RN125340DPKL07_20260321162447.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-badf79b7b8.jpg"
+   },
+   {
+    "id": "RN125340DPSW02",
+    "name": "Veg Cheese Grilled Sandwich",
+    "price": 259,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_691ad1348f195_item_RN125340DPSW02_20260321162445.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-6dfca2d277.jpg"
+   },
+   {
+    "id": "RN125340DPED05",
+    "name": "Veg Cheese Grilled Sandwich + Masala Shikanji Kooler",
+    "price": 309,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_691ad1348f195_item_RN125340DPED05_20260321162445.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-ce06527a89.jpg"
+   },
+   {
+    "id": "RN125340DPVC04",
+    "name": "OG Vada Pav with Chura (2 pcs) + Veg Cheese Grilled Sandwich",
+    "price": 405,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_691ad1348f195_item_RN125340DPVC04_20260321162442.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-283019ef5a.jpg"
+   }
+  ]
+ },
+ "RN125144": {
+  "name": "NIC Ice Cream",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN125144MTi24020",
+    "name": "Coffee Walnut Ice Cream 100ml",
+    "price": 56.66,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/nicnaturalhub50_50_item_RN125144MTi24020_20260316161843.png",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "coffee",
+    "imgLocal": "images/d-60478c26b1.jpg"
+   },
+   {
+    "id": "RN125144MTi20",
+    "name": "Chocochips Ice Cream 500ml",
+    "price": 219.99,
+    "img": "http://storage.googleapis.com/pd-onl-rtn-media/menu-images/nicnaturalhub50_50_item_RN125144MTi20_20260316162108.png",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "ice cream",
+    "imgLocal": "images/d-4f97f23923.jpg"
+   },
+   {
+    "id": "RN125144MTi16",
+    "name": "Tender Coconut Ice Cream 100ml",
+    "price": 56.66,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/nicnaturalhub50_50_item_RN125144MTi16_20260316161845.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "ice cream",
+    "imgLocal": "images/d-a36d8b278d.jpg"
+   },
+   {
+    "id": "RN125144MTi24021",
+    "name": "Coffee Walnut Ice Cream 500ml",
+    "price": 219.99,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/nicnaturalhub50_50_item_RN125144MTi24021_20260316162048.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-4e1585253f.jpg"
+   },
+   {
+    "id": "RN125144MTi26",
+    "name": "Kesar Pista Ice Cream 500ml",
+    "price": 219.99,
+    "img": "http://storage.googleapis.com/pd-onl-rtn-media/menu-images/nicnaturalhub50_50_item_RN125144MTi26_20260316162101.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-534bae6d01.jpg"
+   },
+   {
+    "id": "RN125144MTi3522",
+    "name": "Strawberry Ice Cream 500ml",
+    "price": 219.99,
+    "img": "http://storage.googleapis.com/pd-onl-rtn-media/menu-images/nicnaturalhub50_50_item_RN125144MTi3522_20260316162050.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "dessert",
+    "imgLocal": "images/d-fc993c2f96.jpg"
+   }
+  ]
+ },
+ "RN124208": {
+  "name": "Brewtroots",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124208PP1291038474",
+    "name": "Caprese Sandwich",
+    "price": 319,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/7rjfuxo6ba_item_RN124208PP1291038474_20260307105845.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "sandwich",
+    "imgLocal": "images/d-60e7618ae6.jpg"
+   },
+   {
+    "id": "RN124208PP1291038477",
+    "name": "Mexican Bowl",
+    "price": 345,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/7rjfuxo6ba_item_RN124208PP1291038477_20260307105843.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-6f33d354d8.jpg"
+   },
+   {
+    "id": "RN124208PP1291038445",
+    "name": "Americano",
+    "price": 161,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/7rjfuxo6ba_item_RN124208PP1291038445_20260307105839.webp",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-1ab146d50b.jpg"
+   },
+   {
+    "id": "RN124208PP1291038447",
+    "name": "Flat White",
+    "price": 197.23,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/7rjfuxo6ba_item_RN124208PP1291038447_20260307105838.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "coffee",
+    "imgLocal": "images/d-abf149f5be.jpg"
+   },
+   {
+    "id": "RN124208PP1291038475",
+    "name": "Grilled Vegetables In Honey Mustard Sandwich",
+    "price": 319,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/7rjfuxo6ba_item_RN124208PP1291038475_20260307105845.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-fe6c61b568.jpg"
+   },
+   {
+    "id": "RN124208PP1291038476",
+    "name": "Mushroom & Cheese Sandwich",
+    "price": 340,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/7rjfuxo6ba_item_RN124208PP1291038476_20260307105845.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-c8517d25d7.jpg"
+   }
+  ]
+ },
+ "RN124051": {
+  "name": "Salad Days",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124051PP1274509856",
+    "name": "Chicken Pesto Pasta Salad",
+    "price": 319,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/c07ps5qg_item_RN124051PP1274509856_20260323173951.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "pasta",
+    "imgLocal": "images/d-fb85c850a8.jpg"
+   },
+   {
+    "id": "RN124051PP1274509862",
+    "name": "Roasted Chicken Salad",
+    "price": 319,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/c07ps5qg_item_RN124051PP1274509862_20260323173951.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "salad",
+    "imgLocal": "images/d-71b2f276f6.jpg"
+   },
+   {
+    "id": "RN124051PP1283649539",
+    "name": "Herb Pulled Chicken Bowl",
+    "price": 329,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/c07ps5qg_item_RN124051PP1283649539_20260323173959.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-0c9d0c7ec4.jpg"
+   },
+   {
+    "id": "RN124051PP1279821162",
+    "name": "Chicken BBQ Sandwich",
+    "price": 316.94,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/c07ps5qg_item_RN124051PP1279821162_20260323173957.jpg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-3af08a1342.jpg"
+   },
+   {
+    "id": "RN124051PP1274509895",
+    "name": "Mushroom & Cottage Cheese Sandwich",
+    "price": 316.94,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/c07ps5qg_item_RN124051PP1274509895_20260323173956.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-a2f31bccd9.jpg"
+   },
+   {
+    "id": "RN124051PP1274509896",
+    "name": "Broccoli, Corn & Basil Pesto Sandwich",
+    "price": 316.94,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/c07ps5qg_item_RN124051PP1274509896_20260323173956.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "sandwich",
+    "imgLocal": "images/d-a1ba2623fa.jpg"
+   }
+  ]
+ },
+ "RN124060": {
+  "name": "Beijing Bites",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124060PP1234576251",
+    "name": "Hunan Chicken",
+    "price": 261.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/qtifzrwc_item_RN124060PP1234576251_20260309120520.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "chicken",
+    "imgLocal": "images/d-431b8f21b1.jpg"
+   },
+   {
+    "id": "RN124060PP1234576105",
+    "name": "Chicken Fried Rice",
+    "price": 186.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/qtifzrwc_item_RN124060PP1234576105_20260309120514.JPG",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "fried rice",
+    "imgLocal": "images/d-a6eb9b5f72.jpg"
+   },
+   {
+    "id": "RN124060PP1234576104",
+    "name": "Egg Fried Rice",
+    "price": 186.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/qtifzrwc_item_RN124060PP1234576104_20260309120514.JPG",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "fried rice",
+    "imgLocal": "images/d-759683b2c9.jpg"
+   },
+   {
+    "id": "RN124060PP1234576115",
+    "name": "Mixed Fried Rice",
+    "price": 201.75,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/qtifzrwc_item_RN124060PP1234576115_20260309120511.JPG",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "fried rice",
+    "imgLocal": "images/d-5e9593973c.jpg"
+   },
+   {
+    "id": "RN124060PP1234576108",
+    "name": "Chicken Schezwan Fried Rice",
+    "price": 194.25,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/qtifzrwc_item_RN124060PP1234576108_20260309120513.JPG",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "fried rice",
+    "imgLocal": "images/d-4bb7bcca66.jpg"
+   },
+   {
+    "id": "RN124060PP1272825794",
+    "name": "Veg Fried Momos",
+    "price": 224.25,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/qtifzrwc_item_RN124060PP1272825794_20260309120452.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "momos",
+    "imgLocal": "images/d-d1ea8654c9.jpg"
+   }
+  ]
+ },
+ "RN128194": {
+  "name": "Beanlore Coffee Roasters",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN128194PP1299728454",
+    "name": "Mixed Berry Smoothie Bowl",
+    "price": 350,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/b5xs8nzk_item_RN128194PP1299728454_20260317135513.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "smoothie",
+    "imgLocal": "images/d-19cb69f60e.jpg"
+   },
+   {
+    "id": "RN128194PP1299728550",
+    "name": "Spaghetti Aop With Fresh Mozzarella",
+    "price": 295,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/b5xs8nzk_item_RN128194PP1299728550_20260317135522.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-26c6007c83.jpg"
+   },
+   {
+    "id": "RN128194PP1299728435",
+    "name": "Arrabbiata Penne Pasta",
+    "price": 300,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/b5xs8nzk_item_RN128194PP1299728435_20260317135521.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-92a1c6bd70.jpg"
+   },
+   {
+    "id": "RN128194PP1299728498",
+    "name": "Pink Sauce Penne Pasta",
+    "price": 295,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/b5xs8nzk_item_RN128194PP1299728498_20260317135522.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-eb516da54c.jpg"
+   },
+   {
+    "id": "RN128194PP1299728432",
+    "name": "Alfredo Penne Pasta",
+    "price": 300,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/b5xs8nzk_item_RN128194PP1299728432_20260317135521.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-9e3910728b.jpg"
+   },
+   {
+    "id": "RN128194PP1299728613",
+    "name": "Hibiscus Mint Tea",
+    "price": 195,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/b5xs8nzk_item_RN128194PP1299728613_20260317135540.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "tea",
+    "imgLocal": "images/d-97b431d598.jpg"
+   }
+  ]
+ },
+ "RN123689": {
+  "name": "Katha Kavana",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123689PP1280783815",
+    "name": "Mac & Cheese",
+    "price": 301,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN123689PP1280783815_20260202161025.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-20a498cc67.jpg"
+   },
+   {
+    "id": "RN123689PP1279922129",
+    "name": "Aglio E Olio",
+    "price": 417,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN123689PP1279922129_20260202160848.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-44a698ea5d.jpg"
+   },
+   {
+    "id": "RN123689PP1278850058",
+    "name": "Pesto Pasta",
+    "price": 446,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/fallback-images/fallback_imagepasta%202_1762258560499.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-fd165f8a91.jpg"
+   },
+   {
+    "id": "RN123689PP1278850101",
+    "name": "Pink Pasta",
+    "price": 446,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e7c4v38qh2_item_RN123689PP1278850101_20251009181500.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-f77665e50a.jpg"
+   },
+   {
+    "id": "RN123689PP1279857594",
+    "name": "Ala Funghi",
+    "price": 446,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/e7c4v38qh2_item_RN123689PP1279857594_20251009181500.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-c7e7a44295.jpg"
+   },
+   {
+    "id": "RN123689PP1278850068",
+    "name": "Alfredo Pasta",
+    "price": 417,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/fallback-images/fallback_imagepasta%201_1762258560497.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "pasta",
+    "imgLocal": "images/d-cb3f8cd50a.jpg"
+   }
+  ]
+ },
+ "RN123463": {
+  "name": "Maa Di Hatti",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123463PP131475309",
+    "name": "Egg Thali",
+    "price": 150,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/xn763hzf_item_RN123463PP131475309_20260321142521.jpeg",
+    "veg": "egg",
+    "tags": [],
+    "dish": "thali",
+    "imgLocal": "images/d-6f34141096.jpg"
+   },
+   {
+    "id": "RN123463PP131475308",
+    "name": "Punjabi Egg Thali",
+    "price": 170,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/xn763hzf_item_RN123463PP131475308_20260321142520.jpeg",
+    "veg": "egg",
+    "tags": [],
+    "dish": "thali",
+    "imgLocal": "images/d-083d4d443e.jpg"
+   },
+   {
+    "id": "RN123463PP131475301",
+    "name": "Punjabi Thali",
+    "price": 180,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/xn763hzf_item_RN123463PP131475301_20260321142519.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "thali",
+    "imgLocal": "images/d-4e04767bc5.jpg"
+   },
+   {
+    "id": "RN123463PP131475303",
+    "name": "Veg Thali",
+    "price": 150,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/xn763hzf_item_RN123463PP131475303_20260321142520.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "thali",
+    "imgLocal": "images/d-807cea6b1c.jpg"
+   },
+   {
+    "id": "RN123463PP131475305",
+    "name": "Rice Thali",
+    "price": 189,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/xn763hzf_item_RN123463PP131475305_20260321142520.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "thali",
+    "imgLocal": "images/d-c0eb08c015.jpg"
+   },
+   {
+    "id": "RN123463PP131475302",
+    "name": "Paneer Thali",
+    "price": 170,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/xn763hzf_item_RN123463PP131475302_20260321142520.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "thali",
+    "imgLocal": "images/d-ac03105b69.jpg"
+   }
+  ]
+ },
+ "RN125920": {
+  "name": "Poha On Wheels",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN125920PP1293366064",
+    "name": "Plain Poha",
+    "price": 36,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/fw8kdhozpu_item_RN125920PP1293366064_20260213130749.jpeg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "poha",
+    "imgLocal": "images/d-1864330d88.jpg"
+   },
+   {
+    "id": "RN125920PP1293366061",
+    "name": "Indori Poha",
+    "price": 48,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/fw8kdhozpu_item_RN125920PP1293366061_20260213130748.jpeg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "poha",
+    "imgLocal": "images/d-931ba758fe.jpg"
+   },
+   {
+    "id": "RN125920PP1293366062",
+    "name": "Jain Poha",
+    "price": 48,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/fw8kdhozpu_item_RN125920PP1293366062_20260213130748.jpeg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "poha",
+    "imgLocal": "images/d-729b246866.jpg"
+   },
+   {
+    "id": "RN125920PP1293366067",
+    "name": "Kids Poha",
+    "price": 48,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/fw8kdhozpu_item_RN125920PP1293366067_20260213130748.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-5753b2ef74.jpg"
+   },
+   {
+    "id": "RN125920PP1293366066",
+    "name": "Cheese Poha",
+    "price": 60,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/fw8kdhozpu_item_RN125920PP1293366066_20260213130747.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-291ce8c414.jpg"
+   },
+   {
+    "id": "RN125920PP1293533587",
+    "name": "Indori Poha Special",
+    "price": 48,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/fw8kdhozpu_item_RN125920PP1293533587_20260213130753.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-c8e4d6e255.jpg"
+   }
+  ]
+ },
+ "RN129848": {
+  "name": "Samosa Party",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN129848UP115016388",
+    "name": "Spicy Poha",
+    "price": 129,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/121107_item_RN129848UP115016388_20260316185247.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "poha",
+    "imgLocal": "images/d-958251477e.jpg"
+   },
+   {
+    "id": "RN129848UP115016318",
+    "name": "Indori Poha",
+    "price": 129,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/121107_item_RN129848UP115016318_20260316185247.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-d805ddd2cc.jpg"
+   },
+   {
+    "id": "RN129848UP122792044",
+    "name": "Spicy Poha and Ginger Chai Combo",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/121107_item_RN129848UP122792044_20260316185234.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-0b68f1c288.jpg"
+   },
+   {
+    "id": "RN129848UP115016391",
+    "name": "Khatta Meetha Poha",
+    "price": 129,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/121107_item_RN129848UP115016391_20260316185247.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-7c283e1950.jpg"
+   },
+   {
+    "id": "RN129848UP115016390",
+    "name": "Tomato Poha",
+    "price": 129,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/121107_item_RN129848UP115016390_20260316185247.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-ab54ba1cac.jpg"
+   },
+   {
+    "id": "RN129848UP122784646",
+    "name": "Indori Poha and Ginger Chai Combo",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/121107_item_RN129848UP122784646_20260316185233.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "poha",
+    "imgLocal": "images/d-3c8ce03c03.jpg"
+   }
+  ]
+ },
+ "RN132528": {
+  "name": "Frozen Bottle - Milkshakes, Desserts And Ice Cream",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN132528DPFB387",
+    "name": "Fresh Strawberry Bubble Tea",
+    "price": 319,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697cd9897e45b_item_RN132528DPFB387_20260323145415.png",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "tea",
+    "imgLocal": "images/d-ab002824e7.jpg"
+   },
+   {
+    "id": "RN132528DPFB79",
+    "name": "Choco Hazelnut Bubble tea",
+    "price": 309,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697cd9897e45b_item_RN132528DPFB79_20260323145415.jpg",
+    "veg": "veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "tea",
+    "imgLocal": "images/d-4a838f6945.jpg"
+   },
+   {
+    "id": "RN132528DPFB81",
+    "name": "Mocha Latte Bubble Tea",
+    "price": 309,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697cd9897e45b_item_RN132528DPFB81_20260323145415.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "tea",
+    "imgLocal": "images/d-4a944dfda1.jpg"
+   },
+   {
+    "id": "RN132528DPFB400",
+    "name": "Taro Bubble Tea",
+    "price": 309,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697cd9897e45b_item_RN132528DPFB400_20260323145416.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "tea",
+    "imgLocal": "images/d-06b2bc8f45.jpg"
+   },
+   {
+    "id": "RN132528DPFB351",
+    "name": "Rich Chocolate Bubble Tea",
+    "price": 309,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697cd9897e45b_item_RN132528DPFB351_20260323145416.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "tea",
+    "imgLocal": "images/d-4c603c13bb.jpg"
+   },
+   {
+    "id": "RN132528DPFB275",
+    "name": "Thai Milk Bubble Tea",
+    "price": 309,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/ownly_697cd9897e45b_item_RN132528DPFB275_20260323145416.png",
+    "veg": "veg",
+    "tags": [],
+    "dish": "tea",
+    "imgLocal": "images/d-c5ae454039.jpg"
+   }
+  ]
+ },
+ "RN415025": {
+  "name": "Break the fast",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN415025_44434",
+    "name": "Muskmelon Juice",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN415025_44434_20260214104508.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-57ffbb2879.jpg"
+   },
+   {
+    "id": "RN415025_14809",
+    "name": "Mango Juice (Seasonal)",
+    "price": 99,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN415025_14809_20260214104229.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-f4f759dad3.jpg"
+   },
+   {
+    "id": "RN415025_62439",
+    "name": "Litchi Juice",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN415025_62439_20260214104103.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-86532641a6.jpg"
+   },
+   {
+    "id": "RN415025_28881",
+    "name": "Cold Pressed Detox Juice",
+    "price": 110,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN415025_28881_20260214104206.webp",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-e7f39ed800.jpg"
+   },
+   {
+    "id": "RN415025_40673",
+    "name": "Cold Pressed Watermelon Juice",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN415025_40673_20260214104526.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-ff93c2201a.jpg"
+   },
+   {
+    "id": "RN415025_75495",
+    "name": "Mosambi Juice",
+    "price": 79,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/_item_RN415025_75495_20260214104404.webp",
+    "veg": "veg",
+    "tags": [],
+    "dish": "juice",
+    "imgLocal": "images/d-01044e1432.jpg"
+   }
+  ]
+ },
+ "RN123571": {
+  "name": "Dabba & Co",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN123571UPitm_594015_5645827",
+    "name": "Pindi Chole Bowl",
+    "price": 179,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594015_5645827_20260127223543.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-fcffdf1fe8.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594012_5645787",
+    "name": "Sabudana Khichdi ",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594012_5645787_20260127223528.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-853abcb6d3.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594015_5645829",
+    "name": "Chicken Kheema Bowl",
+    "price": 219,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594015_5645829_20260127223543.jpeg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-5c8704683d.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594017_6073061",
+    "name": "Dal Khichdi",
+    "price": 169,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594017_6073061_20260127223527.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-faa94fbbd0.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594017_6073063",
+    "name": "Chicken Kheema Khichdi",
+    "price": 219,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594017_6073063_20260127223527.jpeg",
+    "veg": "non-veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-41728e3cc5.jpg"
+   },
+   {
+    "id": "RN123571UPitm_594015_5645826",
+    "name": "Paneer Makhmali Bowl",
+    "price": 359,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/148385_item_RN123571UPitm_594015_5645826_20260127223542.jpeg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-87fa100ba9.jpg"
+   }
+  ]
+ },
+ "RN124085": {
+  "name": "California Burrito",
+  "otherApps": "Other Apps: ₹259-₹269",
+  "dishes": [
+   {
+    "id": "RN124085UP120094549",
+    "name": "Crispy Peri Peri Chicken Rice Bowl (Mini)",
+    "price": 239,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/163569_item_RN124085UP120094549_20260320162215.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-af031bca27.jpg"
+   },
+   {
+    "id": "RN124085UP120094559",
+    "name": "Grilled Barbeque Chicken Rice Bowl (Mini)",
+    "price": 239,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/163569_item_RN124085UP120094559_20260320162215.jpg",
+    "veg": "non-veg",
+    "tags": [
+     "Bestseller"
+    ],
+    "dish": "bowl",
+    "imgLocal": "images/d-453b05c646.jpg"
+   },
+   {
+    "id": "RN124085UP120094635",
+    "name": "Guacamole and Veggie Rice Bowl (Mini)",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/163569_item_RN124085UP120094635_20260320162217.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-a09e99c0d3.jpg"
+   },
+   {
+    "id": "RN124085UP120094583",
+    "name": "Peri Peri Potato Rice Bowl (Mini)",
+    "price": 199,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/163569_item_RN124085UP120094583_20260320162216.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-b1f774e926.jpg"
+   },
+   {
+    "id": "RN124085UP120094542",
+    "name": "Crispy Mushroom Rice Bowl (Mini)",
+    "price": 229,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/163569_item_RN124085UP120094542_20260320162216.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-62fd298ff4.jpg"
+   },
+   {
+    "id": "RN124085UP120094572",
+    "name": "Mexican Paneer Rice Bowl (Mini)",
+    "price": 239,
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/menu-images/163569_item_RN124085UP120094572_20260320162216.jpg",
+    "veg": "veg",
+    "tags": [],
+    "dish": "bowl",
+    "imgLocal": "images/d-64dbc72883.jpg"
+   }
+  ]
+ }
+}

@@ -1,0 +1,2224 @@
+{
+ "capturedAt": "2026-12-22",
+ "area": "Koramangala, Bengaluru",
+ "collections": [
+  {
+   "id": "6b057caae63e9fd3c4f7315a",
+   "label": "top_brands",
+   "img": "https://rtn-media.storage.googleapis.com/curated-list/curated-listtbuPYC_topbrands.png",
+   "imgLocal": "images/9cab3e9841c1.png"
+  },
+  {
+   "id": "6b057d1b447d2df62251aa4a",
+   "label": "20%_lower_prices",
+   "img": "https://rtn-media.storage.googleapis.com/curated-list/curated-listtbuPYC_20%25.png",
+   "imgLocal": "images/b72ac7d7ee15.png"
+  },
+  {
+   "id": "6b057a83684e5f501d7c90e6",
+   "label": "new_on_ownly",
+   "img": "https://rtn-media.storage.googleapis.com/curated-list/curated-listtbuPYC_newonownly.png",
+   "imgLocal": "images/f04f83b96242.png"
+  },
+  {
+   "id": "6b05752d198d9b08324a9eda",
+   "label": "healthy_options",
+   "img": "https://rtn-media.storage.googleapis.com/curated-list/curated-listtbuPYC_healthyoptions.png",
+   "imgLocal": "images/6827c63a2b67.png"
+  },
+  {
+   "id": "6b0578fc447d2df62251aa49",
+   "label": "hidden_gems",
+   "img": "https://rtn-media.storage.googleapis.com/curated-list/curated-listtbuPYC_hiddengems.png",
+   "imgLocal": "images/92743800a896.png"
+  }
+ ],
+ "bestsellers": {
+  "title": "Bestsellers under ₹149",
+  "titleImg": "https://rtn-media.storage.googleapis.com/curated-list/curated-listbestseller_149homepage.png",
+  "items": [
+   {
+    "id": "RN123397PP1300892757",
+    "name": "Masala Dosa",
+    "restaurant": "1966 The Mumbai Cafe",
+    "price": 130,
+    "desc": "Thin, crispy, and savory dosa (crepe) made from fermented rice and lentil batter, stuffed with a savory potato curry (aloo masala). Served with delicious coconut chutney and flavourful sambhar.",
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1300892757_20260813225108.png",
+    "eta": 43,
+    "km": 4.79,
+    "area": "BTM",
+    "veg": "veg",
+    "imgLocal": "images/45ccd69ebf40.jpg"
+   },
+   {
+    "id": "RN123397PP1310034693",
+    "name": "Onion Masala Dosa",
+    "restaurant": "1966 The Mumbai Cafe",
+    "price": 145,
+    "desc": "Crispy golden dosa stuffed with flavorful potato masala and topped with finely chopped onions, served with fresh coconut chutney and aromatic sambar.",
+    "img": "https://rtn-media.storage.googleapis.com/pjurwahkcx_item_RN123397PP1310034693_20260813225108.png",
+    "eta": 43,
+    "km": 4.79,
+    "area": "BTM",
+    "veg": "veg",
+    "imgLocal": "images/237d14fd6829.jpg"
+   },
+   {
+    "id": "RN129412RN129412_RN129412LT9001642",
+    "name": "BK Veggie Triple Cheese Burger.",
+    "restaurant": "Burger King",
+    "price": 139,
+    "desc": "Molten Cheese Lava patty dunked in a bold spicy garlic sauce and packed into a premium black glazed brioche bun for a flavour-packed Doomsday experience",
+    "img": "https://rtn-media.storage.googleapis.com/RN129438RN129438_RN129438LT9001642.jpg",
+    "eta": 45,
+    "km": 6.73,
+    "area": "Jaya Nagar",
+    "veg": "veg",
+    "imgLocal": "images/3bfd758994f7.jpg"
+   },
+   {
+    "id": "RN129412RN129412_RN129412LT9001302",
+    "name": "Crispy Veg Double Patty Burger with Double Cheese Slice.",
+    "restaurant": "Burger King",
+    "price": 99,
+    "desc": "Molten Cheese Lava patty dunked in a bold spicy garlic sauce and packed into a premium black glazed brioche bun for a flavour-packed Doomsday experience",
+    "img": "https://rtn-media.storage.googleapis.com/RN129438RN129438_RN129438LT9001302.jpg",
+    "eta": 45,
+    "km": 6.73,
+    "area": "Jaya Nagar",
+    "veg": "veg",
+    "imgLocal": "images/fd98799133d9.jpg"
+   },
+   {
+    "id": "RN125187RN125187_RN125187DP572",
+    "name": "Aloo Tikki Burger",
+    "restaurant": "Onesta",
+    "price": 99,
+    "desc": "In house burger bun filled with a potatoes and veg patty , mix lettuce, tomatoes, gherkins and garlic mayo",
+    "img": "https://rtn-media.storage.googleapis.com/RN125200RN125200_RN125200DP572.jpg",
+    "eta": 49,
+    "km": 6.93,
+    "area": "JP Nagar",
+    "veg": "veg",
+    "imgLocal": "images/14136478e370.jpg"
+   },
+   {
+    "id": "RN125187RN125187_RN125187DP666",
+    "name": "Fried Chicken Burger",
+    "restaurant": "Onesta",
+    "price": 109,
+    "desc": "In house burger bun filled with fried chicken patty , lettuce, tomatoes, onion.",
+    "img": "https://rtn-media.storage.googleapis.com/RN125200RN125200_RN125200DP666.jpg",
+    "eta": 49,
+    "km": 6.93,
+    "area": "JP Nagar",
+    "veg": "non-veg",
+    "imgLocal": "images/8ea3b72f51c1.jpg"
+   }
+  ],
+  "titleImgLocal": "images/d00f7414cb38.png"
+ },
+ "cuisines": [
+  {
+   "label": "Biryani",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listBiryani.png",
+   "imgLocal": "images/754f2b5a7004.png"
+  },
+  {
+   "label": "Shawarma",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listshawarma.png",
+   "imgLocal": "images/d4fb007c0c2b.png"
+  },
+  {
+   "label": "South Indian",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listsouth-indian-thali.png",
+   "imgLocal": "images/22a37228b869.png"
+  },
+  {
+   "label": "Burger",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listburger.png",
+   "imgLocal": "images/fc460a2f4f39.png"
+  },
+  {
+   "label": "Bowls",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listbowls.png",
+   "imgLocal": "images/7634a317d000.png"
+  },
+  {
+   "label": "Thalis",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listsouth-indian-thali%20%281%29.png",
+   "imgLocal": "images/cc172c650401.png"
+  },
+  {
+   "label": "Paratha",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listParatha.png",
+   "imgLocal": "images/44ef1ada9c20.png"
+  },
+  {
+   "label": "North Indian",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listnorth-indian-thali.png",
+   "imgLocal": "images/72486f7b13ec.png"
+  },
+  {
+   "label": "Idli",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listcurated-listidli.png",
+   "imgLocal": "images/efc7e1d2f544.png"
+  },
+  {
+   "label": "Coffee",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listcoffee.png",
+   "imgLocal": "images/92a4d9a586b7.png"
+  },
+  {
+   "label": "Tea",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listtea.png",
+   "imgLocal": "images/39ae09adbbd4.png"
+  },
+  {
+   "label": "Sandwich",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listsandwich.png",
+   "imgLocal": "images/40cc2ca8d9e7.png"
+  },
+  {
+   "label": "Dosa",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listcurated-listdosa.png",
+   "imgLocal": "images/f3169daf284f.png"
+  },
+  {
+   "label": "Eggs",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listanda.png",
+   "imgLocal": "images/334b80d84d22.png"
+  },
+  {
+   "label": "Continental",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listcontinental%26english-breakfast.png",
+   "imgLocal": "images/b2b4d9dd4e26.png"
+  },
+  {
+   "label": "Pasta",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listitalian.png",
+   "imgLocal": "images/af6e2b2da324.png"
+  },
+  {
+   "label": "Poha",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listpoha.png",
+   "imgLocal": "images/89b316ccf40b.png"
+  },
+  {
+   "label": "Desserts",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listdessert.png",
+   "imgLocal": "images/79c44b39c6da.png"
+  },
+  {
+   "label": "Chinese",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listchinese.png",
+   "imgLocal": "images/dbf80a006763.png"
+  },
+  {
+   "label": "Pizza",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listpizza.png",
+   "imgLocal": "images/025a79a92371.png"
+  },
+  {
+   "label": "Salad",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listsalad.png",
+   "imgLocal": "images/99259a332b5b.png"
+  },
+  {
+   "label": "Snacks",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listsnacks.png",
+   "imgLocal": "images/bb7042a273ff.png"
+  },
+  {
+   "label": "Kerala Meals",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listChatGPT%20Image%20Feb%2011%2C%202026%2C%2003_35_33%20PM.png",
+   "imgLocal": "images/0a44814c2d69.png"
+  },
+  {
+   "label": "Rolls",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listrolls-wraps.png",
+   "imgLocal": "images/ba01bf606184.png"
+  },
+  {
+   "label": "Fish",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listSpicy%20South%20Indian%20fried%20fish%20platter%281%29.png",
+   "imgLocal": "images/46e48c05df20.png"
+  },
+  {
+   "label": "Momos",
+   "img": "https://storage.googleapis.com/pd-onl-rtn-media/curated-list/momos.png",
+   "imgLocal": "images/441433931d5f.png"
+  },
+  {
+   "label": "Burrito",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/curated-list/curated-listFresh%20burrito%20with%20salsa%20and%20chips.png",
+   "imgLocal": "images/0245463e495e.png"
+  },
+  {
+   "label": "Chicken",
+   "img": "https://storage.googleapis.com/pd-onl-rtn-media/curated-list/chicken.png",
+   "imgLocal": "images/87cc9dacc8f7.png"
+  }
+ ],
+ "knownLoved": {
+  "title": "Known & Loved",
+  "titleImg": "https://pd-onl-app-assets.storage.googleapis.com/tbuKnown%26loved_homepage.png",
+  "items": [
+   {
+    "id": "RN124085",
+    "name": "California Burrito",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR112655.png",
+    "area": "HSR layout",
+    "price": 220,
+    "eta": 35,
+    "km": 4.2,
+    "rating": 4.5,
+    "ratings": 14108,
+    "cuisines": [
+     "mexican",
+     "continental"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price",
+     "Bowls so good, they burrito your mood!"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/1c292360055b.jpg"
+   },
+   {
+    "id": "RN124051",
+    "name": "Salad Days",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/d755b667d2c297bd9f43ffba6b64ee4d.png",
+    "area": "Koramangala",
+    "price": 260,
+    "eta": 33,
+    "km": 3.5,
+    "rating": 4.6,
+    "ratings": 774,
+    "cuisines": [
+     "mediterranean",
+     "american"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/a261d5635667.jpg"
+   },
+   {
+    "id": "RN124553",
+    "name": "Theobroma",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR112775.jpg",
+    "area": "HSR LAYOUT",
+    "price": 230,
+    "eta": 36,
+    "km": 4,
+    "rating": 4.4,
+    "ratings": 878,
+    "cuisines": [
+     "cake",
+     "dessert"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/154aae75abb2.jpg"
+   },
+   {
+    "id": "RN133629",
+    "name": "Mani's Dum Biryani",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN126325.jpg",
+    "area": "HSR",
+    "price": 340,
+    "eta": 24,
+    "km": 3.8,
+    "rating": 4.4,
+    "ratings": 1731,
+    "cuisines": [
+     "biryani",
+     "hyderabadi"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/c4a97ff204af.jpg"
+   },
+   {
+    "id": "RN124505",
+    "name": "Bakingo",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/82c958886a5eca865aba76ba53720088.png",
+    "area": "Koramangala",
+    "price": 180,
+    "eta": 29,
+    "km": 2.3,
+    "rating": 4.4,
+    "ratings": 1008,
+    "cuisines": [
+     "american",
+     "cake"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price",
+     "The classic truffle cake sells every 40 seconds!"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/076c5c1e6103.jpg"
+   },
+   {
+    "id": "RN123710",
+    "name": "Andhra Gunpowder",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN123708.jpg",
+    "area": "Koramangala",
+    "price": 290,
+    "eta": 25,
+    "km": 1,
+    "rating": 4.1,
+    "ratings": 4889,
+    "cuisines": [
+     "biryani",
+     "andhra"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price",
+     "Bangalore's Only Place for Podi Power"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/8c7621d3b982.jpg"
+   },
+   {
+    "id": "RN124902",
+    "name": "Third Wave Coffee",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/173285_item_RN124901UP130241142_20260115144316.png",
+    "area": "Koramangala",
+    "price": 290,
+    "eta": 27,
+    "km": 0.8,
+    "rating": 4.7,
+    "ratings": 50,
+    "cuisines": [
+     "american",
+     "beverage"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/579c8bb95c6f.jpg"
+   },
+   {
+    "id": "RN128242",
+    "name": "Subway",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN128224.jpg",
+    "area": "Koramangala",
+    "price": 200,
+    "eta": 27,
+    "km": 1.6,
+    "rating": 4.3,
+    "ratings": 1037,
+    "cuisines": [
+     "american",
+     "continental"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/bbb28de6e310.jpg"
+   },
+   {
+    "id": "RN129012",
+    "name": "Easybites By Empire",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/3bc5e85b37944cf81641fb19ac1c195c.png",
+    "area": "H.S.R LAYOUT",
+    "price": 160,
+    "eta": 38,
+    "km": 4,
+    "rating": 4.3,
+    "ratings": 4254,
+    "cuisines": [
+     "burger",
+     "american"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/7cf7a0e16c77.jpg"
+   },
+   {
+    "id": "RN123844",
+    "name": "Polar Bear Ice Cream Sundaes",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN127807.png",
+    "area": "Koramangala",
+    "price": 210,
+    "eta": 24,
+    "km": 1,
+    "rating": 4.3,
+    "ratings": 727,
+    "cuisines": [
+     "sundae",
+     "american"
+    ],
+    "open": true,
+    "markers": [
+     "Where India met its first sundae"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/0c7859ae416b.jpg"
+   },
+   {
+    "id": "RN124683",
+    "name": "Good Flippin' Burgers",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/045689d8213a7974517566bd0b734632.png",
+    "area": "HSR layout",
+    "price": 240,
+    "eta": 29,
+    "km": 4.2,
+    "rating": 4.5,
+    "ratings": 440,
+    "cuisines": [
+     "american",
+     "burger"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/32f63e12cd10.jpg"
+   },
+   {
+    "id": "RN132690",
+    "name": "Namaste",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Namaste.png",
+    "area": "HSR",
+    "price": 70,
+    "eta": 38,
+    "km": 4.2,
+    "rating": 4.2,
+    "ratings": 30245,
+    "cuisines": [
+     "chinese",
+     "beverage"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/686d6bb9faae.jpg"
+   },
+   {
+    "id": "RN124060",
+    "name": "Beijing Bites",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN124061.jpg",
+    "area": "Kormangala",
+    "price": 220,
+    "eta": 23,
+    "km": 1.4,
+    "rating": 4.2,
+    "ratings": 2801,
+    "cuisines": [
+     "chinese",
+     "seafood"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/d17456f1a3ac.jpg"
+   },
+   {
+    "id": "RN423116",
+    "name": "Auntie Fung's",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/3vptfuh0_item_RN423116PP1265164648_20260413191338.PNG",
+    "area": "Indiranagar",
+    "price": 280,
+    "eta": 37,
+    "km": 4.8,
+    "rating": 4.4,
+    "ratings": 69,
+    "cuisines": [
+     "Asian",
+     "Chinese"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/4dd68906093d.jpg"
+   },
+   {
+    "id": "RN133654",
+    "name": "RNR Biryani - Taste of 1953",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN125385.jpg",
+    "area": "Koramangala",
+    "price": 280,
+    "eta": 23,
+    "km": 0.9,
+    "rating": 4.2,
+    "ratings": 791,
+    "cuisines": [
+     "biryani",
+     "bowl"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/900c458c70a4.jpg"
+   },
+   {
+    "id": "RN129447",
+    "name": "Empire Restaurant - Since 1966",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN126416.jpg",
+    "area": "HSR",
+    "price": 140,
+    "eta": 36,
+    "km": 4,
+    "rating": 4.2,
+    "ratings": 11629,
+    "cuisines": [
+     "biryani",
+     "kebab"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/65911bb3feb2.jpg"
+   },
+   {
+    "id": "RN132528",
+    "name": "Frozen Bottle - Milkshakes, Desserts And Ice Cream",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Frozen%20Bottle.png",
+    "area": "HSR Layout",
+    "price": 170,
+    "eta": 30,
+    "km": 4,
+    "rating": 4.4,
+    "ratings": 382,
+    "cuisines": [
+     "american",
+     "shake"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/9a91e339d856.jpg"
+   },
+   {
+    "id": "RN125144",
+    "name": "NIC Ice Cream",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN125139.jpg",
+    "area": "Koramangla",
+    "price": 240,
+    "eta": 24,
+    "km": 2,
+    "rating": 4.3,
+    "ratings": 382,
+    "cuisines": [
+     "dessert",
+     "ice cream"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price"
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/78ee15c42f96.jpg"
+   },
+   {
+    "id": "RN133961",
+    "name": "Nandhana Palace",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN125322.jpg",
+    "area": "Koramangala",
+    "price": 290,
+    "eta": 13,
+    "km": 0.9,
+    "rating": 4.2,
+    "ratings": 1988,
+    "cuisines": [
+     "biryani",
+     "andhra"
+    ],
+    "open": true,
+    "markers": [],
+    "lower": "5-25% lower",
+    "imgLocal": "images/9d1f891e6ad8.jpg"
+   },
+   {
+    "id": "RN123903",
+    "name": "Biryani By Kilo",
+    "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN126838.jpg",
+    "area": "Koramangla",
+    "price": 250,
+    "eta": 24,
+    "km": 0.9,
+    "rating": 4.1,
+    "ratings": 974,
+    "cuisines": [
+     "biryani",
+     "hyderabadi"
+    ],
+    "open": true,
+    "markers": [
+     "Lowest Price",
+     "India’s first biryani in a handi."
+    ],
+    "lower": "5-25% lower",
+    "imgLocal": "images/da10ce53ab60.jpg"
+   }
+  ],
+  "titleImgLocal": "images/25127ec066f7.png"
+ },
+ "filters": {
+  "groups": [
+   {
+    "filterName": "Sort By",
+    "options": [
+     {
+      "id": "rating_desc",
+      "field": "rating",
+      "order": "desc",
+      "label": "Rating (High to Low)",
+      "filterCode": "rating_desc",
+      "displayText": "Rating (High to Low)",
+      "showInFilterRow": false
+     },
+     {
+      "id": "distance_asc",
+      "field": "distance",
+      "order": "asc",
+      "label": "Distance",
+      "filterCode": "distance_asc",
+      "displayText": "Distance",
+      "showInFilterRow": false
+     },
+     {
+      "id": "price_asc",
+      "field": "price",
+      "order": "asc",
+      "label": "Price (Low to High)",
+      "filterCode": "price_asc",
+      "displayText": "Price (Low to High)",
+      "showInFilterRow": false
+     }
+    ],
+    "multiSelect": false,
+    "type": "sort"
+   },
+   {
+    "filterName": "Rating",
+    "options": [
+     {
+      "id": "rating_3_5_plus",
+      "field": "rating",
+      "value": [
+       "3.5"
+      ],
+      "label": "3.5+",
+      "filterCode": "rating_3_5_plus",
+      "displayText": "3.5+",
+      "showInFilterRow": false
+     },
+     {
+      "id": "rating_4_plus",
+      "field": "rating",
+      "value": [
+       "4"
+      ],
+      "label": "4+",
+      "filterCode": "rating_4_plus",
+      "displayText": "4+",
+      "showInFilterRow": true
+     }
+    ],
+    "multiSelect": false,
+    "type": "filter"
+   },
+   {
+    "filterName": "Veg",
+    "options": [
+     {
+      "id": "pure_veg",
+      "field": "veg",
+      "value": [
+       "veg"
+      ],
+      "label": "Pure Veg",
+      "filterCode": "pure_veg",
+      "displayText": "Pure Veg",
+      "showInFilterRow": true
+     }
+    ],
+    "multiSelect": false,
+    "type": "filter"
+   },
+   {
+    "filterName": "Special Deals",
+    "options": [
+     {
+      "id": "delivery_promise",
+      "field": "trustMarker",
+      "value": [
+       "Delivery Promise"
+      ],
+      "label": "Delivery Promise",
+      "filterCode": "delivery_promise",
+      "displayText": "Delivery Promise",
+      "showInFilterRow": true
+     }
+    ],
+    "multiSelect": false,
+    "type": "filter"
+   },
+   {
+    "filterName": "Lowest Price",
+    "options": [
+     {
+      "id": "lowest_price",
+      "field": "trustMarker",
+      "value": [
+       "Lowest Price"
+      ],
+      "label": "Lowest Price",
+      "filterCode": "lowest_price",
+      "displayText": "Lowest Price",
+      "showInFilterRow": true
+     }
+    ],
+    "multiSelect": false,
+    "type": "filter"
+   },
+   {
+    "filterName": "Dish Price",
+    "options": [
+     {
+      "id": "price_200",
+      "field": "price",
+      "value": [
+       "200"
+      ],
+      "label": "Under ₹200",
+      "filterCode": "price_200",
+      "displayText": "Under ₹200",
+      "showInFilterRow": true
+     }
+    ],
+    "multiSelect": false,
+    "type": "filter"
+   }
+  ],
+  "sort": [
+   {
+    "id": "rating_desc",
+    "field": "rating",
+    "order": "desc",
+    "label": "Rating (High to Low)",
+    "filterCode": "rating_desc",
+    "displayText": "Rating (High to Low)",
+    "showInFilterRow": false
+   },
+   {
+    "id": "distance_asc",
+    "field": "distance",
+    "order": "asc",
+    "label": "Distance",
+    "filterCode": "distance_asc",
+    "displayText": "Distance",
+    "showInFilterRow": false
+   },
+   {
+    "id": "price_asc",
+    "field": "price",
+    "order": "asc",
+    "label": "Price (Low to High)",
+    "filterCode": "price_asc",
+    "displayText": "Price (Low to High)",
+    "showInFilterRow": false
+   }
+  ]
+ },
+ "restaurants": [
+  {
+   "id": "RN123397",
+   "name": "1966 The Mumbai Cafe",
+   "img": "https://rtn-media.storage.googleapis.com/rnt-images/RN123398.jpg",
+   "area": "BTM",
+   "price": 120,
+   "eta": 40,
+   "km": 4.7,
+   "rating": 4.3,
+   "ratings": 640,
+   "cuisines": [
+    "american",
+    "biryani"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": null,
+   "imgLocal": "images/2d629888987c.jpg"
+  },
+  {
+   "id": "RN414394",
+   "name": "Babai Tiffins",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/ghee-karam-dosa-768x513-babai-tiffins-1-v3g1c.png",
+   "area": "HSR",
+   "price": 100,
+   "eta": 42,
+   "km": 4.8,
+   "rating": 4.4,
+   "ratings": 32083,
+   "cuisines": [
+    "andhra",
+    "dosa"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/e4e6620453d9.jpg"
+  },
+  {
+   "id": "RN125920",
+   "name": "Poha On Wheels",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/49303426_item_RN125528MP114656970_20260103180256.jpg",
+   "area": "Koramangala",
+   "price": 70,
+   "eta": 23,
+   "km": 1,
+   "rating": 4.4,
+   "ratings": 4788,
+   "cuisines": [
+    "snack",
+    "breakfast"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/4d51ddc5d988.jpg"
+  },
+  {
+   "id": "RN124902",
+   "name": "Third Wave Coffee",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/173285_item_RN124901UP130241142_20260115144316.png",
+   "area": "Koramangala",
+   "price": 290,
+   "eta": 27,
+   "km": 0.8,
+   "rating": 4.7,
+   "ratings": 50,
+   "cuisines": [
+    "american",
+    "beverage"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/579c8bb95c6f.jpg"
+  },
+  {
+   "id": "RN129392",
+   "name": "Suchali's Artisan Bakehouse",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/306d2df9f7f96fc73480b83bf14e27ce.png",
+   "area": "Koramangala Unit 2",
+   "price": 290,
+   "eta": 23,
+   "km": 1.4,
+   "rating": 4.8,
+   "ratings": 28,
+   "cuisines": [
+    "coffee",
+    "american"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/a253c895d1ac.jpg"
+  },
+  {
+   "id": "RN134598",
+   "name": "Waffle Way",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR114930.jpeg",
+   "area": "Koramangala",
+   "price": 90,
+   "eta": 25,
+   "km": 1.7,
+   "rating": 4.2,
+   "ratings": 1684,
+   "cuisines": [
+    "waffle",
+    "continental"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/43fb0b360158.jpg"
+  },
+  {
+   "id": "RN134447",
+   "name": "154 Breakfast Club",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/restaurant020230630102808.png",
+   "area": "Koramangala",
+   "price": 270,
+   "eta": 23,
+   "km": 0.6,
+   "rating": 4.3,
+   "ratings": 135,
+   "cuisines": [
+    "american",
+    "breakfast"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/5f2135c3c4e9.jpg"
+  },
+  {
+   "id": "RN124143",
+   "name": "Namma Davanagere benne Dosa",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/t6vrkkgnnphonerbkqmu.png",
+   "area": "HSR",
+   "price": 110,
+   "eta": 36,
+   "km": 4.4,
+   "rating": 4.1,
+   "ratings": 2233,
+   "cuisines": [
+    "breakfast",
+    "dosa"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/e46d1863a1f0.jpg"
+  },
+  {
+   "id": "RN447740",
+   "name": "99 VARIETIES DOSA and PAV BHAJI",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN126676.jpg",
+   "area": "CPWD Qtrs HSR",
+   "price": 100,
+   "eta": 39,
+   "km": 4.5,
+   "rating": 4.3,
+   "ratings": 189,
+   "cuisines": [
+    "dosa",
+    "north indian"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/cd18f5f89e6b.jpg"
+  },
+  {
+   "id": "RN413557",
+   "name": "AALAYAM TIFFINS",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/395189f66bbacdfa3626264861cd33b0.png",
+   "area": "Koramangala 1st Block",
+   "price": 90,
+   "eta": 30,
+   "km": 2.1,
+   "rating": 4.2,
+   "ratings": 162,
+   "cuisines": [
+    "beverage",
+    "dosa"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/dc8778d46b1d.jpg"
+  },
+  {
+   "id": "RN412307",
+   "name": "Nirmala Tiffin",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN412307_item_RN412307_1769603328_e65k6tru_20260128180746.png",
+   "area": "HSR Layout",
+   "price": 80,
+   "eta": 37,
+   "km": 5,
+   "rating": 4,
+   "ratings": 195,
+   "cuisines": [
+    "dosa",
+    "breakfast"
+   ],
+   "open": true,
+   "markers": [
+    "Dine-In Prices"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/8c42543ddb68.jpg"
+  },
+  {
+   "id": "RN428235",
+   "name": "KORERO COFFEE ROASTERS.",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/e8c4285e7fa40703d9636ed6d0f7ff14.png",
+   "area": "HSR",
+   "price": 320,
+   "eta": 35,
+   "km": 4.1,
+   "rating": null,
+   "cuisines": [
+    "coffee",
+    "coffee beans"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/c35f0ff21a4d.jpg"
+  },
+  {
+   "id": "RN134729",
+   "name": "Vasudev Adiga's",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR112798.jpeg",
+   "area": "Ashoknagar",
+   "price": 100,
+   "eta": 37,
+   "km": 5,
+   "rating": null,
+   "cuisines": [
+    "dosa",
+    "karnataka"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/aae4db42b728.jpg"
+  },
+  {
+   "id": "RN444296",
+   "name": "Para Cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Popular-Flavors-in-Low-Calorie-Ice-Cream.jpg",
+   "price": 110,
+   "eta": 39,
+   "km": 4.9,
+   "rating": null,
+   "cuisines": [
+    "beverage",
+    "coffee"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/0bacdc9066de.jpg"
+  },
+  {
+   "id": "RN134771",
+   "name": "Millet Express",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN123674.jpg",
+   "area": "Koramangala",
+   "price": 140,
+   "eta": 27,
+   "km": 0.7,
+   "rating": 4,
+   "ratings": 293,
+   "cuisines": [
+    "dosa",
+    "idli"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/e5f5910bba44.jpg"
+  },
+  {
+   "id": "RN421174",
+   "name": "Sri Nidhi Sagar",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN436505_item_RN436505_62962_20260527193041.png",
+   "area": "Shanthinagara",
+   "price": 140,
+   "eta": 37,
+   "km": 4.6,
+   "rating": 4,
+   "ratings": 81,
+   "cuisines": [
+    "chinese",
+    "dosa"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/a91e87601673.jpg"
+  },
+  {
+   "id": "RN414262",
+   "name": "SLV Grand",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/slv.jpg",
+   "area": "Brigade Road",
+   "price": 100,
+   "eta": 39,
+   "km": 5,
+   "rating": 3.9,
+   "ratings": 508,
+   "cuisines": [
+    "chinese",
+    "dosa"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/8d2e7d62f52d.jpg"
+  },
+  {
+   "id": "RN125113",
+   "name": "Davangere Benne Dosa",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN125113.jpg",
+   "area": "Koramangala",
+   "price": 100,
+   "eta": 23,
+   "km": 1.2,
+   "rating": 4.4,
+   "ratings": 14,
+   "cuisines": [
+    "dosa",
+    "idli"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/0d283f0f05a9.jpg"
+  },
+  {
+   "id": "RN415025",
+   "name": "Break the fast",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Egg-Masala-Curry.png",
+   "area": "HSR",
+   "price": 90,
+   "eta": 36,
+   "km": 5.3,
+   "rating": 3.9,
+   "ratings": 467,
+   "cuisines": [
+    "andhra",
+    "beverage"
+   ],
+   "open": true,
+   "markers": [
+    "Dine-In Prices"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/93375afa9923.jpg"
+  },
+  {
+   "id": "RN421181",
+   "name": "The Anandam Cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/_item_RN421181PP153699690_20260323173629.PNG",
+   "area": "HSR Layout",
+   "price": 110,
+   "eta": 39,
+   "km": 4.4,
+   "rating": 4.2,
+   "ratings": 37,
+   "cuisines": [
+    "dosa",
+    "idli"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/ea55d9fbfef9.jpg"
+  },
+  {
+   "id": "RN414034",
+   "name": "sandhya veg",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/c7463aeb8cf580239ac281b297da1748.png",
+   "area": "Richmond Road",
+   "price": 110,
+   "eta": 39,
+   "km": 5,
+   "rating": 3.7,
+   "ratings": 442,
+   "cuisines": [
+    "beverage",
+    "paneer butter masala"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/d8bfbd834c9e.jpg"
+  },
+  {
+   "id": "RN134770",
+   "name": "Arambam – Flavours of South",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN127636.jpg",
+   "area": "Koramangala",
+   "price": 110,
+   "eta": 27,
+   "km": 0.7,
+   "rating": 3.7,
+   "ratings": 184,
+   "cuisines": [
+    "dosa",
+    "bowl"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/853098794e38.jpg"
+  },
+  {
+   "id": "RN124138",
+   "name": "Go Native",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/llllllllll.png",
+   "area": "HSR",
+   "price": 320,
+   "eta": 39,
+   "km": 4.1,
+   "rating": 4.4,
+   "ratings": 145,
+   "cuisines": [
+    "beverage",
+    "dessert"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/77854f4ea990.jpg"
+  },
+  {
+   "id": "RN456395",
+   "name": "Seoul Burgers & Shakes",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN123848.jpeg",
+   "area": "1ST BLOCK KORAMANGALA",
+   "price": 240,
+   "eta": 27,
+   "km": 1.5,
+   "rating": null,
+   "cuisines": [
+    "burger",
+    "american"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/727e4c69f611.jpg"
+  },
+  {
+   "id": "RN128194",
+   "name": "Beanlore Coffee Roasters",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/a953a9b71fd9bf337c8edb61ff60035d.png",
+   "area": "HSR",
+   "price": 180,
+   "eta": 39,
+   "km": 4.4,
+   "rating": 4.5,
+   "ratings": 519,
+   "cuisines": [
+    "american",
+    "cafe"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/668c063eeffc.jpg"
+  },
+  {
+   "id": "RN456066",
+   "name": "Biryani food Gallery",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-09-16%20at%203.42.18%20PM.jpeg",
+   "area": "Shanti Nagar",
+   "price": 50,
+   "eta": 31,
+   "km": 2.6,
+   "rating": null,
+   "cuisines": [
+    "breakfast",
+    "chinese"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/8393fbb17084.jpg"
+  },
+  {
+   "id": "RN417726",
+   "name": "Yummy bee",
+   "img": "https://d3d6xjnqepzgsw.cloudfront.net/ondc/407996/atr6xh91nv5500/restaurant/thumb_2026_01_31_10_46_00_Screenshot_2026_01_30_121137.png",
+   "area": " Koramangala ",
+   "price": 340,
+   "eta": 27,
+   "km": 0.8,
+   "rating": 4.4,
+   "ratings": 41,
+   "cuisines": [
+    "bowl",
+    "Pizza"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/3841631af984.jpg"
+  },
+  {
+   "id": "RN123800",
+   "name": "Waffle Ritual",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR10026.jpeg",
+   "area": "Koramangala",
+   "price": 90,
+   "eta": 23,
+   "km": 0.6,
+   "rating": 4,
+   "ratings": 138,
+   "cuisines": [
+    "american",
+    "burger"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/234ce1a2ea09.jpg"
+  },
+  {
+   "id": "RN445165",
+   "name": "Nutravoe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Screenshot%202026-07-28%20110137.jpg",
+   "area": "Domlur",
+   "price": 230,
+   "eta": 37,
+   "km": 4.4,
+   "rating": 4.8,
+   "ratings": 176,
+   "cuisines": [
+    "avocado smoothie",
+    "beverage"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/3ae732b2e135.jpg"
+  },
+  {
+   "id": "RN123463",
+   "name": "Maa Di Hatti",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN123463.png",
+   "area": "HSR",
+   "price": 160,
+   "eta": 34,
+   "km": 2.8,
+   "rating": 4.1,
+   "ratings": 3294,
+   "cuisines": [
+    "chole bhature",
+    "dal makhani"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower",
+   "imgLocal": "images/107141894a17.jpg"
+  },
+  {
+   "id": "RN125340",
+   "name": "Mumbai Pav Co",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN125336.jpg",
+   "area": "Koramangala",
+   "price": 170,
+   "eta": 27,
+   "km": 1.5,
+   "rating": 4.4,
+   "ratings": 423,
+   "cuisines": [
+    "Masala Pav",
+    "Vada Pav"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/28d4a4104611.jpg"
+  },
+  {
+   "id": "RN134789",
+   "name": "The Filter Coffee",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR438339_1789127666.jpg",
+   "area": "Koramangala",
+   "price": 160,
+   "eta": 21,
+   "km": 0.7,
+   "rating": 4.5,
+   "ratings": 263,
+   "cuisines": [
+    "Desserts",
+    "South Indian"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/2dec5bd305bd.jpg"
+  },
+  {
+   "id": "RN421996",
+   "name": "The Brownie Circles",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-09-11%20at%2011.38.24.jpeg",
+   "area": "Bommanahalli",
+   "price": 200,
+   "eta": 39,
+   "km": 4.3,
+   "rating": null,
+   "cuisines": [
+    "Desserts",
+    "Beverages"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/490bd3d2bb53.jpg"
+  },
+  {
+   "id": "RN124208",
+   "name": "Brewtroots",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/d3652e4ce272cdfa99fa43d03dc3810e.png",
+   "area": "HSR",
+   "price": 200,
+   "eta": 39,
+   "km": 4.2,
+   "rating": 4.2,
+   "ratings": 212,
+   "cuisines": [
+    "veg specials",
+    "american"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/4f7e200ed09a.jpg"
+  },
+  {
+   "id": "RN134273",
+   "name": "ASHA TIFFINS",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/6d8e6340-c5a5-48db-89a8-a33e0962c568.jpeg",
+   "area": "HSR",
+   "price": 70,
+   "eta": 36,
+   "km": 4.6,
+   "rating": 4.3,
+   "ratings": 16200,
+   "cuisines": [
+    "breakfast",
+    "chinese"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower",
+   "imgLocal": "images/b3c4361b07fd.jpg"
+  },
+  {
+   "id": "RN123571",
+   "name": "Dabba & Co",
+   "img": "https://rtn-media.storage.googleapis.com/fallback-cover-BR112462-f555c967765f.jpg",
+   "area": "BTM RK",
+   "eta": 33,
+   "km": 3.5,
+   "rating": 4,
+   "ratings": 536,
+   "cuisines": [
+    "pindi chole & roti dabba",
+    "home food"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": null,
+   "imgLocal": "images/372e35425a05.jpg"
+  },
+  {
+   "id": "RN132740",
+   "name": "ITC Aashirvaad Soul Creations",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR113212_1789537325.jpg",
+   "area": "HSR",
+   "price": 190,
+   "eta": 34,
+   "km": 3.6,
+   "rating": 4.5,
+   "ratings": 572,
+   "cuisines": [
+    "beverage",
+    "dessert"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN427638",
+   "name": "SweetLoop",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-04-22%20at%2011.47.37%20AM.jpeg",
+   "area": "Koramangala 6th Block",
+   "price": 190,
+   "eta": 23,
+   "km": 1,
+   "rating": null,
+   "cuisines": [
+    "beverage",
+    "dessert"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN448183",
+   "name": "Bear Brew Bar",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/4161603f-3ae5-406e-bc75-6c13dd63544d.jpg",
+   "area": "HSR Layout",
+   "price": 270,
+   "eta": 35,
+   "km": 4.2,
+   "rating": null,
+   "cuisines": [
+    "speciality coffee",
+    "beverage"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN438993",
+   "name": "Tea Day Cup Therapy",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-07-20%20at%203.36.48%20PM.jpeg",
+   "area": "HSR",
+   "price": 130,
+   "eta": 41,
+   "km": 4.5,
+   "rating": null,
+   "cuisines": [
+    "north indian",
+    "sandwich"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN134449",
+   "name": "Barista Coffee",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Barista%20Coffee.png",
+   "area": "KORA-2 Bangalore",
+   "price": 200,
+   "eta": 27,
+   "km": 1.2,
+   "rating": null,
+   "cuisines": [
+    "Desserts",
+    "Beverages"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN123689",
+   "name": "Katha Kavana",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN123689.png",
+   "area": "HSR",
+   "price": 280,
+   "eta": 39,
+   "km": 4.3,
+   "rating": null,
+   "cuisines": [
+    "beverage",
+    "cafe"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN416417",
+   "name": "Kothimbir",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/bae9ca3e3df87cd984e068743cc38acb.jpg",
+   "area": "Indiranagar",
+   "price": 230,
+   "eta": 37,
+   "km": 4.3,
+   "rating": 4.4,
+   "ratings": 98,
+   "cuisines": [
+    "beverage",
+    "maharashtrian"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN129848",
+   "name": "Samosa Party",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR112518.PNG",
+   "area": "EGL",
+   "price": 130,
+   "eta": 34,
+   "km": 3.5,
+   "rating": 4,
+   "ratings": 427,
+   "cuisines": [
+    "samosa",
+    "mithai"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN140835",
+   "name": "99 Pancakes",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-09-10%20at%201.49.02%20PM.jpeg",
+   "area": "HSR Layout",
+   "price": 230,
+   "eta": 39,
+   "km": 4.7,
+   "rating": null,
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN431124",
+   "name": "daymonthyear",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN431124.PNG",
+   "area": "Sector 2, HSR Layout",
+   "price": 340,
+   "eta": 39,
+   "km": 5.1,
+   "rating": null,
+   "cuisines": [
+    "Beverages",
+    "Ice Cream"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN123430",
+   "name": "Drickle - Coffee, Bites & More",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/33f5b905a63d615211d61edf81cfd483.png",
+   "area": "Koramangala",
+   "price": 160,
+   "eta": 27,
+   "km": 0.8,
+   "rating": 4.2,
+   "ratings": 83,
+   "cuisines": [
+    "american",
+    "beverage"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN124705",
+   "name": "Mandya Gowdru Donne Biriyani",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/9261a45389936330b8c23676c30b2819.jpg",
+   "area": "HSR",
+   "price": 170,
+   "eta": 40,
+   "km": 4.7,
+   "rating": 4.1,
+   "ratings": 1819,
+   "cuisines": [
+    "biryani",
+    "combo"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN456396",
+   "name": "Boba Bhai - Bubble Tea & Korean Street Food",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR112592.jpg",
+   "area": "1ST BLOCK KORAMANGALA",
+   "price": 240,
+   "eta": 27,
+   "km": 1.5,
+   "rating": null,
+   "cuisines": [
+    "burger",
+    "american"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN124683",
+   "name": "Good Flippin' Burgers",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/045689d8213a7974517566bd0b734632.png",
+   "area": "HSR layout",
+   "price": 240,
+   "eta": 29,
+   "km": 4.2,
+   "rating": 4.5,
+   "ratings": 440,
+   "cuisines": [
+    "american",
+    "burger"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN419616",
+   "name": "Srinidhi Sagar Deluxe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/download.jpg",
+   "area": "Indiranagar",
+   "price": 160,
+   "eta": 38,
+   "km": 4.4,
+   "rating": 4,
+   "ratings": 1204,
+   "cuisines": [
+    "north indian",
+    "south indian"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN416652",
+   "name": "Kolhapur vadapav co",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN416652_item_RN416652121400193_20260415183803.PNG",
+   "area": "HSR",
+   "price": 80,
+   "eta": 34,
+   "km": 4.3,
+   "rating": 4.1,
+   "ratings": 759,
+   "cuisines": [
+    "maharashtrian"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN124814",
+   "name": "Eshwari Canteen",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/sc.png",
+   "area": "Koramangala",
+   "price": 120,
+   "eta": 30,
+   "km": 2.1,
+   "rating": 4.1,
+   "ratings": 352,
+   "cuisines": [
+    "south indian"
+   ],
+   "open": true,
+   "markers": [
+    "Dine-In Prices"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN426713",
+   "name": "Goli Vada Pav No 1",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN426713_item_RN426713_81390_20260410170839.png",
+   "area": "HSR",
+   "price": 70,
+   "eta": 36,
+   "km": 4.4,
+   "rating": 4.3,
+   "ratings": 301,
+   "cuisines": [
+    "beverage",
+    "mexican"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN129173",
+   "name": "abCoffee",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR112504.png",
+   "area": "Embassy Golf Links Sunriver",
+   "price": 160,
+   "eta": 35,
+   "km": 3.2,
+   "rating": 4.3,
+   "ratings": 135,
+   "cuisines": [
+    "american",
+    "beverage"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN134307",
+   "name": "Dindigul Thalappakatti — Since 1957",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Dindigul%20Thalappakatti.png",
+   "area": "HSR Layout",
+   "price": 260,
+   "eta": 39,
+   "km": 4,
+   "rating": 4.3,
+   "ratings": 239,
+   "cuisines": [
+    "biryani"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN135081",
+   "name": "The Belgian Waffle Co",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/BR427860.png",
+   "area": "4th Block Koramangala",
+   "price": 190,
+   "eta": 27,
+   "km": 1.5,
+   "rating": null,
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN140842",
+   "name": "99 Varieties Dosa & Pav Bhaji",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-08-10%20at%201.50.41%20PM.jpeg",
+   "area": "Kormanagala",
+   "price": 90,
+   "eta": 27,
+   "km": 0.9,
+   "rating": 4,
+   "ratings": 85,
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN428284",
+   "name": "Mixnosh  Art Cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN428284PP1304670268.png",
+   "area": "HSR",
+   "price": 390,
+   "eta": 39,
+   "km": 5.3,
+   "rating": 4.8,
+   "ratings": 13,
+   "cuisines": [
+    "continental",
+    "italian"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN428233",
+   "name": "THE ANANDAM CAFE",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/baner.png",
+   "area": "HSR",
+   "price": 120,
+   "eta": 39,
+   "km": 4.4,
+   "rating": 4,
+   "ratings": 63,
+   "cuisines": [
+    "beverage"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN140741",
+   "name": "Quick Grub Kunafa Station",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN140741.png",
+   "area": "Kormangala",
+   "price": 150,
+   "eta": 30,
+   "km": 1.6,
+   "rating": null,
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN421168",
+   "name": "The Bangalore Creamery",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/1avecngh889_item_RN421168PP1256521724_20260327141731.png",
+   "area": "KORAMANGALA ",
+   "price": 180,
+   "eta": 30,
+   "km": 2.3,
+   "rating": 4.4,
+   "ratings": 11,
+   "cuisines": [
+    "cupcake",
+    "sundae"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN431861",
+   "name": "The Ka Pi Co",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/RN431910_91915.png",
+   "area": "Koramangala",
+   "price": 190,
+   "eta": 27,
+   "km": 0.8,
+   "rating": 4.1,
+   "ratings": 49,
+   "cuisines": [
+    "beverage",
+    "continental"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN445000",
+   "name": "AIM Healthy Cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/a4b0d142-80a1-4906-8ab7-1a8da074d4e8.jpg",
+   "area": "CPWD Qtrs HSR",
+   "price": 130,
+   "eta": 39,
+   "km": 4.3,
+   "rating": 4.1,
+   "ratings": 26,
+   "cuisines": [
+    "sourdough pizza",
+    "benne dosa"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN431060",
+   "name": "Mumbai Vada Pav",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/8ae92e4e-a07e-48db-b1e4-6143d9a84b79.jpg",
+   "area": "Bommanahalli",
+   "price": 80,
+   "eta": 39,
+   "km": 4.5,
+   "rating": null,
+   "cuisines": [
+    "North Indian",
+    "Punjabi"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN126019",
+   "name": "Coffee Day Fresh Ground",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/141ac02c-d4d7-4bb0-86a0-5a5bdfc2aa9c_59192.png",
+   "area": "Koramangala",
+   "price": 100,
+   "eta": 23,
+   "km": 1.1,
+   "rating": null,
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN428112",
+   "name": "Euphoria cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/a098a396-de73-4a6d-afc0-028ec9b98842.png",
+   "area": "Koramangala 1st Block",
+   "price": 140,
+   "eta": 25,
+   "km": 1.2,
+   "rating": 4,
+   "ratings": 36,
+   "cuisines": [
+    "dessert",
+    "lemon ice tea"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN445193",
+   "name": "Supermom Home Bakes",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/WhatsApp%20Image%202026-07-30%20at%2018.10.46.jpeg",
+   "area": "Koramangala",
+   "price": 100,
+   "eta": 33,
+   "km": 3.4,
+   "rating": null,
+   "cuisines": [
+    "beverage",
+    "brownies"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN436890",
+   "name": "Whelps Cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/fallback_imagebrownie_1762258469159.png",
+   "area": "HSR",
+   "price": 100,
+   "eta": 41,
+   "km": 4.8,
+   "rating": 4.1,
+   "ratings": 29,
+   "cuisines": [
+    "beverage",
+    "breakfast"
+   ],
+   "open": true,
+   "markers": [
+    "Dine-In Prices"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN442840",
+   "name": "Sree Krishna Cafe",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Chapati%20Kurma.png",
+   "area": "HSR Layout",
+   "price": 150,
+   "eta": 30,
+   "km": 2.5,
+   "rating": 4.1,
+   "ratings": 27,
+   "cuisines": [
+    "North Indian",
+    "South Indian"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN421165",
+   "name": "ShakeShack",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/restaurant_image__20260306112432_.jpeg",
+   "area": "KORAMANGALA ",
+   "price": 180,
+   "eta": 30,
+   "km": 2.3,
+   "rating": null,
+   "cuisines": [
+    "cupcake",
+    "shake"
+   ],
+   "open": true,
+   "markers": [],
+   "lower": "5-25% lower"
+  },
+  {
+   "id": "RN444371",
+   "name": "Aalayam tiffin",
+   "img": "https://pd-onl-rtn-media.storage.googleapis.com/rnt-images/Aalayam%20tiffin.png",
+   "price": 90,
+   "eta": 30,
+   "km": 2.3,
+   "rating": null,
+   "cuisines": [
+    "hyderabadi",
+    "north indian"
+   ],
+   "open": true,
+   "markers": [
+    "Lowest Price"
+   ],
+   "lower": "5-25% lower"
+  }
+ ],
+ "heroTitle": {
+  "img": "https://pd-onl-app-assets.storage.googleapis.com/tbupickurcravingheaderin_bannerrr.png",
+  "imgLocal": "images/8231326cac88.png"
+ }
+}

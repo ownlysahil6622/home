@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ownly type pairings, round v12</title>
+<!-- web app (PWA): keep these tags in every round -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#FF297D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ownly">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<meta name="claude:search" content="A phone-sized comparison of five Google Fonts type pairings for the Ownly food delivery app, each applied to the same greeting, dish card, section header, buttons and tab bar, with the current pairing as reference.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&family=Mona+Sans:wdth,wght@75..125,400..900&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..800,0..100,0..1&family=Schibsted+Grotesk:wght@400..800&family=Anek+Latin:wdth,wght@75..125,400..800&family=Mukta:wght@400;500;600;700;800&family=Parkinsans:wght@400..800&family=Manrope:wght@400..800&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Figtree:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--brand:#FF297D;--brand-deep:#D10F5B;--brand-soft:#FFEAF2;--ink:#16110F;--ink2:#4A4340;--ink3:#6B6360;--line:#F0E8E4;--canvas:#FFF8F5;--green:#0F8A3E;
+  --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html,body{margin:0;background:#E9E3E1}
+body{font:15px/1.45 var(--ui);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+.page{max-width:430px;margin:0 auto;background:var(--canvas);min-height:100vh;padding:0 0 calc(40px + env(safe-area-inset-bottom));padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+
+/* page header */
+.intro{padding:calc(28px + env(safe-area-inset-top)) 20px 18px;font-family:"Plus Jakarta Sans",var(--ui)}
+.intro .k{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-deep)}
+.intro h1{margin:8px 0 10px;font-size:34px;line-height:1;font-weight:800;letter-spacing:-.04em;text-wrap:balance}
+.intro p{margin:0;font-size:14.5px;color:var(--ink2);line-height:1.5;text-wrap:pretty}
+.intro p b{color:var(--ink)}
+
+/* jump bar */
+.jump{position:sticky;top:0;z-index:10;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:rgba(255,248,245,.84);-webkit-backdrop-filter:saturate(1.8) blur(18px);backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid rgba(22,17,15,.06)}
+.jump nav{display:flex;gap:6px}
+.jump a{flex:1;height:44px;border-radius:14px;display:grid;place-items:center;text-decoration:none;color:var(--ink);font:800 16px/1 "Plus Jakarta Sans",var(--ui);background:#fff;box-shadow:inset 0 0 0 1.5px #EADFDB;position:relative}
+.jump a.rec{background:var(--brand-deep);color:#fff;box-shadow:none}
+.jump a.rec::after{content:"";position:absolute;top:6px;right:6px;width:6px;height:6px;border-radius:50%;background:#FFE27A}
+.jump a.ref{flex:1.5;font-size:12.5px;color:var(--ink3);background:transparent}
+.jump a:focus-visible{outline:2.5px solid var(--brand-deep);outline-offset:2px}
+
+/* pairing block */
+.pair{padding:30px 16px 8px;border-top:1px solid var(--line)}
+.pair:first-of-type{border-top:0}
+.ph{display:flex;align-items:flex-start;gap:12px;margin-bottom:6px}
+.badge{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--ink);color:#fff;font:800 20px/1 "Plus Jakarta Sans",var(--ui)}
+.rec .badge{background:var(--brand-deep)}
+.ref .badge{background:#fff;color:var(--ink3);box-shadow:inset 0 0 0 1.5px #E3D8D4;font-size:12px}
+.ph h2{margin:0;font:700 17px/1.2 var(--ui);letter-spacing:-.01em}
+.ph h2 small{display:block;font-size:12.5px;font-weight:600;color:var(--ink3);margin-top:3px;letter-spacing:0}
+.tagrec{display:inline-flex;align-items:center;gap:5px;margin-top:8px;background:var(--brand-soft);color:var(--brand-deep);font:800 11px/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;border-radius:8px;padding:6px 8px}
+.why{margin:8px 0 16px;font-size:14px;line-height:1.45;color:var(--ink2);text-wrap:pretty}
+
+/* ===== the mini mock: every pairing renders this same set ===== */
+.mk{--d:system-ui;--t:system-ui;--dw:800;--dt:-.035em;--dv:normal;--tv:normal;--dfs:normal;
+  font-family:var(--t);font-variation-settings:var(--tv);border-radius:30px;overflow:hidden;background:var(--canvas);box-shadow:0 0 0 1px rgba(40,10,20,.06),0 2px 4px rgba(60,20,30,.05),0 18px 40px rgba(60,20,30,.12)}
+.mk .D{font-family:var(--d);font-variation-settings:var(--dv);font-feature-settings:var(--dfs);font-weight:var(--dw)}
+.stg{position:relative;color:#fff;padding:20px 18px 22px;border-radius:0 0 30px 30px;background:radial-gradient(85% 60% at 104% -4%,#FF3D8A 0%,transparent 70%),radial-gradient(90% 60% at -12% 104%,#A10849 0%,transparent 70%),linear-gradient(168deg,#E3126A 0%,#C30C59 100%)}
+.hello{margin:0 0 16px;font-size:40px;line-height:.98;letter-spacing:var(--dt);text-wrap:balance}
+.hello span{display:block;font-family:var(--t);font-variation-settings:var(--tv);font-feature-settings:normal;font-size:15px;font-weight:600;letter-spacing:0;line-height:1.2;color:rgba(255,255,255,.88);margin-bottom:8px}
+.hello em{font-style:normal;color:#FFE27A}
+.sbox{height:48px;border-radius:16px;background:#fff;color:#8A817E;display:flex;align-items:center;gap:10px;padding:0 14px;font-size:15px;font-weight:500;box-shadow:0 12px 28px rgba(70,0,30,.28)}
+.cv{padding:22px 16px 18px}
+.ov{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-deep);margin-bottom:6px}
+.h2{margin:0;font-size:25px;line-height:1.04;letter-spacing:calc(var(--dt) + .005em);text-wrap:balance}
+.sub{color:var(--ink3);font-size:13.5px;margin-top:5px;line-height:1.35}
+.duo{display:grid;grid-template-columns:150px 1fr;gap:12px;margin-top:16px;align-items:stretch}
+.dish{background:#fff;border-radius:26px;padding:12px 10px;box-shadow:0 1px 2px rgba(60,20,30,.05),0 6px 18px rgba(60,20,30,.07);position:relative}
+.plate{position:relative;margin:2px 8px 0;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#F4EEEC;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(40,10,0,.07),0 16px 22px -8px rgba(70,20,30,.42)}
+.plate img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);filter:saturate(1.08) contrast(1.05)}
+.dish .bd{padding:12px 4px 0}
+.vg{width:12px;height:12px;border:1.5px solid var(--green);border-radius:3px;display:inline-grid;place-items:center;vertical-align:-1px;margin-right:5px}
+.vg::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--green)}
+.nm{font-size:14px;font-weight:650;line-height:1.25;letter-spacing:-.005em}
+.meta{font-size:12px;color:var(--ink3);font-weight:500;margin-top:2px}
+.pr{font-size:19px;letter-spacing:-.02em;margin-top:6px;font-variant-numeric:tabular-nums lining-nums;line-height:1}
+.pr i,.tot i,.mr i{font-style:normal;font-size:.78em;margin-right:1px;letter-spacing:0;position:relative;top:-.06em}
+.side{display:flex;flex-direction:column;gap:10px}
+.menu{background:#fff;border-radius:22px;padding:6px 14px;box-shadow:0 1px 2px rgba(60,20,30,.05),0 6px 18px rgba(60,20,30,.07);flex:1}
+.menu .lb{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);padding:8px 0 4px}
+.mr{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:13px;font-weight:550}
+.mr:first-of-type{border-top:0}
+.mr span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr b{font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:15px;font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.01em}
+.add{height:44px;border-radius:22px;background:var(--brand-deep);color:#fff;font-size:15px;font-weight:700;letter-spacing:-.005em;display:flex;align-items:center;justify-content:center;gap:6px;box-shadow:0 8px 18px rgba(255,41,125,.3)}
+.cart{margin-top:14px;height:60px;border-radius:20px;background:var(--brand-deep);color:#fff;display:flex;align-items:center;gap:12px;padding:0 8px 0 10px;box-shadow:0 14px 30px rgba(209,15,91,.32)}
+.cart .cnt{width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:18px;font-variant-numeric:tabular-nums}
+.cart .tt{flex:1;line-height:1.1}
+.cart small{display:block;font-size:12px;font-weight:600;color:rgba(255,255,255,.85);margin-bottom:2px}
+.tot{font-size:19px;letter-spacing:-.02em;font-variant-numeric:tabular-nums lining-nums}
+.cart .view{height:44px;border-radius:14px;background:#fff;color:var(--brand-deep);font-size:14.5px;font-weight:750;display:flex;align-items:center;gap:4px;padding:0 14px}
+.tabbar{margin:16px 2px 0;border-radius:30px;background:rgba(255,252,250,.9);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 0 0 1px rgba(40,10,20,.06),0 12px 30px rgba(60,20,30,.14);display:grid;grid-template-columns:repeat(4,1fr);padding:6px;gap:2px}
+.tabbar span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:24px;font-size:11px;font-weight:650;letter-spacing:.01em;color:#6F6663}
+.tabbar span.on{color:var(--brand-deep);background:var(--brand-soft)}
+.spec{display:flex;justify-content:space-between;align-items:baseline;margin:14px 4px 0;padding-top:12px;border-top:1px dashed #E6D9D4;color:var(--ink3);font-size:12px}
+.spec b{font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:22px;color:var(--ink);letter-spacing:-.01em;font-variant-numeric:tabular-nums lining-nums}
+
+/* ===== the five pairings + reference ===== */
+/* A — Plus Jakarta Sans */
+#A .mk{--d:"Plus Jakarta Sans";--t:"Plus Jakarta Sans";--dw:800;--dt:-.04em}
+/* B — Mona Sans */
+#B .mk{--d:"Mona Sans";--t:"Mona Sans";--dw:800;--dt:-.035em;--dv:"wdth" 112;--tv:"wdth" 100}
+/* C — Fraunces + Schibsted Grotesk (Fraunces has no tabular figures, so prices use the sans) */
+#C .mk{--d:"Fraunces";--t:"Schibsted Grotesk";--dw:700;--dt:-.025em;--dv:"SOFT" 100,"WONK" 0,"opsz" 72}
+#C .pr,#C .mr b,#C .spec b,#C .tot,#C .cnt{font-family:var(--t);font-variation-settings:normal;font-weight:800}
+/* D — Anek Latin + Mukta */
+#D .mk{--d:"Anek Latin";--t:"Mukta";--dw:750;--dt:-.02em;--dv:"wdth" 108}
+#D .hello{font-size:42px;line-height:.94}
+/* E — Parkinsans + Manrope (Parkinsans has no tabular figures, so prices use Manrope) */
+#E .mk{--d:"Parkinsans";--t:"Manrope";--dw:750;--dt:-.03em}
+#E .pr,#E .mr b,#E .spec b,#E .tot,#E .cnt{font-family:var(--t);font-weight:800}
+/* Current v11 */
+#V .mk{--d:"Bricolage Grotesque";--t:"Figtree";--dw:800;--dt:-.04em}
+#V .nm,#V .add{font-weight:700}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="intro">
+    <div class="k">Ownly · Type, round v12</div>
+    <h1>Five pairings, one Home</h1>
+    <p>Each pairing gets the same pieces: the greeting, a real dish and price, a section header, the buttons and the tab bar. Every face here has the <b>₹</b> sign built in (no fallback), weights 400–800, and every price is set in a face with true tabular figures. <b>A is recommended.</b> The current v11 pairing is at the end for reference.</p>
+  </header>
+
+  <div class="jump"><nav aria-label="Jump to pairing">
+    <a href="#A" class="rec" aria-label="A, recommended">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#V" class="ref">v11</a>
+  </nav></div>
+
+  <template id="mock">
+    <div class="mk">
+      <div class="stg">
+        <h3 class="hello D"><span>Good afternoon</span>What’s for <em>lunch</em>?</h3>
+        <div class="sbox"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search dishes or restaurants</div>
+      </div>
+      <div class="cv">
+        <div class="ov">Ranked near you</div>
+        <h4 class="h2 D">Top restaurants near you</h4>
+        <div class="sub">Babai Tiffins · South Indian</div>
+        <div class="duo">
+          <div class="dish">
+            <div class="plate"><img src="images/d-c0e4a7fc9f.jpg" alt="Plain Dosa" loading="lazy"></div>
+            <div class="bd">
+              <div class="nm"><i class="vg" aria-label="Veg"></i>Plain Dosa (2 Pcs)</div>
+              <div class="meta">Babai Tiffins</div>
+              <div class="pr D"><i>₹</i>89</div>
+            </div>
+          </div>
+          <div class="side">
+            <div class="menu">
+              <div class="lb">Bestsellers</div>
+              <div class="mr"><span>Idli (3 Pcs)</span><b><i>₹</i>79</b></div>
+              <div class="mr"><span>Plain Dosa</span><b><i>₹</i>89</b></div>
+              <div class="mr"><span>Ghee Karam Dosa</span><b><i>₹</i>109</b></div>
+            </div>
+            <div class="add"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add</div>
+          </div>
+        </div>
+        <div class="cart">
+          <div class="cnt D">2</div>
+          <div class="tt"><small>2 items · Babai Tiffins</small><div class="tot D"><i>₹</i>178</div></div>
+          <div class="view">View cart<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></div>
+        </div>
+        <div class="tabbar" aria-hidden="true">
+          <span class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M10.6 2.6a2 2 0 0 1 2.8 0l7.4 7.2c.4.4.6.9.6 1.4V20a2 2 0 0 1-2 2h-4v-6h-6v6H5a2 2 0 0 1-2-2v-8.8c0-.5.2-1 .6-1.4l7-7.2Z"/></svg>Home</span>
+          <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search</span>
+          <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1 18H7L6 3Z"/><path d="M9 8h6"/></svg>Orders</span>
+          <span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Profile</span>
+        </div>
+        <div class="spec"><span>Figures, tabular</span><b>₹ 0123456789</b></div>
+      </div>
+    </div>
+  </template>
+
+  <section class="pair rec" id="A" aria-labelledby="A-h">
+    <div class="ph"><div class="badge" aria-hidden="true">A</div><div><h2 id="A-h">Plus Jakarta Sans<small>Display 800 · Text 500–700 · one family</small></h2><span class="tagrec">Recommended</span></div></div>
+    <p class="why">Warm geometric with open, friendly curves and a confident ExtraBold: the closest free cousin of the premium Gilroy and Circular look, with a clean ₹ and steady tabular prices.</p>
+    <div class="slot"></div>
+  </section>
+
+  <section class="pair" id="B" aria-labelledby="B-h">
+    <div class="ph"><div class="badge" aria-hidden="true">B</div><div><h2 id="B-h">Mona Sans<small>Display 800 at width 112 · Text 400–700 at width 100</small></h2></div></div>
+    <p class="why">The most “Apple” option: a precise grotesque superfamily whose width axis gives headlines extra presence while body text stays crisp and neutral.</p>
+    <div class="slot"></div>
+  </section>
+
+  <section class="pair" id="C" aria-labelledby="C-h">
+    <div class="ph"><div class="badge" aria-hidden="true">C</div><div><h2 id="C-h">Fraunces + Schibsted Grotesk<small>Soft serif display 700 · grotesque text and prices 400–800</small></h2></div></div>
+    <p class="why">Food-magazine warmth: a soft, round serif for greetings and prices gives appetite and craft, with a crisp newsroom grotesque doing the reading and the prices.</p>
+    <div class="slot"></div>
+  </section>
+
+  <section class="pair" id="D" aria-labelledby="D-h">
+    <div class="ph"><div class="badge" aria-hidden="true">D</div><div><h2 id="D-h">Anek Latin + Mukta<small>Display 750 at width 108 · Text 400–700</small></h2></div></div>
+    <p class="why">Designed in India by Ek Type, both built around Indian scripts and the ₹ sign: a home-grown voice with a punchy, slightly squared display.</p>
+    <div class="slot"></div>
+  </section>
+
+  <section class="pair" id="E" aria-labelledby="E-h">
+    <div class="ph"><div class="badge" aria-hidden="true">E</div><div><h2 id="E-h">Parkinsans + Manrope<small>Display 750 · Text and prices 400–800</small></h2></div></div>
+    <p class="why">The most playful option: Parkinsans’ round, bouncy forms feel like a snack brand, with a clear, compact sans underneath for menus and prices.</p>
+    <div class="slot"></div>
+  </section>
+
+  <section class="pair ref" id="V" aria-labelledby="V-h">
+    <div class="ph"><div class="badge" aria-hidden="true">v11</div><div><h2 id="V-h">Current (v11)<small>Bricolage Grotesque 800 + Figtree 400–800</small></h2></div></div>
+    <p class="why">For reference. Bricolage’s quirky ink-trap shapes and tight tracking fight the plates for attention, and Figtree on its own reads as generic.</p>
+    <div class="slot"></div>
+  </section>
+</main>
+<script>
+  var t=document.getElementById('mock');
+  document.querySelectorAll('.slot').forEach(function(s){s.replaceWith(t.content.cloneNode(true))});
+</script>
+</body>
+</html>

@@ -324,6 +324,7 @@ h1,h2,h3{margin:0;font-family:var(--d)}
 .note{position:fixed;left:50%;top:72px;transform:translate(-50%,-160%);visibility:hidden;opacity:0;background:var(--ink);color:#fff;font-size:13px;font-weight:600;border-radius:14px;padding:10px 14px;transition:transform .35s var(--spring);z-index:40;max-width:90vw}
 .note.on{transform:translate(-50%,0);visibility:visible;opacity:1}
 .note:empty{display:none}
+.note{z-index:50}
 
 /* add-to-cart fly */
 .fly{position:fixed;z-index:60;width:14px;height:14px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 25%,transparent);pointer-events:none;left:0;top:0}
@@ -524,6 +525,148 @@ h1,h2,h3{margin:0;font-family:var(--d)}
 .lnk{font:inherit;color:inherit;text-decoration:underline;text-decoration-color:rgba(0,0,0,.25);text-underline-offset:3px;min-height:44px;margin:-13px 0;padding:13px 0}
 :root.rp-open .tabbar{visibility:hidden}
 
+/* ===== v11: calmer middle, editorial tabs, one browse system, sheets, richer menus ===== */
+/* ₹149: a yellow card on the canvas, the dishes sit on the canvas under it */
+.p149{background:none;margin:40px 0 0;padding:0;overflow:visible}
+.p149c{margin:0 16px 16px;background:var(--sun);border-radius:36px;overflow:hidden;position:relative;padding-bottom:18px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 20px 40px -20px rgba(150,95,0,.45)}
+.p149 .art{height:150px}
+.p149 .dish{box-shadow:var(--sh1)}
+.p149 .dish .meta{color:var(--ink3)}
+.p149 .go{bottom:18px}
+/* price story: an inset berry card, its restaurants on the canvas */
+.why{margin:40px 16px 0;border-radius:36px;padding-bottom:26px;box-shadow:0 24px 50px -24px rgba(106,1,50,.6)}
+.why .art{height:190px}
+.gpl{padding-top:30px}
+.gpl .rc{background:#fff;color:var(--ink);box-shadow:var(--sh1)}
+.gpl .rc .k{color:var(--brand-deep);font-size:34px;transition:color .35s}
+.gpl .rc .kl2{color:var(--ink3);opacity:1}
+.gpl .rc .row{color:var(--ink3)}
+.gpl .rc .pl{box-shadow:0 0 0 5px #fff,0 0 0 6px rgba(40,10,0,.06),0 18px 26px -10px rgba(70,20,30,.45)}
+.gpl .rc .rtg{background:rgba(255,255,255,.9);color:var(--ink)}
+.gpl .rc .rtg svg{color:var(--green)}
+/* your kind of food: editorial text tabs instead of a grey segmented control */
+.seg{background:none;padding:0;margin:0 16px 16px;gap:22px;border-bottom:1px solid var(--line)}
+.seg .pill{display:none}
+.tab{flex:none;height:46px;border-radius:0;font-family:var(--d);font-size:19px;font-weight:800;letter-spacing:-.025em;color:var(--ink3);position:relative}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;border-radius:3px;background:var(--brand);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--spring),background .35s}
+.tab[aria-selected=true]{color:var(--ink)}
+.tab[aria-selected=true]::after{transform:none}
+/* cuisines: same vivid tiles as the cravings, art blended into each colour */
+.cuis{gap:14px 10px}
+.cu .ic{background:var(--c,#FFD6E6);box-shadow:none;border-radius:28px;display:grid;place-items:center}
+.cu .ic img{width:112%;height:112%;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(closest-side,#000 64%,transparent 100%);mask-image:radial-gradient(closest-side,#000 64%,transparent 100%)}
+.cu{color:var(--ink)}
+.cuh{color:var(--ink2)}
+/* top 10: keep the meta on one line */
+.rk .row{flex-wrap:nowrap}
+.rk .row>span{flex:none}
+.lgd{margin-top:3px;font-size:12.5px}.lgd .promo{color:#0B6B3A;font-weight:800;display:inline-flex;align-items:center;gap:4px}.lgd .promo i{width:6px;height:6px;border-radius:50%;background:#16A34A}
+.rk .promo{display:inline-flex;align-items:center;gap:4px}
+.rk .promo i{width:6px;height:6px;border-radius:50%;background:#16A34A}
+/* tappable dish photos and names */
+button.ph{display:block;width:100%;padding:0;cursor:pointer}
+.nmb{font:inherit;text-align:left;display:block;width:100%}
+/* bottom sheets: dish detail and cart */
+.scrim{position:fixed;inset:0;z-index:44;background:rgba(22,10,14,.42);opacity:0;transition:opacity .3s}
+.scrim.on{opacity:1}
+.sheet{position:fixed;left:50%;bottom:0;width:100%;max-width:430px;z-index:45;background:var(--canvas);border-radius:32px 32px 0 0;transform:translate(-50%,105%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s;max-height:88vh;overflow-y:auto;overscroll-behavior:contain;padding:10px 0 calc(24px + env(safe-area-inset-bottom));box-shadow:0 -20px 60px rgba(40,10,20,.25)}
+.sheet.on{transform:translate(-50%,0);visibility:visible;transition:transform .45s var(--spring)}
+.grab{display:block;width:40px;height:5px;border-radius:3px;background:#DCCFCB;margin:0 auto 6px}
+.shx{position:absolute;right:12px;top:12px;background:#fff;color:var(--ink);box-shadow:var(--sh1);border-radius:50%;z-index:2}
+.dsh{text-align:center;padding:14px 20px 0}
+.dsh .bigp{width:236px;height:236px;margin:6px auto 0;border-radius:50%;padding:22px;background:radial-gradient(circle at 50% 30%,#fff 0%,#FFF6F9 55%,color-mix(in srgb,var(--brand-soft) 80%,#fff) 100%);box-shadow:0 0 0 1px rgba(120,10,50,.06),0 30px 50px -22px color-mix(in srgb,var(--st-low) 70%,transparent)}
+.dsh .bigp .ph{width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px #fff,0 18px 26px -10px rgba(90,10,40,.5);background:#F4EEEC}
+.dsh .bigp img{width:100%;height:100%;object-fit:cover;transform:scale(1.16);filter:saturate(1.08) contrast(1.05)}
+.dsh .bigp .ini{font-size:84px}
+.dsh .from{margin-top:18px;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--brand-deep)}
+.dsh h2{font-size:27px;line-height:1.04;letter-spacing:-.035em;margin:6px auto 0;max-width:320px}
+.dsh h2 .vg{vertical-align:4px;margin-right:8px}
+.dsh p{margin:10px auto 0;max-width:330px;font-size:14px;line-height:1.45;color:var(--ink2)}
+.dsh .bst{display:inline-block;margin-top:10px;background:#FFF1C9;color:#6B4A00;font-size:12px;font-weight:800;border-radius:9px;padding:4px 9px}
+.dsh .row2{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:20px}
+.dsh .row2>b{font-family:var(--d);font-size:30px;font-weight:800;letter-spacing:-.035em}
+.dsh .qty{position:static;box-shadow:0 10px 22px -6px color-mix(in srgb,var(--brand) 60%,transparent)}
+.dsh .qty .add{width:auto;background:var(--brand-deep);color:#fff;height:50px;padding:0 26px;border-radius:25px;font-weight:800;font-size:15px;display:flex;gap:4px}
+.dsh .qty.on{height:50px;border-radius:25px;background:var(--brand-deep)}.dsh .qty.on button{height:50px;width:46px}
+.dsh .fx{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:20px}
+.dsh .fx span{font-size:12px;font-weight:700;color:#0B6B3A;background:#E6F6EC;border-radius:12px;padding:6px 10px}
+.csh{padding:6px 16px 0}
+.csh h2{font-size:28px;letter-spacing:-.04em;padding:6px 52px 4px 4px}
+.csh .sub{padding:0 4px 12px}
+.cl{background:#fff;border-radius:24px;box-shadow:var(--sh1);padding:4px 14px}
+.cli{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.cli:first-child{border-top:0}
+.cli .ph{width:52px;height:52px;border-radius:50%;overflow:hidden;flex:none;background:#F4EEEC;box-shadow:0 0 0 3px #fff,0 0 0 4px rgba(40,10,0,.06)}
+.cli .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
+.cli .tx{flex:1}
+.cli h3{font-family:Figtree,sans-serif;font-size:14.5px;font-weight:700;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cli small{display:block;font-size:12px;color:var(--ink3);margin-top:2px}
+.cli .qty{position:static;height:38px;background:var(--brand-deep);box-shadow:none}
+.cli .qty.on button{height:38px;width:34px}
+.cli .lp{font-family:var(--d);font-weight:800;font-size:15px;min-width:58px;text-align:right}
+.bill{margin-top:12px;background:#fff;border-radius:24px;box-shadow:var(--sh1);padding:6px 16px}
+.bill div{display:flex;justify-content:space-between;padding:10px 0;font-size:14px;color:var(--ink2);font-weight:600}
+.bill div+div{border-top:1px dashed #E9DCD6}
+.bill b{font-family:var(--d);color:var(--ink)}
+.bill .z b{color:var(--green)}
+.bill .t{font-size:16px;color:var(--ink)}.bill .t b{font-size:20px}
+.ckt{margin-top:14px;width:100%;height:56px;border-radius:20px;background:var(--brand-deep);color:#fff;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 14px 28px -10px color-mix(in srgb,var(--brand) 70%,transparent);transition:background .35s}
+.csh .fine{font-size:12px;color:var(--ink3);text-align:center;margin-top:10px}
+/* initial plates for dishes without a photo */
+.ini{display:grid!important;place-items:center;font-family:var(--d);font-weight:800;font-size:34px;letter-spacing:-.04em;color:var(--ic,#B30C4E);background:radial-gradient(circle at 50% 35%,#fff 0%,var(--it,#FFE3EE) 75%)!important}
+/* restaurant menu rows */
+.mi .pw.sm{width:88px;padding-bottom:16px}
+.mi .pw.sm .ph{box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(40,10,0,.06),0 10px 16px -8px rgba(70,20,30,.3)}
+.more{margin:6px 0 0;width:100%;height:48px;border-radius:16px;background:#fff;box-shadow:inset 0 0 0 1.5px #EADFDB;font-weight:800;font-size:14px;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:6px}
+.rpgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:6px 16px 0}
+.rpgrid .dish{width:auto}
+.rpsec .tint{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--it);box-shadow:inset 0 0 0 2px var(--ic);flex:none;align-self:center}
+
+/* ===== v11: dinner theme — after 7 pm the table goes dark and the plates glow (also ?theme=night) ===== */
+:root[data-theme=night]{color-scheme:dark;--canvas:#140D0F;--card:#221719;--ink:#F8EEEA;--ink2:#DCCFCB;--ink3:#AB9E9A;--line:#35272B;--brand-soft:#3A1424;--wash:#3A1424;--hi:#FF6FA5;--ok:#4ADE80;
+  --st-a:#8A0D45;--st-b:#3E0620;--st-glow:#FF2E86;--st-low:#14030B;
+  --sh1:0 1px 2px rgba(0,0,0,.35),0 8px 22px rgba(0,0,0,.4);--sh2:0 2px 4px rgba(0,0,0,.4),0 18px 40px rgba(0,0,0,.5)}
+:root[data-theme=night][data-veg="1"]{--st-a:#0C6331;--st-b:#05301A;--st-glow:#22C25E;--st-low:#021208;--brand-soft:#11301E;--hi:#4ADE80}
+:root[data-theme=night] body,:root[data-theme=night] html{background:#0A0607}
+:root[data-theme=night] .dish,:root[data-theme=night] .go,:root[data-theme=night] .trust,:root[data-theme=night] .oc,:root[data-theme=night] .chip,:root[data-theme=night] .rptags span,:root[data-theme=night] .rpst,:root[data-theme=night] .rpnote,:root[data-theme=night] .cl,:root[data-theme=night] .bill,:root[data-theme=night] .more,:root[data-theme=night] .gpl .rc,:root[data-theme=night] .search,:root[data-theme=night] .veg,:root[data-theme=night] .shx,:root[data-theme=night] .chev{background:var(--card);color:var(--ink)}
+:root[data-theme=night] .chip,:root[data-theme=night] .rptags span,:root[data-theme=night] .more,:root[data-theme=night] .rpnote{box-shadow:inset 0 0 0 1.5px var(--line)}
+:root[data-theme=night] .chip[aria-pressed=true]{background:var(--ink);color:#140D0F;box-shadow:none}
+:root[data-theme=night] .top .search,:root[data-theme=night] .top .veg{box-shadow:0 14px 34px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.06)}
+:root[data-theme=night] .search input::placeholder{color:#9C8E8A}
+:root[data-theme=night] .sw{background:#4A3B3F}
+:root[data-theme=night] .veg,:root[data-theme=night] .trust button:last-child b,:root[data-theme=night] .bill .z b,:root[data-theme=night] .promo,:root[data-theme=night] .lgd .promo{color:var(--ok)}
+:root[data-theme=night] .ov,:root[data-theme=night] .pko,:root[data-theme=night] .dsh .from,:root[data-theme=night] .trust button:first-child b,:root[data-theme=night] .cu[aria-pressed=true],:root[data-theme=night] .gpl .rc .k,:root[data-theme=night] .rcp.us h3{color:var(--hi)}
+:root[data-theme=night] .rcp.us h3{color:#B30C4E}
+:root[data-theme=night] .rphero .ov{color:#FFE27A}
+:root[data-theme=night] .forest .ov{color:#7EE2AE}
+:root[data-theme=night] .why .hd .ov{color:#FF9CC4}
+:root[data-theme=night] .mi .bs{color:#FFB74D}
+:root[data-theme=night] .rk,:root[data-theme=night] .mi{border-color:var(--line)}
+:root[data-theme=night] .cart{background:#2B1C21;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 18px 40px rgba(0,0,0,.55)}
+:root[data-theme=night] .cart .view{color:#140D0F}
+:root[data-theme=night] .allbtn{background:var(--brand-deep);color:#fff}
+:root[data-theme=night] .pick,:root[data-theme=night] .note{background:var(--ink);color:#140D0F}
+:root[data-theme=night] .pkn{color:#140D0F}
+:root[data-theme=night] .oc .mos{background:radial-gradient(120% 90% at 30% 0%,#3B1B25,#24121A)}
+:root[data-theme=night] .tabbar{background:rgba(34,23,26,.82);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),0 14px 36px rgba(0,0,0,.5)}
+:root[data-theme=night] .tabbar button{color:#AB9E9A}
+:root[data-theme=night] .tabbar button[aria-current=page]{color:var(--hi);background:var(--brand-soft)}
+:root[data-theme=night] .mini{background:linear-gradient(var(--st-b) 0 env(safe-area-inset-top),rgba(20,13,15,.84) env(safe-area-inset-top));border-color:rgba(255,255,255,.06)}
+:root[data-theme=night] .rpbar.solid{background:rgba(20,13,15,.88);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+:root[data-theme=night] .bar{background:linear-gradient(var(--canvas) 80%,rgba(20,13,15,0))}
+:root[data-theme=night] .rptb{background:linear-gradient(var(--canvas) 86%,rgba(20,13,15,0))}
+:root[data-theme=night] .sk{background:linear-gradient(90deg,#221719 25%,#2C1F22 50%,#221719 75%);background-size:200% 100%}
+:root[data-theme=night] .dish .ph,:root[data-theme=night] .mi .ph,:root[data-theme=night] .kl .ph{box-shadow:0 0 0 4px #FBF4F1,0 16px 24px -8px rgba(0,0,0,.7)}
+:root[data-theme=night] .p149c{box-shadow:0 24px 50px -24px rgba(255,190,40,.35)}
+:root[data-theme=night] .tab::after{background:var(--hi)}
+:root[data-theme=night] .grab{background:#4A3B3F}
+:root[data-theme=night] .foot b{color:var(--hi)}
+:root[data-theme=night] .lnk{text-decoration-color:rgba(255,255,255,.35)}
+:root[data-theme=night] .pkst::before{box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 80px -10px color-mix(in srgb,var(--st-glow) 55%,transparent),0 34px 60px -18px rgba(0,0,0,.8)}
+
+:root[data-theme=night] .rk .dish{background:none;box-shadow:none}
+:root[data-theme=night] .rpbar.solid .ibtn{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
+:root[data-theme=night] .rk .dish .ph{box-shadow:0 0 0 4px #FBF4F1,0 14px 20px -8px rgba(0,0,0,.7)}
 /* skeleton */
 .sk{background:linear-gradient(90deg,#F2EAE7 25%,#FBF6F4 50%,#F2EAE7 75%);background-size:200% 100%;animation:sh 1.2s infinite linear;border-radius:24px}
 @keyframes sh{to{background-position:-200% 0}}
@@ -542,7 +685,10 @@ html,body{overscroll-behavior-y:none}
 </style>
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');
+/* v11 dinner theme: dark after 7 pm (until 5 am); ?theme=night or ?theme=day forces it */
+(function(){ var q=(location.search.match(/theme=(night|day)/)||[])[1], h=new Date().getHours(); var night = q ? q==='night' : (h>=19 || h<5);
+  if (night) { document.documentElement.dataset.theme='night'; var m=document.querySelector('meta[name=theme-color]'); if (m) m.content='#3E0620'; } })();</script>
 <div class="app">
   <div class="mini" id="mini" aria-hidden="true">
     <b>Koramangala</b>
@@ -623,6 +769,7 @@ html,body{overscroll-behavior-y:none}
   </section>
 
   <section class="p149" aria-labelledby="best-h">
+    <div class="p149c">
     <div class="art" role="img" aria-label="Samosas, a cup of chai and a pink price tag"></div>
     <div class="hd2">
       <div class="big" aria-hidden="true"><sup>₹</sup>149</div>
@@ -630,6 +777,7 @@ html,body{overscroll-behavior-y:none}
       <h2 id="best-h">Bestsellers that<br>cost less here</h2>
       <div class="sub" id="bcount">Real bestsellers near you</div>
       <button class="go press" type="button" data-say="Opens all bestsellers under ₹149" aria-label="See all bestsellers under ₹149">All<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
     </div>
     <div class="rail" id="best"></div>
   </section>
@@ -651,7 +799,9 @@ html,body{overscroll-behavior-y:none}
           <div class="tot">So you pay<b>5–25% less</b></div></div>
       </div>
     </div>
-    <div class="gp" aria-labelledby="gp-h">
+  </section>
+  <section class="sec gpl" aria-labelledby="gp-h">
+    <div>
       <div class="hd">
         <div><div class="ov">Where it shows</div><h2 id="gp-h">Good food, better prices</h2></div>
         <button class="go press" type="button" data-filter="deal" aria-label="See all lowest price restaurants">All<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
@@ -661,7 +811,7 @@ html,body{overscroll-behavior-y:none}
   </section>
 
   <section class="sec" aria-labelledby="all-h">
-    <div class="tophd"><span class="ten" aria-hidden="true">10</span><div class="ov">Ranked near you</div><h2 id="all-h">Top restaurants near you</h2><div class="sub" id="cnt"></div></div>
+    <div class="tophd"><span class="ten" aria-hidden="true">10</span><div class="ov">Ranked near you</div><h2 id="all-h">Top restaurants near you</h2><div class="sub" id="cnt"></div><div class="sub lgd"><span class="promo"><i aria-hidden="true"></i>Green time</span> = on the 30-min promise</div></div>
     <div class="bar"><div class="chips" id="chips"></div></div>
     <div class="list" id="list"></div>
     <button class="allbtn press" type="button" id="allbtn" data-say="Opens all restaurants">See all restaurants <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
@@ -680,7 +830,7 @@ html,body{overscroll-behavior-y:none}
   <div class="cart" id="cart" aria-live="polite">
     <span class="cnt num" id="cartC">1</span>
     <span class="tt"><small id="cartN">1 item added</small><b class="num" id="cartT">₹0</b></span>
-    <button class="view press" type="button" data-say="Opens cart">View cart <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button class="view press" type="button" id="viewcart">View cart <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
   </div>
   <nav class="tabbar" aria-label="Main">
     <button type="button" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.6 2.6a2 2 0 0 1 2.8 0l7.4 7.2c.4.4.6.9.6 1.4V20a2 2 0 0 1-2 2h-4v-6h-6v6H5a2 2 0 0 1-2-2v-8.8c0-.5.2-1 .6-1.4l7-7.2Z"/></svg>Home</button>
@@ -692,6 +842,8 @@ html,body{overscroll-behavior-y:none}
     <div class="rpbar" id="rpbar"><button class="ibtn press" type="button" id="rpback" aria-label="Back to Home"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><b id="rpbt"></b><button class="ibtn press" type="button" id="rpfind" aria-label="Search this menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
     <div class="rpsc" id="rpsc"></div>
   </div>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-h" aria-hidden="true"><span class="grab" aria-hidden="true"></span><button class="ibtn shx press" type="button" id="shx" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div id="shb"></div></div>
   <div class="note" id="note" role="status"></div>
 </div>
 
@@ -744,7 +896,7 @@ const qtyHTML = (d, label) => {
 const DISH = new Map();
 function addItem(d, n=1){ const k=keyOf(d); const c=cart.get(k)||{name:d.name,price:Math.round((+d.price||0)*100)/100,qty:0}; c.qty+=n; cart.set(k,c); }
 function setQty(k, delta){ const c=cart.get(k); if(!c) return; c.qty+=delta; if(c.qty<=0) cart.delete(k); }
-function refreshQty(k){ $$(`[data-k="${CSS.escape(k)}"]`).forEach(el => { el.innerHTML = qtyHTML(DISH.get(k), !!el.closest('.pkf')); if(!reduce.matches) el.firstElementChild.classList.add('pop'); }); drawCart(); }
+function refreshQty(k){ $$(`[data-k="${CSS.escape(k)}"]`).forEach(el => { el.innerHTML = qtyHTML(DISH.get(k), !!el.closest('.pkf,.dsh,.mi')); if(!reduce.matches) el.firstElementChild.classList.add('pop'); }); drawCart(); }
 function fly(from){
   if (reduce.matches || !from.animate) return;
   const a = from.getBoundingClientRect(), wasOn = $('#cart').classList.contains('on');
@@ -759,12 +911,13 @@ function drawCart(){
   $('#cartC').textContent = n;
   $('#cartN').textContent = `${n} item${n===1?'':'s'} · ₹0 packaging`;
   $('#cartT').textContent = rs(Math.round(t*100)/100);
+  if (SH === 'cart') { if (n) drawCartSheet(); else closeSheet(); }
 }
 
 /* --- cards --- */
 const dishCard = (d, meta, pick, fav) => { DISH.set(keyOf(d), d); return `
   <article class="dish">
-    <div class="pw"><div class="ph">${img(d, d.name)}</div>${pick?`<span class="pick">${esc(pick)}</span>`:''}${fav?`<span class="heart" role="img" aria-label="Favourite">${heartF}</span>`:''}<span data-k="${esc(keyOf(d))}">${qtyHTML(d)}</span></div>
+    <div class="pw"><button class="ph" type="button" data-dish="${esc(keyOf(d))}" aria-label="About ${esc(title(d.name))}">${img(d, '')}</button>${pick?`<span class="pick">${esc(pick)}</span>`:''}${fav?`<span class="heart" role="img" aria-label="Favourite">${heartF}</span>`:''}<span data-k="${esc(keyOf(d))}">${qtyHTML(d)}</span></div>
     <div class="bd"><div class="nm">${vegMark(d.veg)}${esc(title(d.name))}</div><div class="pr num">${esc(rs(d.price))}</div>${meta?`<div class="meta">${esc(meta)}</div>`:''}</div>
   </article>`; };
 const rChip = r => r.rating ? `<span class="chipR">${star}${r.rating.toFixed(1)}${r.ratings?`<span style="font-weight:600;color:var(--ink3)">&nbsp;(${kfmt(r.ratings)})</span>`:''}</span>` : '<span class="chipR">New</span>';
@@ -796,7 +949,7 @@ function drawBest(){ const items = bestUnder().filter(okVeg); $('#bcount').textC
 function drawGP(){ $('#gp').innerHTML = withImg(D.restaurants).filter(r => (r.markers||[]).includes('Lowest Price')).sort((a,b)=>(b.rating||0)-(a.rating||0)).map(r => rcard(r, 'deal')).join(''); }
 function drawKL(){ $('#kl').innerHTML = withImg(D.knownLoved.items).map(r => ({r, d: sigDish(r)})).sort((a,b) => !!b.d - !!a.d).map(({r, d}) => `<button class="kl press" type="button" data-res="${esc(r.name)}" aria-label="${esc(title(r.name))}${d?`, known for ${esc(title(d.name))}`:''}"><span class="ph">${d ? img(d, '') : img(r)}</span><b>${esc(title(r.name))}</b><span>${r.rating?`★ ${r.rating.toFixed(1)} · `:''}${esc(r.eta)} min</span></button>`).join(''); }
 const CU_ART = {'Biryani':'biryani','South Indian':'southindian','North Indian':'northindian','Burger':'burger','Pizza':'pizza','Chinese':'chinese','Rolls':'rolls','Desserts':'desserts'};
-function drawCuis(){ $('#cuis').innerHTML = Object.keys(CU_ART).filter(l => D.cuisines.some(c=>c.label===l)).map(l => `<button class="cu press" type="button" data-cu="${esc(l)}" aria-pressed="${state.cuisine===l}"><span class="ic"><img src="${ART}cu-${CU_ART[l]}.jpg" alt="" loading="lazy"></span>${esc(l)}</button>`).join(''); }
+function drawCuis(){ $('#cuis').innerHTML = Object.keys(CU_ART).filter(l => D.cuisines.some(c=>c.label===l)).map((l,i) => `<button class="cu press" type="button" data-cu="${esc(l)}" aria-pressed="${state.cuisine===l}" style="--c:${['#FFD3E4','#FFE89A','#C9F3DA','#D8E8FF','#ECE0FF','#FFDCC7','#C9F3DA','#FFD3E4'][i]}"><span class="ic"><img src="${ART}cu-${CU_ART[l]}.jpg" alt="" loading="lazy"></span>${esc(l)}</button>`).join(''); }
 
 function topRids(){ return Object.keys(M).filter(id => byId[id]).sort((a,b)=>(byId[b].rating||0)-(byId[a].rating||0)); }
 function forYouDishes(){
@@ -883,7 +1036,7 @@ function resRow(r){
     <button class="h" type="button" data-res="${esc(r.name)}" aria-label="Number ${n}: ${esc(title(r.name))}">
       <span class="n num" aria-hidden="true">${String(n).padStart(2,'0')}</span>
       <span class="tx"><h3>${esc(title(r.name))}</h3>
-      <span class="row">${r.rating?`<span class="rt">${star}${r.rating.toFixed(1)}</span>`:'<span class="rt new">New</span>'}<span>${esc(r.eta)} min</span><span class="dot"></span><span>₹${esc(r.price)} for one</span>${r.eta<=30?'<span class="dot"></span><span class="promo">Promise</span>':''}</span></span>${chev}
+      <span class="row">${r.rating?`<span class="rt">${star}${r.rating.toFixed(1)}</span>`:'<span class="rt new">New</span>'}${r.eta<=30?`<span class="promo" aria-label="${esc(r.eta)} min, on the 30-minute delivery promise"><i aria-hidden="true"></i>${esc(r.eta)} min</span>`:`<span>${esc(r.eta)} min</span>`}<span class="dot"></span><span>₹${esc(r.price)} for one</span></span></span>${chev}
     </button>
     <div class="rail">${n>3 ? cmpRail() : dishes.map(d => dishCard(d)).join('')}</div>
   </div>`;
@@ -941,15 +1094,21 @@ function rpMenu(id){
   const ds = (M[id] && M[id].dishes || []).filter((d,i,a) => a.findIndex(x => x.name === d.name) === i);
   return [{name: 'Menu', items: ds.map(d => ({...d, desc: '', best: (d.tags||[]).includes('Bestseller')}))}];
 }
-const miRow = d => { DISH.set(keyOf(d), d); const ph = d.imgLocal;
-  return `<article class="mi"><div class="tx">${vegMark(d.veg)}${d.best?`<span class="bs">★ ${RM[RP]?'Recommended':'Bestseller'}</span>`:''}<h3>${esc(title(d.name))}</h3><div class="pr num">${esc(rs(d.price))}</div>${d.desc?`<p>${esc(d.desc.replace(/\s+\S*$/,'…'))}</p>`:''}</div>
-    ${ph ? `<div class="pw"><div class="ph"><img src="${esc(ph)}" alt="${esc(d.name)}" loading="lazy"></div><span data-k="${esc(keyOf(d))}">${qtyHTML(d, true)}</span></div>` : `<span class="na" data-k="${esc(keyOf(d))}">${qtyHTML(d, true)}</span>`}</article>`; };
+const TINTS = [['#FFE3EE','#B30C4E'],['#FFF0C2','#7A5000'],['#DDF5E6','#0B6B3A'],['#E0ECFF','#1E4FC2'],['#EEE5FF','#5B21B6']];
+const initial = n => (title(n).match(/[A-Za-z]/) || ['•'])[0].toUpperCase();
+const miRow = d => { DISH.set(keyOf(d), d); const ph = d.imgLocal, k = esc(keyOf(d)), nm = esc(title(d.name));
+  return `<article class="mi"><div class="tx">${vegMark(d.veg)}${d.best?`<span class="bs">★ ${RM[RP]?'Recommended':'Bestseller'}</span>`:''}<h3><button class="nmb" type="button" data-dish="${k}">${nm}</button></h3><div class="pr num">${esc(rs(d.price))}</div>${d.desc?`<p>${esc(d.desc.replace(/\s+\S*$/,'…'))}</p>`:''}</div>
+    <div class="pw${ph?'':' sm'}">${ph ? `<button class="ph" type="button" data-dish="${k}" aria-label="About ${nm}"><img src="${esc(ph)}" alt="" loading="lazy"></button>` : `<button class="ph ini" type="button" data-dish="${k}" aria-label="About ${nm}"><span aria-hidden="true">${initial(d.name)}</span></button>`}<span data-k="${k}">${qtyHTML(d, true)}</span></div></article>`; };
+let RPX = new Set();
+const FOLD = 8;
 function drawRpList(){
   const q = ($('#rpq') && $('#rpq').value || '').trim().toLowerCase();
   const secs = rpMenu(RP).map(c => ({...c, items: c.items.filter(okVeg).filter(d => !q || (d.name+' '+(d.desc||'')).toLowerCase().includes(q))})).filter(c => c.items.length);
   const n = secs.reduce((a,c) => a + c.items.length, 0);
   $('#rpchips').innerHTML = secs.length > 1 ? secs.map((c,i) => `<button class="chip" type="button" data-sec="${i}" aria-pressed="${i===0}">${esc(c.name)} <span style="opacity:.55">${c.items.length}</span></button>`).join('') : '';
-  $('#rpl').innerHTML = n ? secs.map((c,i) => `<section class="rpsec" id="rps-${i}" aria-labelledby="rps-h${i}"><h2 id="rps-h${i}">${esc(c.name)}<small>${c.items.length} ${c.items.length===1?'dish':'dishes'}</small></h2>${c.items.map(miRow).join('')}</section>`).join('')
+  const short = !RM[RP];
+  $('#rpl').innerHTML = n ? secs.map((c,i) => { const [it, ic] = TINTS[i % TINTS.length]; const fold = !q && !short && c.items.length > FOLD + 2 && !RPX.has(c.name); const items = fold ? c.items.slice(0, FOLD) : c.items;
+      return `<section class="rpsec" id="rps-${i}" aria-labelledby="rps-h${i}" style="--it:${it};--ic:${ic}"><h2 id="rps-h${i}"><span class="tint" aria-hidden="true"></span>${esc(c.name)}<small>${c.items.length} ${c.items.length===1?'dish':'dishes'}</small></h2>${short ? `<div class="rpgrid">${items.map(d => dishCard(d, '', d.best ? 'Bestseller' : '')).join('')}</div>` : items.map(miRow).join('')}${fold ? `<button class="more press" type="button" data-more="${esc(c.name)}">Show all ${c.items.length} in ${esc(c.name)}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>` : ''}</section>`; }).join('')
     : `<div class="empty">No ${state.veg?'veg ':''}dishes match${q?` “${esc(q)}”`:''}.</div>`;
   $('#rpchips').hidden = secs.length < 2;
 }
@@ -962,13 +1121,13 @@ function drawRes(id){
   const ring = `${nm} · ${r.eta} min · ₹${r.price} for one · `;
   $('#rpbt').textContent = nm;
   $('#rpsc').innerHTML = `
-    <header class="rphero"><div class="ov">${esc(r.cuisines.map(title).join(' · '))}</div><h1 id="rp-h">${esc(nm)}</h1><p>${esc(title(r.area))} · ${esc(r.km)} km away</p></header>
+    <header class="rphero"><div class="ov">${esc(RM[id] ? menu.slice().sort((a,b)=>b.items.length-a.items.length).slice(0,3).map(c=>c.name).join(' · ') : r.cuisines.map(title).join(' · '))}</div><h1 id="rp-h">${esc(nm)}</h1><p>${esc(title(r.area))} · ${esc(r.km)} km away</p></header>
     <div class="rpp"><div class="pkst"><svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="rpRing" d="M150,150 m-131,0 a131,131 0 1,1 262,0 a131,131 0 1,1 -262,0"/></defs><text><textPath href="#rpRing" textLength="820" lengthAdjust="spacing">${esc(ring.repeat(ring.length > 58 ? 1 : 2))}</textPath></text></svg><div class="pki">${heroSrc?`<img src="${esc(heroSrc)}" alt="${esc(heroD ? heroD.name : nm)}">`:''}</div></div>
     ${heroD?`<span class="cap">On the plate: <b>${esc(title(heroD.name.replace(/\s*[\[(].*$/,'')))}</b> · ${esc(rs(heroD.price))}</span>`:''}</div>
     <div class="rpst" role="group" aria-label="About ${esc(nm)}"><div><b class="num">${star.replace('width="11" height="11"','width="16" height="16"')}${r.rating.toFixed(1)}</b><span>${kfmt(r.ratings)} ratings</span></div><div><b class="num">${esc(r.eta)}<small style="font-size:13px">min</small></b><span>to your door</span></div><div><b class="num">₹${esc(r.price)}</b><span>for one</span></div></div>
     <div class="rptags">${r.eta<=30?'<span class="pr0">● Delivery promise: 30 min or 50% back</span>':''}${(r.markers||[]).includes('Lowest Price')?'<span class="lo">Lowest price</span>':''}<span>${total} dishes</span><span>₹0 packaging</span></div>
     <div class="rpfx"><b>0%</b><span>commission from this kitchen. That’s how prices on Ownly stay 5–25% lower than on other apps.</span></div>
-    ${loved.length > 2 ? `<section class="rploved" aria-labelledby="rpl-h"><div class="hd"><div><h2 id="rpl-h">Most loved here</h2></div></div><div class="rail">${loved.map(d => dishCard(d, '', RM[id]?'Recommended':'Bestseller')).join('')}</div></section>` : ''}
+    ${RM[id] && loved.length > 2 ? `<section class="rploved" aria-labelledby="rpl-h"><div class="hd"><div><h2 id="rpl-h">Most loved here</h2></div></div><div class="rail">${loved.map(d => dishCard(d, '', RM[id]?'Recommended':'Bestseller')).join('')}</div></section>` : ''}
     <div class="rptb"><div class="srow"><label class="search"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="rpq" type="search" placeholder="Search ${total} dishes" aria-label="Search this menu" autocomplete="off"></label><button class="veg press" type="button" data-vegtoggle aria-pressed="${state.veg}" aria-label="Veg only">VEG<span class="sw"></span></button></div><div class="chips" id="rpchips"></div></div>
     <div id="rpl"></div>
     ${RM[id] ? '' : `<div class="rpnote">This page shows the ${total} dishes we captured from ${esc(nm)}’s menu on 22 Dec. Prices and photos are real.</div>`}`;
@@ -976,7 +1135,7 @@ function drawRes(id){
   $('#rpq').addEventListener('input', drawRpList);
 }
 function openRes(id, push=true){
-  RP = id; drawRes(id); $('#rpsc').scrollTop = 0; $('#rpbar').classList.remove('solid');
+  RP = id; RPX = new Set(); drawRes(id); $('#rpsc').scrollTop = 0; $('#rpbar').classList.remove('solid');
   const p = $('#rp'); p.setAttribute('aria-hidden','false'); p.classList.add('on'); document.documentElement.classList.add('rp-open');
   document.body.style.overflow = 'hidden';
   if (push) history.pushState({r:id}, '', '#r/'+id);
@@ -992,6 +1151,41 @@ $('#rpsc').addEventListener('scroll', () => { const sc = $('#rpsc'); $('#rpbar')
   const ch = $$('#rpchips .chip'); ch.forEach((c,i) => c.setAttribute('aria-pressed', i===cur)); if (ch[cur] && cur !== drawRpList.cur) { drawRpList.cur = cur; const bar = $('#rpchips'); bar.scrollTo({left: ch[cur].offsetLeft - 16, behavior: reduce.matches ? 'auto' : 'smooth'}); } }, {passive:true});
 const rpBack = () => { if (history.state && history.state.r) history.back(); else { closeRes(); history.replaceState(null, '', location.pathname + location.search); } };
 $('#rp').addEventListener('keydown', e => { if (e.key === 'Escape') rpBack(); });
+/* --- bottom sheets: dish detail and cart (v11) --- */
+let SH = null, shFrom = null;
+function showSheet(kind, html){
+  SH = kind; $('#shb').innerHTML = html; const sh = $('#sheet'), sc = $('#scrim');
+  if (!sh.classList.contains('on')) { shFrom = document.activeElement; sc.hidden = false; void sc.offsetWidth; sc.classList.add('on'); sh.classList.add('on'); sh.setAttribute('aria-hidden','false'); sh.scrollTop = 0; document.body.style.overflow = 'hidden'; setTimeout(() => $('#shx').focus({preventScroll:true}), 60); }
+}
+function closeSheet(){
+  if (!SH) return; SH = null; const sh = $('#sheet'), sc = $('#scrim'); sh.classList.remove('on'); sh.setAttribute('aria-hidden','true'); sc.classList.remove('on'); setTimeout(() => { if (!SH) sc.hidden = true; }, 300);
+  if (!RP) document.body.style.overflow = ''; if (shFrom && shFrom.focus) shFrom.focus({preventScroll:true});
+}
+const resOf = d => d.restaurant ? D.restaurants.concat(D.knownLoved.items).find(r => r.name === d.restaurant) : (RP ? byId[RP] : Object.values(byId).find(r => M[r.id] && M[r.id].dishes.some(x => keyOf(x) === keyOf(d))));
+function openDish(k){
+  const d = DISH.get(k); if (!d) return; const r = resOf(d); const nm = title(d.name.replace(/\s*[\[(].*$/,''));
+  const extra = (d.name.match(/[\[(]([^\])]+)[\])]/) || [])[1];
+  showSheet('dish', `<div class="dsh"><div class="bigp">${d.imgLocal ? `<div class="ph"><img src="${esc(d.imgLocal)}" alt="${esc(nm)}"></div>` : `<div class="ph ini" style="--it:#FFE3EE;--ic:#B30C4E"><span aria-hidden="true">${initial(d.name)}</span></div>`}</div>
+    ${r ? `<div class="from">${esc(title(r.name.split(' - ')[0]))}${r.eta ? ` · ${esc(r.eta)} min` : ''}</div>` : ''}
+    <h2 id="sh-h">${vegMark(d.veg)}${esc(nm)}</h2>${extra ? `<p style="margin-top:4px;font-weight:700;color:var(--ink3)">${esc(extra)}</p>` : ''}
+    ${d.best || (d.tags||[]).includes('Bestseller') ? `<span class="bst">★ ${RM[RP] && RP && r && r.id === RP ? 'Recommended' : 'Bestseller'}</span>` : ''}
+    ${d.desc ? `<p>${esc(d.desc)}</p>` : ''}
+    <div class="row2"><b class="num">${esc(rs(d.price))}</b><span data-k="${esc(k)}">${qtyHTML(d, true)}</span></div>
+    <div class="fx"><span>₹0 packaging</span>${r && r.eta <= 30 ? '<span>30 min or 50% back</span>' : ''}${r && (r.markers||[]).includes('Lowest Price') ? '<span>Lowest price</span>' : ''}</div></div>`);
+}
+function drawCartSheet(){
+  let n = 0, t = 0; const rows = [];
+  cart.forEach((c, k) => { n += c.qty; t += c.qty * c.price; const d = DISH.get(k) || {name:c.name, price:c.price};
+    rows.push(`<div class="cli"><span class="ph${d.imgLocal?'':' ini'}" style="--it:#FFE3EE;--ic:#B30C4E;font-size:20px">${d.imgLocal ? `<img src="${esc(d.imgLocal)}" alt="">` : `<span aria-hidden="true">${initial(c.name)}</span>`}</span><span class="tx"><h3>${vegMark(d.veg)}${esc(title(c.name))}</h3><small>${esc(rs(c.price))} each</small></span><span data-k="${esc(k)}">${qtyHTML(d)}</span><b class="lp num">${esc(rs(Math.round(c.qty*c.price*100)/100))}</b></div>`); });
+  const tot = rs(Math.round(t*100)/100);
+  const body = `<div class="csh"><h2 id="sh-h">Your cart</h2><div class="sub">${n} item${n===1?'':'s'}</div><div class="cl">${rows.join('')}</div>
+    <div class="bill"><div><span>Items</span><b class="num">${tot}</b></div><div class="z"><span>Packaging fee</span><b>₹0</b></div><div class="t"><span>Total before delivery and taxes</span><b class="num">${tot}</b></div></div>
+    <button class="ckt press" type="button" data-say="Checkout isn’t part of this prototype">Continue to checkout<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    <div class="fine">Prototype cart. Prices are real menu prices; delivery and taxes aren’t shown here.</div></div>`;
+  if (SH === 'cart') { const st = $('#sheet').scrollTop; $('#shb').innerHTML = body; $('#sheet').scrollTop = st; } else showSheet('cart', body);
+}
+$('#scrim').addEventListener('click', closeSheet);
+$('#sheet').addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); closeSheet(); } });
 function toggleVeg(){ state.veg = !state.veg; $('#veg').setAttribute('aria-pressed', state.veg); document.documentElement.dataset.veg = state.veg ? '1' : ''; pickI = 0; drawPick(); drawPromise(); drawGP(); drawBest(); drawYK(); drawKL(); drawList(); if (RP) { const st = $('#rpsc').scrollTop; const q = $('#rpq').value; drawRes(RP); $('#rpq').value = q; drawRpList(); $('#rpsc').scrollTop = st; } note(state.veg?'Veg mode on':'Veg mode off'); }
 function all(){ drawPick(); drawCols(); drawYK(); drawPromise(); drawBest(); drawCuis(); drawGP(); drawKL(); drawChips(); drawList(); drawCart(); }
 const goList = () => $('#all-h').scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'start'});
@@ -1003,6 +1197,10 @@ document.addEventListener('click', e => {
   else if (t.id === 'pickP') { stepPick(-1); }
   else if (t.id === 'veg' || 'vegtoggle' in ds) { toggleVeg(); }
   else if (t.id === 'rpback') { rpBack(); }
+  else if (t.id === 'shx') { closeSheet(); }
+  else if (t.id === 'viewcart') { drawCartSheet(); }
+  else if (ds.dish) { openDish(ds.dish); }
+  else if (ds.more) { RPX.add(ds.more); drawRpList(); }
   else if (t.id === 'rpfind') { const q = $('#rpq'); q.scrollIntoView({block:'center', behavior: reduce.matches ? 'auto' : 'smooth'}); q.focus({preventScroll:true}); }
   else if (ds.sec) { const s = document.getElementById('rps-'+ds.sec); if (s) s.scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'start'}); }
   else if (ds.add) { fly(t); addItem(DISH.get(ds.add)); refreshQty(ds.add); }

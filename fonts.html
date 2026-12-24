@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ownly type pairings, round v15 (24 Dec)</title>
+<meta name="text-scale" content="scale">
+<title>Ownly type pairings, round v16 (24 Dec)</title>
 <!-- web app (PWA): keep these tags in every round -->
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#FF297D">
@@ -13,7 +14,7 @@
 <meta name="apple-mobile-web-app-title" content="Ownly">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<meta name="claude:search" content="A phone-sized comparison of five Google Fonts type pairings (A to E) for the Ownly food delivery app, each applied to the same greeting, section header, dish cards, editorial menu, buttons and tab bar, plus the v15 middle of Home (craving plates, the Delivery Promise 30 dial, price-led ₹149 cards), Top 10 ranking rows, menu-card rows with initial plates and the v15 type scale, in the cream studio look, with C recommended (24 Dec, v15).">
+<meta name="claude:search" content="A phone-sized comparison of five Google Fonts type pairings (A to E), with a text-size switch (100, 125, 150%) to check large text, for the Ownly food delivery app, each applied to the same greeting, section header, dish cards, editorial menu, buttons and tab bar, plus the v15 middle of Home (craving plates, the Delivery Promise 30 dial, price-led ₹149 cards), Top 10 ranking rows, menu-card rows with initial plates and the v15 type scale, in the cream studio look, with C recommended (24 Dec, v15).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&family=Mona+Sans:wdth,wght@75..125,400..900&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,0..100;1,9..144,400..800,0..100&family=Anek+Latin:wdth,wght@75..125,400..800&family=Mukta:wght@400;500;600;700;800&family=Parkinsans:wght@400..800&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
@@ -24,29 +25,41 @@
 html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top))}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 html,body{margin:0;background:#E9E1DC}
-body{font:15px/1.45 var(--ui);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{font:0.9375rem/1.45 var(--ui);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{display:block;max-width:100%}
 button{font:inherit;color:inherit}
 .page{max-width:430px;margin:0 auto;background:var(--canvas);min-height:100vh;padding:0 0 calc(40px + env(safe-area-inset-bottom));padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
 
 /* page header */
 .intro{padding:calc(28px + env(safe-area-inset-top)) 20px 14px;font-family:"Plus Jakarta Sans",var(--ui)}
-.intro .k{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-deep)}
-.intro h1{margin:8px 0 10px;font-size:32px;line-height:1.02;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
-.intro p{margin:0 0 12px;font-size:14.5px;color:var(--ink2);line-height:1.5;text-wrap:pretty}
+.intro .k{font-size:0.7188rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-deep)}
+.intro h1{margin:8px 0 10px;font-size:calc(16px + 1rem);line-height:1.02;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+.intro p{margin:0 0 12px;font-size:0.9063rem;color:var(--ink2);line-height:1.5;text-wrap:pretty}
 .intro p b{color:var(--ink)}
 /* decision table */
 .pick{list-style:none;margin:0 0 4px;padding:0;border-radius:20px;background:#fff;box-shadow:0 0 0 1px rgba(40,10,20,.06),0 6px 18px rgba(60,20,30,.06);overflow:hidden}
-.pick li{display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink2);line-height:1.3}
+.pick li{display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid var(--line);font-size:0.8438rem;color:var(--ink2);line-height:1.3}
 .pick li:first-child{border-top:0}
 .pick li>b{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:var(--ink);color:#fff;font:800 14px/1 "Plus Jakarta Sans",var(--ui)}
 .pick li.rec{background:#FFF1F6}
 .pick li.rec>b{background:var(--brand-deep)}
 .pick li span b{color:var(--ink);font-weight:700}
 .pick .sw{margin-left:auto;flex:none;font-size:20px;line-height:1;color:var(--ink)}
-.intro .tool{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:13px;color:var(--ink3)}
-.tgl{height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--ink);color:#fff;font:700 14px/1 "Plus Jakarta Sans",var(--ui);display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.intro .tool{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:0.8125rem;color:var(--ink3)}
+.tgl{height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--ink);color:#fff;font:700 0.875rem/1 "Plus Jakarta Sans",var(--ui);display:inline-flex;align-items:center;gap:8px;cursor:pointer}
 .tgl:focus-visible{outline:2.5px solid var(--brand-deep);outline-offset:2px}
+/* v16 text-size switch: sets the root size, every font-size here is in rem */
+html{font-size:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.ts{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:0.8125rem;color:var(--ink3)}
+.ts span{margin-right:4px}
+.ts button{min-height:44px;padding:0 14px;border-radius:22px;border:0;background:#fff;box-shadow:inset 0 0 0 1.5px #EADFDB;font:700 0.875rem/1 "Plus Jakarta Sans",var(--ui);color:var(--ink);cursor:pointer}
+.ts button[aria-pressed=true]{background:var(--ink);color:#fff;box-shadow:none}
+.ts button:focus-visible{outline:2.5px solid var(--brand-deep);outline-offset:2px}
+.prow{flex-wrap:wrap;gap:6px}
+.cart{height:auto;min-height:60px;padding-top:8px;padding-bottom:8px}
+.cart small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tgl{white-space:nowrap;min-height:44px;height:auto}
+.sc>span:first-child{white-space:normal}
 
 /* jump bar */
 .jump{position:sticky;top:0;z-index:10;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:rgba(255,248,243,.86);-webkit-backdrop-filter:saturate(1.8) blur(18px);backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid rgba(22,17,15,.06)}
@@ -61,14 +74,14 @@ button{font:inherit;color:inherit}
 .ph{display:flex;align-items:flex-start;gap:12px;margin-bottom:6px}
 .badge{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--ink);color:#fff;font:800 20px/1 "Plus Jakarta Sans",var(--ui)}
 .rec .badge{background:var(--brand-deep)}
-.ph h2{margin:0;font:700 17px/1.2 var(--ui);letter-spacing:-.01em}
-.ph h2 small{display:block;font-size:12.5px;font-weight:600;color:var(--ink3);margin-top:3px;letter-spacing:0}
-.tagrec{display:inline-flex;align-items:center;gap:5px;margin-top:8px;background:var(--brand-soft);color:var(--brand-deep);font:800 11px/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;border-radius:8px;padding:6px 8px}
-.why{margin:8px 0 16px;font-size:14px;line-height:1.45;color:var(--ink2);text-wrap:pretty}
+.ph h2{margin:0;font:700 1.0625rem/1.2 var(--ui);letter-spacing:-.01em}
+.ph h2 small{display:block;font-size:0.7813rem;font-weight:600;color:var(--ink3);margin-top:3px;letter-spacing:0}
+.tagrec{display:inline-flex;align-items:center;gap:5px;margin-top:8px;background:var(--brand-soft);color:var(--brand-deep);font:800 0.6875rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;border-radius:8px;padding:6px 8px}
+.why{margin:8px 0 16px;font-size:0.875rem;line-height:1.45;color:var(--ink2);text-wrap:pretty}
 
 /* ===== the mini mock: every pairing renders this same set =====
    --d display face, --t text face, --n price face (must have tabular figures), --m menu dish-name face */
-.mk{--d:system-ui;--t:system-ui;--n:var(--t);--m:var(--t);--dw:800;--dt:-.035em;--dv:normal;--tv:normal;--nv:normal;--mv:normal;--mw:700;--mt:-.01em;--es:normal;--ew:inherit;--hs:40px;--rs:normal;--rw:var(--dw);--rkc:var(--acc);
+.mk{--d:system-ui;--t:system-ui;--n:var(--t);--m:var(--t);--dw:800;--dt:-.035em;--dv:normal;--tv:normal;--nv:normal;--mv:normal;--mw:700;--mt:-.01em;--es:normal;--ew:inherit;--hs:calc(20px + 1.25rem);--rs:normal;--rw:var(--dw);--rkc:var(--acc);
   --cv:var(--canvas);--cd:var(--card);--i1:var(--ink);--i2:var(--ink2);--i3:var(--ink3);--ln:var(--line);--acc:var(--brand-deep);--soft:var(--brand-soft);
   font-family:var(--t);font-variation-settings:var(--tv);color:var(--i1);border-radius:30px;overflow:hidden;background:var(--cv);box-shadow:0 0 0 1px rgba(40,10,20,.06),0 2px 4px rgba(60,20,30,.05),0 18px 40px rgba(60,20,30,.12)}
 .mk .D{font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw)}
@@ -76,13 +89,13 @@ button{font:inherit;color:inherit}
 /* stage: the cream studio, pink is the light */
 .stg{position:relative;padding:22px 18px 22px;background:radial-gradient(70% 70% at 108% -8%,rgba(255,41,125,.30) 0%,rgba(255,41,125,0) 70%),radial-gradient(60% 50% at -10% 110%,rgba(255,170,120,.22) 0%,transparent 70%),linear-gradient(180deg,#FFF3EA 0%,#FBE7DC 100%)}
 .hello{margin:0 0 16px;font-size:var(--hs);line-height:1;letter-spacing:var(--dt);text-wrap:balance}
-.hello span{display:block;font-family:var(--t);font-variation-settings:var(--tv);font-size:15px;font-weight:600;letter-spacing:-.005em;line-height:1.2;color:var(--i2);margin-bottom:8px}
+.hello span{display:block;font-family:var(--t);font-variation-settings:var(--tv);font-size:0.9375rem;font-weight:600;letter-spacing:-.005em;line-height:1.2;color:var(--i2);margin-bottom:8px}
 .hello em{font-style:var(--es);font-weight:var(--ew);color:var(--acc)}
-.sbox{height:48px;border-radius:16px;background:#fff;color:#6F6663;display:flex;align-items:center;gap:10px;padding:0 14px;font-size:15px;font-weight:500;box-shadow:0 0 0 1px rgba(40,10,20,.05),0 10px 24px rgba(120,30,60,.12)}
+.sbox{height:48px;border-radius:16px;background:#fff;color:#6F6663;display:flex;align-items:center;gap:10px;padding:0 14px;font-size:0.9375rem;font-weight:500;box-shadow:0 0 0 1px rgba(40,10,20,.05),0 10px 24px rgba(120,30,60,.12)}
 .cv{padding:22px 16px 18px}
-.ov{font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
-.h2{margin:0;font-size:26px;line-height:1.04;letter-spacing:var(--dt);text-wrap:balance}
-.sub{color:var(--i3);font-size:13.5px;margin-top:5px;line-height:1.4;font-weight:500}
+.ov{font-size:0.6875rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.h2{margin:0;font-size:calc(6.5px + 1.2188rem);line-height:1.04;letter-spacing:var(--dt);text-wrap:balance}
+.sub{color:var(--i3);font-size:0.8438rem;margin-top:5px;line-height:1.4;font-weight:500}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
 .dish{background:var(--cd);border-radius:26px;padding:12px 10px;box-shadow:0 1px 2px rgba(60,20,30,.05),0 6px 18px rgba(60,20,30,.07)}
 .plate{margin:2px 10px 0;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#F4EEEC;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(40,10,0,.07),0 16px 22px -8px rgba(70,20,30,.42)}
@@ -90,85 +103,85 @@ button{font:inherit;color:inherit}
 .dish .bd{padding:12px 4px 0}
 .vg{width:12px;height:12px;border:1.5px solid var(--green);border-radius:3px;display:inline-grid;place-items:center;vertical-align:-1px;margin-right:5px;flex:none}
 .vg::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--green)}
-.nm{font-size:14px;font-weight:650;line-height:1.28;letter-spacing:-.006em}
-.meta{font-size:12px;color:var(--i3);font-weight:500;margin-top:2px}
+.nm{font-size:0.875rem;font-weight:650;line-height:1.28;letter-spacing:-.006em}
+.meta{font-size:0.75rem;color:var(--i3);font-weight:500;margin-top:2px}
 .prow{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
-.pr{font-size:18px;font-weight:800;letter-spacing:-.02em;line-height:1}
-.add{height:44px;border-radius:22px;background:var(--acc);color:#fff;font-size:15px;font-weight:700;letter-spacing:-.005em;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 16px}
-.add.sm{height:36px;padding:0 12px;font-size:14px}
+.pr{font-size:1.125rem;font-weight:800;letter-spacing:-.02em;line-height:1}
+.add{height:44px;border-radius:22px;background:var(--acc);color:#fff;font-size:0.9375rem;font-weight:700;letter-spacing:-.005em;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 16px}
+.add.sm{height:36px;padding:0 12px;font-size:0.875rem}
 /* editorial menu: photo-less dishes as a menu card */
 .emenu{margin-top:18px;background:var(--cd);border-radius:26px;padding:18px 16px 6px;box-shadow:0 1px 2px rgba(60,20,30,.05),0 6px 18px rgba(60,20,30,.07)}
 .emh{display:flex;align-items:baseline;gap:8px;margin:0 0 4px}
-.emh h5{margin:0;font-size:23px;line-height:1.05;letter-spacing:var(--dt)}
-.emh small{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--i3)}
-.emk{font-size:12px;color:var(--i3);margin:0 0 6px;font-weight:500}
+.emh h5{margin:0;font-size:calc(5.75px + 1.0781rem);line-height:1.05;letter-spacing:var(--dt)}
+.emh small{font-size:0.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--i3)}
+.emk{font-size:0.75rem;color:var(--i3);margin:0 0 6px;font-weight:500}
 .er{padding:13px 0 12px;border-top:1px solid var(--ln)}
 .emh+.emk+.er{border-top:0}
 .er .l{display:flex;align-items:last baseline;gap:6px}
-.er h6{margin:0;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:16.5px;line-height:1.22;letter-spacing:var(--mt);max-width:72%;text-wrap:balance}
+.er h6{margin:0;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:1.0313rem;line-height:1.22;letter-spacing:var(--mt);max-width:72%;text-wrap:balance}
 .er .ldr{flex:1;min-width:16px;height:1px;border-bottom:2px dotted color-mix(in srgb,var(--i3) 55%,transparent);transform:translateY(-.3em)}
-.er .p{font-size:16.5px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.er p{margin:4px 0 0;font-size:13px;line-height:1.42;color:var(--i3);max-width:86%;text-wrap:pretty}
+.er .p{font-size:1.0313rem;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.er p{margin:4px 0 0;font-size:0.8125rem;line-height:1.42;color:var(--i3);max-width:86%;text-wrap:pretty}
 .er .ft{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.er .ad{flex:none;margin-top:6px;height:34px;padding:0 14px;border-radius:17px;background:var(--soft);color:var(--acc);font-size:13.5px;font-weight:700;display:flex;align-items:center}
+.er .ad{flex:none;margin-top:6px;height:34px;padding:0 14px;border-radius:17px;background:var(--soft);color:var(--acc);font-size:0.8438rem;font-weight:700;display:flex;align-items:center}
 .cart{margin-top:16px;height:60px;border-radius:20px;background:var(--acc);color:#fff;display:flex;align-items:center;gap:12px;padding:0 8px 0 10px;box-shadow:0 14px 30px rgba(209,15,91,.32)}
-.cart .cnt{width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:18px;font-weight:800}
+.cart .cnt{width:42px;height:42px;border-radius:13px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:1.125rem;font-weight:800}
 .cart .tt{flex:1;line-height:1.1}
-.cart small{display:block;font-size:12px;font-weight:600;color:rgba(255,255,255,.88);margin-bottom:2px}
-.tot{font-size:19px;font-weight:800;letter-spacing:-.02em}
-.cart .view{height:44px;border-radius:14px;background:#fff;color:var(--brand-deep);font-size:14.5px;font-weight:700;display:flex;align-items:center;gap:4px;padding:0 14px}
+.cart small{display:block;font-size:0.75rem;font-weight:600;color:rgba(255,255,255,.88);margin-bottom:2px}
+.tot{font-size:1.1875rem;font-weight:800;letter-spacing:-.02em}
+.cart .view{height:44px;border-radius:14px;background:#fff;color:var(--brand-deep);font-size:0.9063rem;font-weight:700;display:flex;align-items:center;gap:4px;padding:0 14px}
 .tabbar{margin:16px 2px 0;border-radius:30px;background:rgba(255,252,250,.92);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 0 0 1px rgba(40,10,20,.06),0 12px 30px rgba(60,20,30,.14);display:grid;grid-template-columns:repeat(4,1fr);padding:6px;gap:2px}
-.tabbar span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:24px;font-size:11.5px;font-weight:650;letter-spacing:.005em;color:#6F6663}
+.tabbar span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px;border-radius:24px;font-size:0.7188rem;font-weight:650;letter-spacing:.005em;color:#6F6663}
 .tabbar span.on{color:var(--brand-deep);background:var(--brand-soft);font-weight:750}
-.spec{display:flex;justify-content:space-between;align-items:baseline;margin:14px 4px 0;padding-top:12px;border-top:1px dashed #E6D9D4;color:var(--i3);font-size:12px}
-.spec b{font-size:22px;color:var(--i1);font-weight:700;letter-spacing:-.01em}
+.spec{display:flex;justify-content:space-between;align-items:baseline;margin:14px 4px 0;padding-top:12px;border-top:1px dashed #E6D9D4;color:var(--i3);font-size:0.75rem}
+.spec b{font-size:calc(5.5px + 1.0313rem);color:var(--i1);font-weight:700;letter-spacing:-.01em}
 /* Top 10 ranking row: rank numeral + restaurant name in the voice face */
 .rkr{display:flex;align-items:center;gap:14px;margin-top:20px;padding-top:16px;border-top:1px solid var(--ln)}
 .rkr+.rkr{margin-top:0;padding-top:14px}
 .rkr .rn{flex:none;min-width:62px;font-family:var(--d);font-variation-settings:var(--dv);font-style:var(--rs);font-weight:var(--rw);font-size:54px;line-height:.82;letter-spacing:-.04em;color:var(--brand);font-variant-numeric:lining-nums}
 .rkr.sm .rn{font-size:40px;min-width:62px;color:var(--rkc)}
-.rkr b{display:block;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--rw);font-size:21px;line-height:1.12;letter-spacing:var(--mt);text-wrap:balance}
-.rkr.sm b{font-size:19px}
-.rkr small{display:block;margin-top:5px;font-size:12.5px;color:var(--i3);font-weight:500}
+.rkr b{display:block;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--rw);font-size:calc(5.25px + 0.9844rem);line-height:1.12;letter-spacing:var(--mt);text-wrap:balance}
+.rkr.sm b{font-size:1.1875rem}
+.rkr small{display:block;margin-top:5px;font-size:0.7813rem;color:var(--i3);font-weight:500}
 /* ===== v15 middle of Home ===== */
 /* Pick a craving: a shelf of cream-studio plates with big voice-face labels */
 .crv{margin-top:24px;padding-top:18px;border-top:1px solid var(--ln)}
-.crv .h2{font-size:24px}
+.crv .h2{font-size:calc(6px + 1.125rem)}
 .shelf{display:flex;gap:14px;margin:6px -16px 0;padding:8px 16px 2px;overflow:hidden}
 .cp{flex:none;width:104px;text-align:center}
 .cp .pl{width:104px;height:104px;border-radius:50%;overflow:hidden;background:#FCF0E1;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(40,10,0,.07),0 14px 20px -10px rgba(70,20,30,.42)}
 .cp .pl img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
 .cp.on .pl{box-shadow:0 0 0 4px #fff,0 0 0 6.5px var(--acc),0 14px 20px -10px rgba(70,20,30,.42)}
-.cp b{display:block;margin-top:12px;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:var(--cps,18px);line-height:1.1;letter-spacing:var(--mt);text-wrap:balance}
+.cp b{display:block;margin-top:12px;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:var(--cps,1.125rem);line-height:1.1;letter-spacing:var(--mt);text-wrap:balance}
 .cp.on b{color:var(--acc)}
 /* Delivery Promise: one "30", the rule said once, three real fastest kitchens */
 .prom{margin-top:20px;border-radius:26px;background:radial-gradient(90% 80% at 0% 0%,#14603F 0%,#0A3A28 70%);color:#fff;padding:18px 16px 8px}
 .prom .top{display:flex;align-items:center;gap:16px}
 .dial{flex:none;width:116px;height:116px;border-radius:50%;display:grid;place-items:center;align-content:center;background:radial-gradient(circle,#0A3A28 60%,transparent 61%),conic-gradient(#9BF2BE 0 300deg,rgba(255,255,255,.14) 300deg 360deg)}
 .dial b{font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-style:var(--dls,normal);font-size:var(--dls-s,60px);line-height:.86;letter-spacing:-.045em;font-variant-numeric:lining-nums;padding-right:.04em}
-.dial small{display:block;margin-top:4px;font-family:var(--t);font-variation-settings:var(--tv);font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#9BF2BE;text-align:center}
+.dial small{display:block;margin-top:4px;font-family:var(--t);font-variation-settings:var(--tv);font-size:0.6875rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#9BF2BE;text-align:center}
 .prom .ov{color:#9BF2BE}
-.prom h5{margin:0;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:24px;line-height:1.06;letter-spacing:var(--dt);text-wrap:balance}
-.prom .cnt{margin-top:6px;font-size:13px;line-height:1.35;font-weight:500;color:rgba(255,255,255,.84)}
+.prom h5{margin:0;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:calc(6px + 1.125rem);line-height:1.06;letter-spacing:var(--dt);text-wrap:balance}
+.prom .cnt{margin-top:6px;font-size:0.8125rem;line-height:1.35;font-weight:500;color:rgba(255,255,255,.84)}
 .prom .cnt b{color:#fff;font-weight:750}
 .pk3{margin-top:14px}
 .pk3 div{display:flex;align-items:baseline;gap:10px;padding:11px 2px;border-top:1px solid rgba(255,255,255,.12)}
-.pk3 span{flex:1;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:16px;line-height:1.2;letter-spacing:var(--mt)}
-.pk3 em{font-style:normal;font-family:var(--t);font-variation-settings:var(--tv);font-size:12.5px;font-weight:500;color:rgba(255,255,255,.74)}
-.pk3 strong{font-size:17px;font-weight:800;letter-spacing:-.02em;color:#9BF2BE}
-.pk3 strong small{font-size:11.5px;font-weight:700;letter-spacing:0;margin-left:2px}
+.pk3 span{flex:1;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:1rem;line-height:1.2;letter-spacing:var(--mt)}
+.pk3 em{font-style:normal;font-family:var(--t);font-variation-settings:var(--tv);font-size:0.7813rem;font-weight:500;color:rgba(255,255,255,.74)}
+.pk3 strong{font-size:1.0625rem;font-weight:800;letter-spacing:-.02em;color:#9BF2BE}
+.pk3 strong small{font-size:0.7188rem;font-weight:700;letter-spacing:0;margin-left:2px}
 /* ₹149: price-led cards, the price is the hero */
 .p49{margin-top:20px;border-radius:26px;background:#FFC93C;color:#2B1600;padding:18px 16px 6px}
 .p49 .ov{color:#2B1600}
-.p49 h5{margin:0 0 4px;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:24px;line-height:1.06;letter-spacing:var(--dt)}
+.p49 h5{margin:0 0 4px;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:calc(6px + 1.125rem);line-height:1.06;letter-spacing:var(--dt)}
 .pc{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid rgba(43,22,0,.12)}
 .p49 h5+.pc{border-top:0}
 .pc .pl{flex:none;width:74px;height:74px;border-radius:50%;overflow:hidden;background:#F4EEEC;box-shadow:0 0 0 3px #fff,0 12px 18px -10px rgba(90,50,0,.55)}
 .pc .pl img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
 .pc .tx{flex:1}
-.ph49{display:block;font-family:var(--ph,var(--d));font-variation-settings:var(--phv,var(--dv));font-weight:var(--phw,var(--dw));font-size:40px;line-height:.9;letter-spacing:-.035em;font-variant-numeric:lining-nums}
+.ph49{display:block;font-family:var(--ph,var(--d));font-variation-settings:var(--phv,var(--dv));font-weight:var(--phw,var(--dw));font-size:calc(20px + 1.25rem);line-height:.9;letter-spacing:-.035em;font-variant-numeric:lining-nums}
 .ph49 i{font-style:normal;font-family:var(--n);font-variation-settings:var(--nv);font-size:.5em;font-weight:750;letter-spacing:0;vertical-align:.62em;margin-right:2px}
-.pc .nm{margin-top:6px;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:15.5px;line-height:1.22;letter-spacing:var(--mt)}
+.pc .nm{margin-top:6px;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:0.9688rem;line-height:1.22;letter-spacing:var(--mt)}
 .pc .meta{color:#5A3B00}
 .pc .add.sm{background:#2B1600;color:#FFC93C}
 /* menu rows: dishes without a photo get a tinted initial plate */
@@ -179,11 +192,11 @@ button{font:inherit;color:inherit}
 
 /* v14 scale ladder (shown under the recommended pairing) */
 .scale{margin:18px 0 6px;background:#fff;border-radius:22px;padding:6px 16px;box-shadow:0 0 0 1px rgba(40,10,20,.06),0 6px 18px rgba(60,20,30,.06)}
-.scale h3{margin:12px 0 4px;font:750 11px/1.2 "Plus Jakarta Sans",var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--brand-deep)}
+.scale h3{margin:12px 0 4px;font:750 0.6875rem/1.2 "Plus Jakarta Sans",var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--brand-deep)}
 .sc{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
 .scale h3+.sc{border-top:0}
 .sc>span:first-child{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.sc code{flex:none;font:600 11px/1.3 ui-monospace,Menlo,monospace;color:var(--ink3);text-align:right}
+.sc code{flex:none;font:600 0.6875rem/1.3 ui-monospace,Menlo,monospace;color:var(--ink3);text-align:right}
 .sF{font-family:Fraunces;font-variation-settings:"SOFT" 100;font-optical-sizing:auto}
 .sJ{font-family:"Plus Jakarta Sans"}
 
@@ -216,26 +229,35 @@ button{font:inherit;color:inherit}
 #B .mk{--d:"Mona Sans";--t:"Mona Sans";--dw:800;--dt:-.03em;--dv:"wdth" 112;--tv:"wdth" 100;--m:"Mona Sans";--mv:"wdth" 104;--mw:700}
 /* C — Fraunces (soft) + Plus Jakarta Sans. Fraunces has no tabular figures, so every price stays in Jakarta. */
 /* v14: display 600 · menu names 560 at opsz 24 · italic ranks · Jakarta prices 700–800 tabular */
-#C .mk{--d:"Fraunces";--t:"Plus Jakarta Sans";--n:"Plus Jakarta Sans";--m:"Fraunces";--dw:600;--dt:-.02em;--dv:"SOFT" 100;--mv:"SOFT" 100,"opsz" 24;--mw:560;--mt:-.006em;--es:italic;--ew:540;--hs:42px;--rs:italic;--rw:600;--rkc:var(--acc)}
-#C .h2{font-size:30px;line-height:1.04;letter-spacing:-.018em}
-#C .emh h5{font-size:25px;letter-spacing:-.014em}
-#C .er h6{font-size:17px;line-height:1.22}
+#C .mk{--d:"Fraunces";--t:"Plus Jakarta Sans";--n:"Plus Jakarta Sans";--m:"Fraunces";--dw:600;--dt:-.02em;--dv:"SOFT" 100;--mv:"SOFT" 100,"opsz" 24;--mw:560;--mt:-.006em;--es:italic;--ew:540;--hs:calc(21px + 1.3125rem);--rs:italic;--rw:600;--rkc:var(--acc)}
+#C .h2{font-size:calc(7.5px + 1.4063rem);line-height:1.04;letter-spacing:-.018em}
+#C .emh h5{font-size:calc(6.25px + 1.1719rem);letter-spacing:-.014em}
+#C .er h6{font-size:1.0625rem;line-height:1.22}
 #C .rkr.sm .rn{font-weight:560}
 #C .ov,#C .emh small{font-weight:750;letter-spacing:.12em}
-#C .pr{font-size:17px;letter-spacing:-.012em}
-#C .er .p{font-size:15.5px;font-weight:750;letter-spacing:-.012em}
+#C .pr{font-size:1.0625rem;letter-spacing:-.012em}
+#C .er .p{font-size:0.9688rem;font-weight:750;letter-spacing:-.012em}
 #C .er p{line-height:1.45}
 /* v15: the middle — upright "30" (a fact, not a rank), serif craving labels, Fraunces price heroes with a Jakarta ₹, menu names 17 / 560 */
-#C .mk{--cps:19px;--dls-s:62px}
-#C .crv .h2,#C .prom h5,#C .p49 h5{font-size:25px;letter-spacing:-.014em}
+#C .mk{--cps:1.1875rem;--dls-s:62px}
+#C .crv .h2,#C .prom h5,#C .p49 h5{font-size:calc(6.25px + 1.1719rem);letter-spacing:-.014em}
 #C .ph49{font-weight:600;letter-spacing:-.03em}
-#C .pc .nm{font-size:16px}
-#C .pk3 span{font-size:16.5px}
-#C .er h6{font-size:17px;line-height:1.24}
-#C .er p{font-size:13px}
+#C .pc .nm{font-size:1rem}
+#C .pk3 span{font-size:1.0313rem}
+#C .er h6{font-size:1.0625rem;line-height:1.24}
+#C .er p{font-size:0.8125rem}
 #C .ip{font-weight:560}
-/* D — Anek Latin + Mukta (made in India) */
-#D .mk{--d:"Anek Latin";--t:"Mukta";--n:"Anek Latin";--m:"Anek Latin";--dw:750;--dt:-.02em;--dv:"wdth" 108;--nv:"wdth" 100;--mv:"wdth" 100;--mw:650;--mt:0em;--hs:42px}
+/* v16: sharpened. SOFT 100 read soft and chunky at 600, so: SOFT 30 for display, SOFT 50 at opsz 20 for dish names,
+   one weight step lighter (display 570, italic 500, dish names 540), and Jakarta one step calmer (prices 750, buttons 700, overlines 700) */
+#C .mk{--dw:570;--dv:"SOFT" 30;--mv:"SOFT" 50,"opsz" 20;--mw:540;--ew:500;--rw:570}
+#C .hello{letter-spacing:-.02em}
+#C .h2{font-weight:570;letter-spacing:-.016em}
+#C .ph49{font-weight:570}
+#C .pr,#C .er .p,#C .tot,#C .pk3 strong,#C .spec b{font-weight:750}
+#C .add,#C .cart .view,#C .er .ad{font-weight:700}
+#C .ov,#C .emh small,#C .dial small{font-weight:700}
+/* D —Anek Latin + Mukta (made in India) */
+#D .mk{--d:"Anek Latin";--t:"Mukta";--n:"Anek Latin";--m:"Anek Latin";--dw:750;--dt:-.02em;--dv:"wdth" 108;--nv:"wdth" 100;--mv:"wdth" 100;--mw:650;--mt:0em;--hs:calc(21px + 1.3125rem)}
 #D .hello{line-height:.95}
 /* E — Parkinsans + Manrope. Parkinsans has no tabular figures, so prices use Manrope. */
 #E .mk{--d:"Parkinsans";--t:"Manrope";--n:"Manrope";--m:"Parkinsans";--dw:750;--dt:-.028em;--mw:650;--mt:-.01em}
@@ -244,17 +266,19 @@ button{font:inherit;color:inherit}
 <body>
 <main class="page" id="page">
   <header class="intro">
-    <div class="k">Ownly · Type, round v15 · 24 Dec</div>
+    <div class="k">Ownly · Type, round v16 · 24 Dec</div>
     <h1>Five pairings, one table</h1>
-    <p>Each pairing is set on the same real pieces in the cream studio: the evening greeting, a section header, two Babai Tiffins dishes, the new v15 middle of Home (<b>craving plates</b>, the <b>Delivery Promise “30”</b> with the real fastest kitchens, and <b>price-led ₹149 cards</b>), two Top 10 rows, a 1966 The Mumbai Cafe menu card with initial plates for dishes without photos, the buttons, the cart and the tab bar. Every face here has a real <b>₹</b> glyph (checked in each font’s cmap, no fallback), and every price you add up stays in tabular figures. <b>C is still recommended</b>, now with the v15 scale for the middle and the menus. Just reply with a letter.</p>
+    <p><b>New in v16:</b> every size now follows your phone’s text size. Use <b>Text size</b> below to see each pairing at 125% and 150%. C is sharpened: a crisper, less rounded Fraunces, one weight lighter, with calmer Jakarta prices and buttons.</p>
+    <p>Each pairing is set on the same real pieces in the cream studio: the evening greeting, a section header, two Babai Tiffins dishes, the v15 middle of Home (<b>craving plates</b>, the <b>Delivery Promise “30”</b> with the real fastest kitchens, and <b>price-led ₹149 cards</b>), two Top 10 rows, a 1966 The Mumbai Cafe menu card with initial plates for dishes without photos, the buttons, the cart and the tab bar. Every face here has a real <b>₹</b> glyph (checked in each font’s cmap, no fallback), and every price you add up stays in tabular figures. <b>C is still recommended</b>. Just reply with a letter.</p>
     <ul class="pick" aria-label="The five pairings at a glance">
       <li><b>A</b><span><b>Plus Jakarta Sans.</b> The premium-feeling warm geometric, one family. What v12 shipped.</span><span class="sw" style="font:800 20px 'Plus Jakarta Sans'" aria-hidden="true">Aa</span></li>
       <li><b>B</b><span><b>Mona Sans.</b> Precise and Apple-like, one family.</span><span class="sw" style="font:800 20px 'Mona Sans';font-variation-settings:'wdth' 112" aria-hidden="true">Aa</span></li>
-      <li class="rec"><b>C</b><span><b>Fraunces + Jakarta.</b> Warm menu-card serif over a clean sans. Live since v13; recommended.</span><span class="sw" style="font:600 21px Fraunces;font-variation-settings:'SOFT' 100" aria-hidden="true">Aa</span></li>
+      <li class="rec"><b>C</b><span><b>Fraunces + Jakarta.</b> Warm menu-card serif over a clean sans, sharpened in v16. Recommended.</span><span class="sw" style="font:570 21px Fraunces;font-variation-settings:'SOFT' 30" aria-hidden="true">Aa</span></li>
       <li><b>D</b><span><b>Anek Latin + Mukta.</b> Designed in India, punchy and squared.</span><span class="sw" style="font:750 21px 'Anek Latin';font-variation-settings:'wdth' 108" aria-hidden="true">Aa</span></li>
       <li><b>E</b><span><b>Parkinsans + Manrope.</b> Round and playful, like a snack brand.</span><span class="sw" style="font:750 20px Parkinsans" aria-hidden="true">Aa</span></li>
     </ul>
     <div class="tool"><button class="tgl" type="button" id="tgl" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>See at night</button><span>Home turns dark after 7 pm.</span></div>
+    <div class="ts" role="group" aria-labelledby="ts-l"><span id="ts-l">Text size</span><button type="button" data-ts="100" aria-pressed="true">Yours</button><button type="button" data-ts="125" aria-pressed="false">125%</button><button type="button" data-ts="150" aria-pressed="false">150%</button></div>
   </header>
 
   <div class="jump"><nav aria-label="Jump to pairing">
@@ -365,28 +389,28 @@ button{font:inherit;color:inherit}
   </section>
 
   <section class="pair rec" id="C" aria-labelledby="C-h">
-    <div class="ph"><div class="badge" aria-hidden="true">C</div><div><h2 id="C-h">Fraunces + Plus Jakarta Sans<small>Soft serif 560–600 for greetings, headers, Top 10 ranks, the Promise “30”, ₹149 price heroes and menu dishes · Jakarta 500–800 for text, buttons, units and every price you add up</small></h2><span class="tagrec">Recommended</span></div></div>
-    <p class="why">The menu-card voice of a good restaurant: Fraunces’ soft, round serif (and its italic “dinner”) gives warmth and appetite, while Jakarta keeps the buttons, tabs and tabular prices crisp. Why still C (v15): it is the only option that gives the new middle a voice of its own. The “30” and the ₹149 prices become set pieces in the serif, the craving plates get names you can read across the room, and the 173 Mumbai Cafe dishes without photos read like a printed menu. Jakarta keeps every price you add up tabular.</p>
+    <div class="ph"><div class="badge" aria-hidden="true">C</div><div><h2 id="C-h">Fraunces + Plus Jakarta Sans<small>v16: Fraunces 540–570 (SOFT 30, dish names SOFT 50 at opsz 20) for greetings, headers, Top 10 ranks, the Promise “30”, ₹149 price heroes and menu dishes · Jakarta 500–750 for text, buttons, units and every price you add up</small></h2><span class="tagrec">Recommended</span></div></div>
+    <p class="why">The menu-card voice of a good restaurant: Fraunces’ soft, round serif (and its italic “dinner”) gives warmth and appetite, while Jakarta keeps the buttons, tabs and tabular prices crisp. Why still C: it is the only option that gives the new middle a voice of its own. The “30” and the ₹149 prices become set pieces in the serif, the craving plates get names you can read across the room, and the 173 Mumbai Cafe dishes without photos read like a printed menu. Jakarta keeps every price you add up tabular. v16 makes the serif crisper and lighter, so it reads as a premium menu, not a cartoon.</p>
     <div class="slot"></div>
-    <div class="scale" aria-label="The v15 type scale for C">
-      <h3>The v15 scale, as used on Home and the restaurant pages</h3>
-      <div class="sc"><span class="sF" style="font-size:42px;font-weight:600;line-height:1;letter-spacing:-.022em">Display</span><code>Fraunces 42 · 600<br>lh 1.0 · −.022em</code></div>
-      <div class="sc"><span class="sF" style="font-size:30px;font-weight:600;line-height:1.04;letter-spacing:-.018em">Title</span><code>Fraunces 30 · 600<br>lh 1.04 · −.018em</code></div>
-      <div class="sc"><span class="sF" style="font-size:25px;font-weight:600;line-height:1.08;letter-spacing:-.014em">Section</span><code>Fraunces 25 · 600<br>lh 1.08 · −.014em</code></div>
-      <div class="sc"><span class="sF" style="font-size:21px;font-weight:600;line-height:1.12;letter-spacing:-.012em">Top 10 name</span><code>Fraunces 21 · 600<br>2 lines max</code></div>
-      <div class="sc"><span class="sF" style="font-size:17px;font-weight:560;font-variation-settings:'SOFT' 100,'opsz' 24;line-height:1.24">Menu dish name</span><code>Fraunces 17 · 560<br>opsz 24 · lh 1.24</code></div>
-      <div class="sc"><span class="sF" style="font-size:54px;font-style:italic;font-weight:600;line-height:.82;letter-spacing:-.04em;color:var(--brand)">01</span><code>Rank 01–03: italic 56 · 600<br>04–10: italic 42 · 560</code></div>
-      <h3>New in v15: the middle of Home</h3>
-      <div class="sc"><span class="sF" style="font-size:62px;font-weight:600;line-height:.86;letter-spacing:-.045em;color:#0F8A3E">30</span><code>Promise dial: Fraunces 62 · 600<br>upright · lh .86 · −.045em<br>unit: Jakarta 11 · 750 · +.12em</code></div>
-      <div class="sc"><span><span class="sJ" style="font-size:20px;font-weight:750;vertical-align:.62em">₹</span><span class="sF" style="font-size:40px;font-weight:600;line-height:.9;letter-spacing:-.03em">99</span></span><code>₹149 price hero: Fraunces 40 · 600<br>₹ in Jakarta 750 at .5em, raised</code></div>
-      <div class="sc"><span class="sF" style="font-size:19px;font-weight:600;line-height:1.1;letter-spacing:-.006em">South Indian</span><code>Craving label: Fraunces 19 · 600<br>lh 1.1 · 2 lines, balanced</code></div>
-      <div class="sc"><span class="sF" style="font-size:16.5px;font-weight:560;font-variation-settings:'SOFT' 100,'opsz' 24">The Filter Coffee</span><code>Fast kitchen: Fraunces 16.5 · 560<br>time: Jakarta 17 · 800 tabular</code></div>
-      <div class="sc"><span class="sF" style="font-size:21px;font-style:italic;font-weight:560;color:#8A4200">M</span><code>Initial plate: Fraunces italic<br>21 · 560 · 44px plate</code></div>
+    <div class="scale" aria-label="The v16 type scale for C">
+      <h3>The v16 scale (sizes at 100%; all in rem, so they follow the phone’s text size)</h3>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(21px + 1.3125rem);font-weight:570;line-height:1;letter-spacing:-.022em">Display</span><code>Fraunces 42 · 570<br>lh 1.0 · −.022em</code></div>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(7.5px + 1.4063rem);font-weight:570;line-height:1.04;letter-spacing:-.018em">Title</span><code>Fraunces 30 · 570<br>lh 1.04 · −.018em</code></div>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(6.25px + 1.1719rem);font-weight:570;line-height:1.08;letter-spacing:-.014em">Section</span><code>Fraunces 25 · 570<br>lh 1.08 · −.014em</code></div>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(5.25px + 0.9844rem);font-weight:560;line-height:1.12;letter-spacing:-.012em">Top 10 name</span><code>Fraunces 21 · 560<br>2 lines max</code></div>
+      <div class="sc"><span class="sF" style="font-size:1.0625rem;font-weight:540;font-variation-settings:'SOFT' 50,'opsz' 20;line-height:1.24">Menu dish name</span><code>Fraunces 17 · 540<br>SOFT 50 · opsz 20 · lh 1.24</code></div>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(27px + 1.6875rem);font-style:italic;font-weight:570;line-height:.82;letter-spacing:-.04em;color:var(--brand)">01</span><code>Rank 01–03: italic 56 · 570<br>04–10: italic 42 · 560</code></div>
+      <h3>The middle of Home</h3>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:62px;font-weight:570;line-height:.86;letter-spacing:-.045em;color:#0F8A3E">30</span><code>Promise dial: Fraunces 62 · 570<br>upright · lh .86 · −.045em<br>unit: Jakarta 11 · 700 · +.12em</code></div>
+      <div class="sc"><span><span class="sJ" style="font-size:1.25rem;font-weight:750;vertical-align:.62em">₹</span><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(20px + 1.25rem);font-weight:570;line-height:.9;letter-spacing:-.03em">99</span></span><code>₹149 price hero: Fraunces 40 · 570<br>₹ in Jakarta 750 at .5em, raised</code></div>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:1.1875rem;font-weight:570;line-height:1.1;letter-spacing:-.006em">South Indian</span><code>Craving label: Fraunces 19 · 570<br>lh 1.1 · 2 lines, balanced</code></div>
+      <div class="sc"><span class="sF" style="font-size:1.0313rem;font-weight:540;font-variation-settings:'SOFT' 50,'opsz' 20">The Filter Coffee</span><code>Fast kitchen: Fraunces 16.5 · 540<br>time: Jakarta 17 · 750 tabular</code></div>
+      <div class="sc"><span class="sF" style="font-variation-settings:'SOFT' 30;font-size:calc(5.25px + 0.9844rem);font-style:italic;font-weight:560;color:#8A4200">M</span><code>Initial plate: Fraunces italic<br>21 · 560 · 44px plate</code></div>
       <h3>Text and prices (Jakarta)</h3>
-      <div class="sc"><span class="sJ" style="font-size:15px;font-weight:500;line-height:1.45">Body text</span><code>Jakarta 15 · 500 · lh 1.45</code></div>
-      <div class="sc"><span class="sJ" style="font-size:13px;font-weight:500;line-height:1.45;color:var(--ink3)">Description and subs</span><code>Jakarta 13 · 500<br>lh 1.45 · 2 lines max</code></div>
-      <div class="sc"><span class="sJ" style="font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-deep)">Overline</span><code>Jakarta 11 · 750 · +.12em</code></div>
-      <div class="sc"><span class="sJ" style="font-size:17px;font-weight:800;letter-spacing:-.012em;font-variant-numeric:tabular-nums lining-nums">₹89 · ₹130 · ₹168</span><code>Jakarta 15–19 · 700–800<br>tabular · −.012em</code></div>
+      <div class="sc"><span class="sJ" style="font-size:0.9375rem;font-weight:500;line-height:1.45">Body text</span><code>Jakarta 15 · 500 · lh 1.45</code></div>
+      <div class="sc"><span class="sJ" style="font-size:0.8125rem;font-weight:500;line-height:1.45;color:var(--ink3)">Description and subs</span><code>Jakarta 13 · 500<br>lh 1.45 · 2 lines max</code></div>
+      <div class="sc"><span class="sJ" style="font-size:0.6875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-deep)">Overline</span><code>Jakarta 11 · 700 · +.12em</code></div>
+      <div class="sc"><span class="sJ" style="font-size:1.0625rem;font-weight:750;letter-spacing:-.012em;font-variant-numeric:tabular-nums lining-nums">₹89 · ₹130 · ₹168</span><code>Jakarta 15–19 · 750 (Add buttons 700)<br>tabular · −.012em</code></div>
     </div>
   </section>
 
@@ -408,6 +432,11 @@ button{font:inherit;color:inherit}
   var b=document.getElementById('tgl'),p=document.getElementById('page');
   if(/[?&]theme=night/.test(location.search)){p.classList.add('night');b.setAttribute('aria-pressed','true')}
   b.addEventListener('click',function(){var on=p.classList.toggle('night');b.setAttribute('aria-pressed',on);b.lastChild.textContent=on?'See by day':'See at night'});
+  /* v16: preview large text. "Yours" = 100% of the phone's own size; ?ts=125 or ?ts=150 opens at that size */
+  var tb=document.querySelectorAll('[data-ts]');
+  function ts(v){document.documentElement.style.fontSize=v==='100'?'':v+'%';tb.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.ts===v)})}
+  tb.forEach(function(x){x.addEventListener('click',function(){ts(x.dataset.ts)})});
+  var q=(location.search.match(/[?&]ts=(125|150)/)||[])[1]; if(q) ts(q);
 </script>
 </body>
 </html>

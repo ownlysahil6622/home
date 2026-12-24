@@ -1333,6 +1333,269 @@ main{display:block}
 .ckd{text-align:center;padding-top:12px}.ckok{display:inline-grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--brand-deep);color:#fff;margin-bottom:12px}.ckok svg{width:34px;height:34px}
 @media (prefers-reduced-motion:no-preference){.ckok{animation:bump .45s var(--spring)}}
 .csh>[data-ckback]{margin:0 0 2px;padding:10px 4px;font-weight:700}
+
+/* ===== v14 UI/UX (IA, Top 10, restaurant flow) ===== */
+/* Top 10: the full-menu tile closes 01–03 rails for kitchens with a page */
+.rk .rkall{flex:none;width:124px;height:124px;margin:5px 6px 0;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0 16px;text-align:center;background:var(--card,#fff);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--brand-deep) 28%,transparent);color:var(--brand-deep)}
+.rk .rkall b{font-family:var(--d);font-variation-settings:"SOFT" 100;font-size:30px;font-weight:600;line-height:1;letter-spacing:-.03em}
+.rk .rkall span{font-size:12px;font-weight:700;line-height:1.2;color:var(--ink2)}
+:root[data-theme=night] .rk .rkall{color:var(--hi,#FF6FA5);box-shadow:inset 0 0 0 1.5px rgba(255,111,165,.35)}
+/* rows past 10 ("See all"): one line, three small plates */
+.rk.lite{display:flex;align-items:center;gap:8px;padding:10px 16px 10px 0}
+.rk.lite .rkw{flex:1;min-width:0}
+.rk.lite .h{padding:0 0 0 16px;gap:10px;min-height:56px}
+.rk.lite .n{min-width:30px;font-size:20px;line-height:1;color:var(--ink3);-webkit-text-stroke:0}
+.rk.lite .rkn{font-size:15.5px}
+.rk.lite .row{font-size:12px;column-gap:8px}.rk.lite .row .dot{display:none}
+.rk.lite .lt{display:flex;gap:4px;flex:none}
+.rk.lite .lp{width:44px;height:44px;border-radius:50%;overflow:hidden;background:var(--card,#fff);box-shadow:0 6px 12px -6px rgba(70,20,30,.45)}
+.rk.lite .lp img{width:100%;height:100%;object-fit:cover;transform:scale(1.1)}
+.allbtn svg{transition:transform .25s var(--e-out,ease)}
+.allbtn[aria-expanded=true] svg{transform:rotate(-90deg)}
+/* restaurant page: a shorter stage so the menu starts on screen one */
+.rphero{padding-bottom:104px}.rpp{margin-top:-98px}.rpp .pkst{width:192px;height:192px}.rpp .pki{inset:24px}
+.rptb{padding-top:10px}
+/* short menus: all-veg fact instead of a switch; a single group needs no numbered heading */
+.rpveg{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:var(--r-md,15px);background:#E6F6EC;color:#0B6B3A;font-size:13px;font-weight:800}
+.rpveg .vg{transform:scale(.9)}
+:root[data-theme=night] .rpveg{background:rgba(22,163,74,.16);color:var(--ok)}
+.rptb.short ~ #rpl .rpsec:only-child h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rptb.short ~ #rpl .rpsec:only-child{padding-top:12px}
+@media (prefers-reduced-motion:reduce){.allbtn svg{transition:none}}
+/* ===== v14 visual: finish the plate — editorial Top 10, one closing stage, calmer restaurant first screen ===== */
+/* Rhythm: 40 between sections inside a chapter, 56 at the two chapter breaks (Top 10, price story). */
+section[aria-labelledby="all-h"]{padding-top:56px}
+
+/* 1. Top 10 masthead: a filled, tonal italic 10 (no outline type) */
+.tophd{padding-bottom:18px}
+.tophd>*:not(.ten){position:relative}
+.tophd .ten,:root[data-theme=night] .tophd .ten{color:var(--wash);-webkit-text-stroke:0;font-style:italic;font-weight:560;font-size:168px;line-height:.72;letter-spacing:-.06em;right:-6px;top:-12px;opacity:1}
+/* the list opens under a printed-menu rule, same as the restaurant pages */
+.list::before{content:"";display:block;height:2px;margin:0 var(--gut);background:var(--ink);border-radius:1px}
+
+/* 2. Ranks 01–03: big italic serif numerals in brand pink, full plate rails */
+.list .rk{padding:24px 0 10px}
+.list .rk .h{gap:14px;padding-bottom:16px}
+.list .rk .n{font-style:italic;font-weight:540;font-size:66px;line-height:.76;letter-spacing:-.055em;min-width:80px;color:var(--brand);-webkit-text-stroke:0;transition:color .35s}
+.list .rk .rkn{font-size:20px;font-weight:620;letter-spacing:-.014em;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+:root[data-theme=night] .list .rk .n{color:var(--hi)}
+
+/* 3. Ranks 04–10: a quieter chapter — small italic rank, one row of compact dish rows (photo · name/price · add) */
+.list .rk:not(.cmp)+.rk.cmp{border-top:0;padding-top:34px}
+.list .rk:not(.cmp)+.rk.cmp::before{content:"Also in the top 10" / "";display:block;margin:0 var(--gut) 18px;padding-bottom:10px;border-bottom:2px solid var(--ink);font:700 11px/1.2 var(--t);letter-spacing:.11em;text-transform:uppercase;color:var(--ink3)}
+.list .rk.cmp{padding:16px 0 14px}
+.list .rk.cmp .h{padding-bottom:12px}
+.list .rk.cmp .n{font-size:36px;min-width:50px;font-weight:520;color:var(--ink3);-webkit-text-stroke:0}
+.list .rk.cmp .rkn{font-size:17.5px}
+.rk.cmp .rail{overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding:2px var(--gut) 4px}
+:root .list .rk.cmp .dish{width:272px;display:grid;grid-template-columns:60px minmax(0,1fr) auto;align-items:center;column-gap:12px;padding:8px 8px 8px 8px;background:var(--card);border-radius:20px;box-shadow:inset 0 0 0 1px var(--line)}
+.rk.cmp .dish .pw{display:contents}
+.rk.cmp .dish .pw>.ph{grid-column:1;grid-row:1;border-radius:16px}
+.rk.cmp .dish .pw>[data-k]{grid-column:3;grid-row:1}
+.rk.cmp .dish .qty{position:static}
+.rk.cmp .dish .qty.on b{min-width:14px}
+.rk.cmp .dish .bd{grid-column:2;grid-row:1;padding:0}
+.rk.cmp .dish .nm{min-height:0;font-size:13.5px}
+.rk.cmp .dish .pr{font-size:15px;margin-top:3px}
+
+/* 4. Closing sequence: ghost "See all" (so the berry card is the next mass) → price story → refer card on a pink closing stage */
+.allbtn,:root[data-theme=night] .allbtn{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);margin-top:22px}
+:root[data-theme=night] .allbtn{box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 45%,transparent)}
+.why{margin-top:56px}
+main>.hero{position:relative;z-index:2;padding-top:40px;margin-bottom:-92px}
+main>.hero .slides{padding-bottom:0}
+main>.hero .slide{box-shadow:0 1px 0 rgba(255,255,255,.7) inset,0 30px 50px -22px color-mix(in srgb,var(--st-low) 80%,transparent)}
+.foot{position:relative;isolation:isolate;overflow:hidden;margin:0 0 -112px;padding:132px 20px calc(136px + env(safe-area-inset-bottom));color:#fff;font-size:12.5px;font-weight:600;line-height:1.4;border-radius:var(--r-2xl) var(--r-2xl) 0 0;
+  background:radial-gradient(85% 45% at 104% 18%,var(--st-glow) 0%,transparent 70%),radial-gradient(90% 50% at -12% 104%,var(--st-low) 0%,transparent 70%),linear-gradient(192deg,var(--st-a) 0%,var(--st-b) 100%)}
+.foot::after{content:"";position:absolute;z-index:-1;width:260px;height:260px;left:-120px;bottom:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.12);box-shadow:0 0 0 38px rgba(255,255,255,.035),0 0 0 76px rgba(255,255,255,.025);pointer-events:none}
+.foot b,:root[data-theme=night] .foot b{display:block;color:#fff;font-size:44px;line-height:1.02;font-weight:640;letter-spacing:-.022em;margin-bottom:22px}
+.foot b span{display:block;font-family:var(--t);font-variation-settings:normal;font-size:15px;font-weight:600;letter-spacing:-.005em;line-height:1.2;margin-bottom:10px}
+.foot b em{font-style:italic;font-weight:560;letter-spacing:-.01em;color:#FFE27A;padding-right:.04em}
+:root[data-theme=night]:not([data-veg="1"]) .foot b em{color:#FFC2DA}
+.foot{text-wrap:pretty}
+:root[data-theme=night] .foot{background:radial-gradient(70% 40% at 104% 12%,color-mix(in srgb,var(--st-glow) 45%,transparent) 0%,transparent 70%),linear-gradient(192deg,var(--st-a) 0%,var(--st-b) 100%)}
+
+/* 5. Restaurant pages: photo rows and text rows share one name line (veg mark in a 20px gutter) */
+.mi .tx{position:relative;padding-left:20px}
+.mi .tx>.vg{position:absolute;left:0;top:5px;margin:0;transform:scale(.85)}
+.mi .tx>.vg+h3{margin-top:0}
+.mi .tx>.bs{margin-left:0;display:inline-block;margin-bottom:3px}
+
+/* 6. Restaurant first screen: ~40px tighter so the menu starts on screen one */
+.rphero{padding-top:calc(58px + env(safe-area-inset-top));padding-bottom:108px}
+.rpp{margin-top:-102px}
+.rpadd{margin-top:8px}
+.rpspec{margin-top:12px}
+.rpspec .rpst{padding:13px 4px 11px}
+.rpspec .rptags{padding:10px 0 12px}
+.rptb{padding-top:12px}
+
+/* 7. Short-menu end card: the words get their own cream field, never run over the art */
+.rpend::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#FEF0D9 0%,#FEF0D9 36%,rgba(254,240,217,.85) 46%,rgba(254,240,217,0) 62%)}
+.rpend figcaption{z-index:2;width:48%;padding:18px 0 0 18px}
+
+/* ===== v14 imagery ===== */
+.rk.cmp .dish .ph{border-radius:50%;box-shadow:0 0 0 3px #fff,0 12px 18px -10px rgba(70,20,30,.42)}
+.rk.cmp .dish .ph img{transform:scale(1.2)}
+.rk.cmp .dish:hover .ph img{transform:scale(1.24)}
+:root[data-theme=night] .rk.cmp .dish .ph{box-shadow:0 0 0 3px #F3E9E5,0 14px 22px -10px rgba(0,0,0,.75)}
+.dish .ph img,.mi .ph img,.kl .ph img,.cli .ph img,.oa-p img,.oa-t img{mix-blend-mode:multiply}
+.dish .ph,.mi .ph,.kl .ph,.cli .ph,.oa-p,.oa-t{isolation:isolate}
+.rpfin .rpend{margin:0 0 14px;text-align:left}
+.rpend.rpm figcaption{width:46%}
+.rpart{margin:4px 16px 14px;aspect-ratio:16/7;border-radius:24px;overflow:hidden;background:var(--studio,#FCF0E1);box-shadow:var(--studio-sh)}
+.rpart img{width:100%;height:100%;object-fit:cover;object-position:100% 58%;display:block}
+:root[data-theme=night] .why .art,:root[data-theme=night] .forest .fart,:root[data-theme=night] .p149 .art,:root[data-theme=night] .rpend img,:root[data-theme=night] .rpart img{filter:brightness(.9) saturate(1.04)}
+:root[data-theme=night] .rpart{box-shadow:0 0 0 1px rgba(255,255,255,.05),0 14px 26px -12px rgba(0,0,0,.75)}
+
+/* ===== v14 type: C, one scale — Fraunces (voice) + Plus Jakarta Sans (UI, every price) ===== */
+:root{--fv:"SOFT" 100;--fv-sm:"SOFT" 100,"opsz" 24}
+body{font-kerning:normal;text-rendering:optimizeLegibility}
+h1,h2,.hello,.pk h2,.oa h3,.rk .rkn,.rpsec h2,.slide strong,.foot b,.why h2,.tophd h2{text-wrap:balance}
+p,.sub,.pkm,.mi p,.mt p,.why p,.foot{text-wrap:pretty}
+.hello{font-size:42px;line-height:1;font-weight:600;letter-spacing:-.022em}
+.hello em{font-weight:540;letter-spacing:-.012em}
+.rphero h1{font-size:40px;line-height:1;font-weight:600;letter-spacing:-.022em;max-width:340px}
+.tophd h2,.forest .hd h2{font-size:30px;line-height:1.04;font-weight:600;letter-spacing:-.018em}
+.pk h2{font-size:29px;line-height:1.04;font-weight:600;letter-spacing:-.016em}
+.slide strong{font-size:27px;line-height:1.04;font-weight:600;letter-spacing:-.016em}
+.hd h2,.p149 h2,.why h2,.csh h2,.dsh h2{font-size:25px;line-height:1.08;font-weight:600;letter-spacing:-.014em}
+.rpsec h2,.why .gp h2{font-size:25px;line-height:1.08;font-weight:600;letter-spacing:-.014em}
+.oa h3{font-size:22px;line-height:1.12;font-weight:580;letter-spacing:-.01em}
+.ov,.pko,.oa-ov,.dsh .from,.rpnow,.rphero .ov,.rpsec h2 small,.slide small,.p149 .tag{font-family:var(--t);font-variation-settings:normal;font-size:11px;line-height:1.2;font-weight:750;letter-spacing:.12em;text-transform:uppercase;font-feature-settings:"case" 1}
+.cuh{font-size:11px;font-weight:750;letter-spacing:.12em}
+.num,.dish .pr,.mi .pr,.mt .pr,.pkf>b,.cart b,.cart .cnt,.qty.on b,.rcp .ln b,.rcp .tot b,.dsh .row2>b,.cli .lp,.bill b,.oa-go b,.oc .ft b,.why .res b,.rpst b{font-family:var(--t);font-variation-settings:normal;font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.012em}
+.dish .pr{font-size:17px;font-weight:800}
+.rk .dish .pr{font-size:15.5px;font-weight:800}
+.rk.cmp .dish .pr{font-size:14.5px}
+.pkf>b{font-weight:800;letter-spacing:-.02em}
+.cart b{font-size:19px;font-weight:800;letter-spacing:-.018em}
+.rpst b{font-size:22px;font-weight:750;letter-spacing:-.02em}
+.rpst b small{font-weight:650;letter-spacing:0;margin-left:1px}
+.rpst span{font-size:12px;font-weight:600}
+.rk .h{gap:14px;align-items:center}
+.rk .n{font-family:var(--d);font-style:italic;font-variation-settings:var(--fv);font-variant-numeric:lining-nums;-webkit-text-stroke:0;font-size:56px;line-height:.82;font-weight:600;letter-spacing:-.04em;color:var(--brand);min-width:64px;padding-right:.04em}
+.rk.cmp .n{font-size:42px;min-width:54px;font-weight:560;color:var(--brand-deep);-webkit-text-stroke:0}
+:root[data-theme=night] .rk.cmp .n{color:var(--hi,#FF8FBA);-webkit-text-stroke:0}
+.rk .rkn{font-size:21px;line-height:1.12;font-weight:600;letter-spacing:-.012em;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:balance}
+.rk.cmp .rkn{font-size:19px;font-weight:580;letter-spacing:-.008em}
+.rk .row{margin-top:5px;font-size:12.5px}
+.tophd .ten{font-style:italic;font-weight:500}
+.rpsec h2 .ix{font-family:var(--t);font-variation-settings:normal;font-size:12px;font-weight:800;letter-spacing:.04em;font-variant-numeric:tabular-nums lining-nums;align-self:center;transform:translateY(-1px)}
+.mi h3,.mt h3{font-family:var(--d);font-variation-settings:var(--fv-sm);font-weight:560;letter-spacing:-.004em}
+.mi h3{font-size:17.5px;line-height:1.22;margin-top:5px}
+.mt h3{font-size:16.5px;line-height:1.25}
+.mi .pr{font-size:15.5px;font-weight:750;margin-top:6px;line-height:1.2}
+.mt .pr{font-size:15px;font-weight:700;line-height:1.4}
+.mi p{font-size:13px;line-height:1.45;margin-top:6px;max-width:34ch}
+.mt p{font-size:12.5px;line-height:1.45}
+.mi .bs{font-size:10.5px;font-weight:800;letter-spacing:.06em}
+.rpbar b{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.why .zero{font-weight:560;letter-spacing:-.05em}
+.foot b{font-size:40px;line-height:1;font-weight:600;letter-spacing:-.026em}
+
+/* ===== v14 director: resolve overlaps between specialists ===== */
+/* one plate rule: compact Top 10 dishes (04–10) are round like every other dish photo */
+.list .rk.cmp .dish .pw>.ph{border-radius:50%;width:60px;height:60px;box-shadow:0 0 0 2px #fff,0 8px 14px -8px rgba(70,20,30,.45)}
+:root[data-theme=night] .list .rk.cmp .dish .pw>.ph{box-shadow:0 0 0 2px #F3E9E5,0 8px 14px -8px rgba(0,0,0,.7)}
+.list .rk.cmp .dish .ph img{transform:scale(1.18)}
+/* compact rows: 44px stepper keys */
+.list .rk.cmp .dish .qty .add{width:44px;height:44px}
+.list .rk.cmp .dish .qty.on,.list .rk.cmp .dish .qty.on button{height:44px}
+/* restaurant hero plate: between Visual (212, ring legibility) and UI/UX (192, menu on screen one) */
+.rpp .pkst{width:204px;height:204px}.rpp .pki{inset:25px}
+/* footer band typography: Visual's structure on the Type scale */
+.foot b,:root[data-theme=night] .foot b{font-size:42px;font-weight:600}
+
+/* ===== v14 animation: one token set, Top 10 arrives with the scroll, a calmer page open, View Transition fixes ===== */
+/* 1 · tokens: the ONLY curves and durations (final values; legacy --ease/--spring point here) */
+:root{--e-out:cubic-bezier(.22,1,.36,1);--e-in:cubic-bezier(.55,0,1,.45);--e-io:cubic-bezier(.65,0,.35,1);--e-spring:cubic-bezier(.3,1.16,.6,1);
+  --t-tap:90ms;--t-fast:160ms;--t-base:240ms;--t-slow:360ms;--t-page:440ms;--t-settle:700ms;--ease:var(--e-out);--spring:var(--e-spring)}
+/* 2 · leftovers from v4–v11 with literal timings (.2s/.25s/.3s/.35s/.4s/.45s/.6s/.7s) now ride the tokens */
+.ov,.pko,.ring text,.rk .n,.tophd .ten,.foot b,.trust button:first-child b,.gpl .rc .k,.oa-ov,.oa-rb,.cart .cnt,.qty,.oc .btn,.pkf .qty .add,.rpbar b{transition-duration:var(--t-slow);transition-timing-function:var(--e-out)}
+.rpbar,.tab,.sw{transition-duration:var(--t-base);transition-timing-function:var(--e-out)}
+.chip,.cu .ic{transition-duration:var(--t-fast);transition-timing-function:var(--e-out)}
+.sw::after,.seg .pill,.tab::after{transition-duration:var(--t-slow);transition-timing-function:var(--e-spring)}
+.col .ic img,.cu .ic img,.tile .ph img,.rc .pl{transition:transform var(--t-slow) var(--e-out)}
+.dots i,.pkd i{transition:width var(--t-slow) var(--e-out),background-color var(--t-slow) var(--e-out)}
+.dots,.pkd{contain:layout}
+/* 3 · photos settle the same way everywhere (promise rows + search results joined; transform uses --t-settle, not .6s) */
+.js .dish .ph img,.js .mi .ph img,.js .kl .ph img,.js .rc .pl img,.js .prw .pl img,.js .oa-p img,.js .oa-t img,.js .cli .ph img,.js .qrt .ph img,.js .mfeat img,.js .mgrid img{opacity:0;transition:opacity var(--t-slow) var(--e-out),transform var(--t-settle) var(--e-out)}
+.js .ph img.ld,.js .pl img.ld,.js .oa-p img.ld,.js .oa-t img.ld,.js .mfeat img.ld,.js .mgrid img.ld{opacity:1}
+/* 4 · cart bar: on restaurant pages it drops with translate (composited), not by animating bottom (layout) */
+:root.rp-open .cart{bottom:calc(90px + env(safe-area-inset-bottom));translate:0 74px}
+.cart{transition:transform var(--t-base) var(--e-in),visibility 0s var(--t-base),translate var(--t-slow) var(--e-out)}
+.cart.on{transition:transform var(--t-page) var(--e-spring),translate var(--t-slow) var(--e-out)}
+/* 5 · View Transitions: a sheet over a restaurant page must not re-slide the page, and the cart must not float above the scrim */
+:root.vt-sheet .rp.on,:root.vt-sheet .cart.on{view-transition-name:none}
+::view-transition-old(rp):not(:only-child),::view-transition-new(rp):not(:only-child),::view-transition-old(sheet):not(:only-child),::view-transition-new(sheet):not(:only-child){animation:none}
+::view-transition-old(rp):not(:only-child),::view-transition-old(sheet):not(:only-child){opacity:0}
+::view-transition-group(root){animation-duration:var(--t-slow);animation-timing-function:var(--e-io)}
+/* 6 · signature: the Top 10 arrives with the scroll — numeral rises, name follows, plates land left to right (scroll-driven; static where unsupported) */
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .rk{view-timeline:--rk block}
+    .rk .n{transform-origin:0 100%;animation:rk-n var(--e-out) both;animation-timeline:--rk;animation-range:entry 0% entry 80%}
+    .rk .h>.tx{animation:rk-up var(--e-out) both;animation-timeline:--rk;animation-range:entry 10% entry 90%}
+    .rk .dish{animation:rk-up var(--e-out) both;animation-timeline:--rk;animation-range:entry 20% cover 32%}
+    .rk .dish:nth-child(2){animation-range:entry 28% cover 38%}
+    .rk .dish:nth-child(3){animation-range:entry 36% cover 44%}
+    .rk .dish:nth-child(n+4){animation:none}
+    .tophd .ten{animation:ten-in var(--e-out) both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  }
+}
+@keyframes rk-n{from{opacity:0;transform:translateY(.38em) scale(.92)}}
+@keyframes rk-up{from{opacity:0;transform:translateY(14px)}}
+@keyframes ten-in{from{opacity:0;transform:translateY(32px)}}
+/* 7 · opening a restaurant: page slides in (440ms), plate lands, ring and spec card settle — everything done by 400ms after the tap */
+.rpsc.enter .rpspec{animation:rise var(--t-base) var(--e-out) both 60ms}
+.rpsc.enter .rpadd{animation:rise var(--t-base) var(--e-out) both 90ms}
+.rpsc.enter .rptb{animation:rise var(--t-base) var(--e-out) both 120ms}
+.js .rpsc.enter .rpp .pki:not(.still){animation:pkin var(--t-slow) var(--e-out) both 40ms}
+.js .rpsc.enter .rpp .ring{animation:spin 60s linear infinite,ringin var(--t-slow) var(--e-out) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes ringin{from{opacity:0;scale:.94}}
+/* 8 · swipe-back: Home's dim follows the finger */
+:root.rp-drag .app::after{transition:none;opacity:var(--rpdim,1)}
+/* 9 · order placed: one settle, on tokens */
+@media (prefers-reduced-motion:no-preference){.ckok{animation:ckin var(--t-slow) var(--e-spring) both}}
+@keyframes ckin{from{opacity:0;transform:scale(.7)}}
+
+/* ===== v14 interaction ===== */
+/* 1. floating search results under the compact header (typing in the mini search while scrolled) */
+:root.qfloat .qres:not([hidden]){position:fixed;z-index:22;top:calc(66px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:calc(100% - 24px);max-width:406px;margin:0;max-height:min(64vh,540px);overflow-y:auto;overscroll-behavior:contain;box-shadow:0 28px 60px -18px rgba(60,0,25,.5),0 0 0 1px rgba(40,10,20,.07)}
+:root.qfloat .qres:not([hidden])~main .pk{margin-top:-146px}
+@media (prefers-reduced-motion:no-preference){:root.qfloat .qres:not([hidden]){animation:qdrop var(--t-base) var(--e-out)}}
+@keyframes qdrop{from{opacity:0;transform:translate(-50%,-8px)}}
+/* 2. restaurant matches in instant search */
+.qrr .qrt .ph{border-radius:50%}
+.qrr .chev{margin-left:auto}
+.qrr+.qr{border-top:1px solid var(--line);margin-top:4px;padding-top:4px}
+/* 3. kitchen peek sheet (kitchens without a full page) */
+.ksh .kfrom{padding:22px 4px 0;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink3)}
+.ksh h2{padding-top:2px}
+.ksh .kfx{display:flex;gap:6px;flex-wrap:wrap;padding:6px 4px 14px}
+.ksh .kfx span{font-size:12px;font-weight:700;color:#0B6B3A;background:#E6F6EC;border-radius:12px;padding:6px 10px}
+:root[data-theme=night] .ksh .kfx span{color:#BDF2D2;background:rgba(189,242,210,.12)}
+.ksh .fine{padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+/* 4. cart bar names what you just added */
+#cartN.say{color:#fff}
+@media (prefers-reduced-motion:no-preference){#cartN.say{animation:sayin var(--t-base) var(--e-out)}}
+@keyframes sayin{from{opacity:0;transform:translateY(4px)}}
+/* 5. the pick plate is tappable (opens the dish) */
+#pickI{cursor:pointer}
+/* 6. native feel: no iOS image callout / text selection on long-press of tappable art; sheets don't scroll-chain */
+.ph img,.pl img,.pki img,.oa-p img,.oa-t img,.cu img,.qrt img,.cli img{-webkit-touch-callout:none;-webkit-user-drag:none}
+button,.cart,.chip,.tabbar{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.sheet{overscroll-behavior:contain}
+/* ===== v14 a11y/QA (pass 2) ===== */
+.qty.on button::after{inset:-4px}
+.nmb{min-width:44px}
+.foot{background:radial-gradient(70% 34% at 104% 4%,var(--st-glow) 0%,transparent 70%),radial-gradient(90% 50% at -12% 104%,var(--st-low) 0%,transparent 70%),linear-gradient(192deg,var(--st-a) 0%,var(--st-b) 100%)}
+.rpend{aspect-ratio:auto;min-height:calc((min(100vw,430px) - 32px)*2/3)}
+.rpend figcaption{padding-bottom:20px}
+.slide.s3::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#FCF0E1 0%,rgba(252,240,225,.9) 46%,rgba(252,240,225,0) 70%)}
+.where b,.where small{text-shadow:0 1px 10px rgba(120,0,45,.35)}
 </style>
 </head>
 <body>
@@ -1383,9 +1646,9 @@ main{display:block}
   </section>
   <div class="trustw">
     <div class="trust" role="group" aria-label="Why Ownly">
-      <button type="button" data-scroll="why-h"><b>5–25<small>%</small></b><span>lower than<br>other apps</span></button>
-      <button type="button" data-scroll="why-h"><b>₹0</b><span>packaging<br>fee</span></button>
-      <button type="button" data-scroll="promise-h"><b>30<small>min</small></b><span>or 50% back<br>on Delivery Promise</span></button>
+      <button type="button" data-scroll="why-h" aria-label="5 to 25% lower than other apps"><b>5–25<small>%</small></b><span>lower than<br>other apps</span></button>
+      <button type="button" data-scroll="why-h" aria-label="₹0 packaging fee"><b>₹0</b><span>packaging<br>fee</span></button>
+      <button type="button" data-scroll="promise-h" aria-label="Delivery Promise: in 30 min or 50% back"><b>30<small>min</small></b><span>or 50% back<br>on Delivery Promise</span></button>
     </div>
   </div>
 
@@ -1399,17 +1662,9 @@ main{display:block}
     <div class="fart" role="img" aria-label="A masala dosa racing a pink stopwatch"></div>
     <div class="hd">
       <div><div class="ov">Delivery Promise</div><h2 id="promise-h">Here in 30 min,<br>or 50% back</h2><div class="timer"><i aria-hidden="true"></i><span id="pcount">Restaurants near you</span></div></div>
-      <button class="go press" type="button" data-filter="promise" aria-label="See all 30-minute promise restaurants">All<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="go press" type="button" data-filter="promise" aria-label="See all Delivery Promise restaurants">All<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
     </div>
     <div class="prl" id="promise"></div>
-  </section>
-
-  <section class="sec rv" aria-labelledby="kl-h">
-    <div class="hd">
-      <div><div class="ov">The big names</div><h2 id="kl-h">Known &amp; loved</h2></div>
-      <button class="go press" type="button" data-say="The full Known &amp; loved list isn’t in this preview yet" aria-label="See all known and loved">All<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
-    </div>
-    <div class="klg" id="kl"></div>
   </section>
 
   <section class="p149" aria-labelledby="best-h">
@@ -1427,10 +1682,10 @@ main{display:block}
   </section>
 
   <section class="sec" aria-labelledby="all-h">
-    <div class="tophd"><span class="ten" aria-hidden="true">10</span><div class="ov">Top 10 near you</div><h2 id="all-h">Koramangala’s finest</h2><div class="sub" id="cnt"></div><div class="sub lgd"><span class="promo"><i aria-hidden="true"></i>Green time</span> = Delivery Promise</div></div>
+    <div class="tophd"><span class="ten" aria-hidden="true">10</span><div class="ov">Top 10 near you</div><h2 id="all-h">Ten worth knowing</h2><div class="sub" id="cnt"></div><div class="sub lgd"><span class="promo"><i aria-hidden="true"></i>Green time</span> means it’s on Delivery Promise</div></div>
     <div class="bar"><div class="chips" id="chips"></div></div>
     <div class="list" id="list"></div>
-    <button class="allbtn press" type="button" id="allbtn" data-say="The full restaurant list isn’t in this preview yet">See all restaurants <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button class="allbtn press" type="button" id="allbtn" data-allrows aria-expanded="false" aria-controls="list">See all restaurants <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
   </section>
 
   <section class="why" aria-labelledby="why-h">
@@ -1448,7 +1703,7 @@ main{display:block}
           <div class="ln"><span>Packaging fee</span><b>₹0</b></div>
           <div class="tot">So you pay<b>5–25% less</b></div></div>
       </div>
-      <button class="wcta press" type="button" data-filter="deal">See the lowest-price kitchens<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="wcta press" type="button" data-filter="deal">Show me the lowest prices<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
     </div>
   </section>
   <section class="hero rv" aria-label="Refer and earn">
@@ -1460,7 +1715,7 @@ main{display:block}
   </section>
 
   </main>
-  <footer class="foot"><b>Eat well. Pay less.<br>Namma Koramangala.</b>Prototype · real Koramangala menus, captured 22 Dec 2026</footer>
+  <footer class="foot"><b><span>Namma Koramangala</span>Eat well.<br><em>Pay less.</em></b>Prototype · real menus and prices from kitchens that deliver to Koramangala, captured 22 Dec 2026</footer>
 
   <div class="cart" id="cart">
     <span class="cnt num" id="cartC">1</span>
@@ -1489,7 +1744,7 @@ const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const small = new Set(['and','of','on','with','by']);
-const title = s => String(s||'').replace(/\s+/g,' ').replace(/\.+$/,'').split(' ').map((w,i)=> /^[A-Z]{2,3}$/.test(w) ? w : (w=w.toLowerCase(), i && small.has(w) ? w : w.replace(/^([(\[]?)(.)/, (m,a,b) => a + b.toUpperCase()))).join(' ').replace(/([(\[])([a-z])/g, (m,a,b) => a + b.toUpperCase());
+const title = s => String(s||'').replace(/\s+/g,' ').replace(/\.+$/,'').split(' ').map((w,i)=> /^[A-Z]{2,3}$/.test(w) ? w : (w=w.toLowerCase(), i && small.has(w) ? w : w.replace(/^([(\[]?)(.)/, (m,a,b) => a + b.toUpperCase()))).join(' ').replace(/([(\[])([a-z])/g, (m,a,b) => a + b.toUpperCase()).replace(/\bPcs\b/g, 'pcs');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const star = '<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>';
 const down = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m19 12-7 7-7-7M12 19V5"/></svg>';
@@ -1539,15 +1794,15 @@ const PICK_LBL = LATE ? 'Late-night pick' : {breakfast:'Morning pick', lunch:'To
 (() => { const [g, h] = LATE ? ['Still up?', '<em>Midnight</em> munchies?'] : {breakfast:['Good morning','What’s for <em>breakfast</em>?'], lunch:['Good afternoon','What’s for <em>lunch</em>?'], snack:['Chai o’clock','Craving <em>a bite</em>?'], dinner:['Good evening','What’s for <em>dinner</em>?']}[MEAL];
   $('.hello').innerHTML = `<span id="greet">${g}</span>${h}`; $('#pickO').textContent = PICK_LBL; })();
 /* v12: meal-aware order — ₹149 leads the browse area at snack time, the 30-min promise at dinner */
-{ const kl = $('[aria-labelledby="kl-h"]'), p = $('.p149'), f = $('#promise-sec'); const [a, b] = MEAL === 'snack' || LATE ? [p, f] : [f, p];
-  if (kl && a && b) { kl.before(a); kl.after(b); } }
+{ const t10 = $('[aria-labelledby="all-h"]'), p = $('.p149'), f = $('#promise-sec'); const [a, b] = MEAL === 'snack' || LATE ? [p, f] : [f, p];
+  if (t10 && a && b) { t10.before(a); t10.after(b); } }
 const rs = p => { const n = +p; return '₹' + (Number.isInteger(n) ? n.toLocaleString('en-IN') : n.toFixed(2)); };
 
 /* --- cart --- */
 const qtyHTML = (d, label) => {
   const c = cart.get(keyOf(d));
-  return c ? `<span class="qty on"><button type="button" data-dec="${esc(keyOf(d))}" aria-label="Remove one ${esc(d.name)}">−</button><b>${c.qty}<span class="sr"> in cart</span></b><button type="button" data-inc="${esc(keyOf(d))}" aria-label="Add one more ${esc(d.name)}">+</button></span>`
-           : `<span class="qty"><button class="add" type="button" data-add="${esc(keyOf(d))}" aria-label="Add ${esc(d.name)}">${plus}${label?'Add':''}</button></span>`;
+  return c ? `<span class="qty on"><button type="button" data-dec="${esc(keyOf(d))}" aria-label="Remove one ${esc(title(d.name))}">−</button><b>${c.qty}<span class="sr"> in cart</span></b><button type="button" data-inc="${esc(keyOf(d))}" aria-label="Add one more ${esc(title(d.name))}">+</button></span>`
+           : `<span class="qty"><button class="add" type="button" data-add="${esc(keyOf(d))}" aria-label="Add ${esc(title(d.name))}">${plus}${label?'Add':''}</button></span>`;
 };
 const DISH = new Map();
 function addItem(d, n=1){ const k=keyOf(d); const c=cart.get(k)||{name:d.name,price:Math.round((+d.price||0)*100)/100,qty:0,rid:((resOf(d)||{}).id)||''}; c.qty+=n; cart.set(k,c); }
@@ -1565,21 +1820,25 @@ function refreshQty(k, grow){
 function fly(from){
   if (reduce.matches || !from.animate) return;
   const a = from.getBoundingClientRect(), wasOn = $('#cart').classList.contains('on');
-  const tx = wasOn ? $('#cartC').getBoundingClientRect() : {left: innerWidth/2 - 22, top: innerHeight - 120, width:44, height:44};
+  const cEl = $('#cart'), cc = $('#cartC').getBoundingClientRect(), cs = getComputedStyle(cEl), cb = parseFloat(cs.bottom) - (parseFloat(String(cs.translate).split(' ')[1]) || 0);
+  const tx = wasOn ? cc : {left: cc.left, top: innerHeight - cb - (cEl.offsetHeight || 64)/2 - cc.height/2, width: cc.width, height: cc.height};
   const host = from.closest('.dish,.mi,#pick,.dsh,.rpadd,.oa,.oa-row,.rpp'), im = host && host.querySelector('.ph img,.pki img,.oa-p img,.oa-t img');
   const o = document.createElement('i'), d = document.createElement('i'); o.className = 'flyo'; d.className = im ? 'fly im' : 'fly';
   if (im) d.style.backgroundImage = `url("${im.currentSrc || im.src}")`;
   o.appendChild(d); document.body.appendChild(o);
-  const h = im ? 22 : 7, x0 = a.left + a.width/2 - h, y0 = a.top + a.height/2 - h, x1 = tx.left + tx.width/2 - h, y1 = tx.top + tx.height/2 - h, T = 520;
+  const h = im ? 22 : 7, x0 = a.left + a.width/2 - h, y0 = a.top + a.height/2 - h, x1 = tx.left + tx.width/2 - h, y1 = tx.top + tx.height/2 - h, T = 460;
   o.animate([{transform:`translateX(${x0}px)`},{transform:`translateX(${x1}px)`}], {duration:T, easing:'cubic-bezier(.45,0,.55,1)', fill:'forwards'});
   d.animate([{transform:`translateY(${y0}px) scale(.5)`, easing:'cubic-bezier(.2,.8,.4,1)'}, {transform:`translateY(${Math.min(y0,y1)-70}px) scale(1)`, offset:.4, easing:'cubic-bezier(.6,0,.85,.4)'}, {transform:`translateY(${y1}px) scale(.4)`, opacity:.9}], {duration:T, fill:'forwards'})
     .onfinish = () => { o.remove(); const c = $('#cart'); c.classList.remove('bump'); void c.offsetWidth; c.classList.add('bump'); };
 }
+/* v14 interaction: for 1.6 s the cart bar names the dish you just added, then goes back to the count */
+const cartSay = t => { const el = $('#cartN'); el.textContent = t; el.classList.remove('say'); void el.offsetWidth; el.classList.add('say'); clearTimeout(cartSay.t);
+  cartSay.t = setTimeout(() => { let n = 0; cart.forEach(c => { n += c.qty; }); el.classList.remove('say'); el.textContent = `${n} item${n===1?'':'s'} · ₹0 packaging`; }, 1600); };
 function drawCart(){
   let n=0,t=0; cart.forEach(c=>{n+=c.qty;t+=c.qty*c.price});
   $('#cart').classList.toggle('on', n>0);
   $('#cartC').textContent = n;
-  $('#cartN').textContent = `${n} item${n===1?'':'s'} · ₹0 packaging`;
+  $('#cartN').textContent = `${n} item${n===1?'':'s'} · ₹0 packaging`; $('#cartN').classList.remove('say'); clearTimeout(cartSay.t);
   $('#cartT').textContent = rs(Math.round(t*100)/100);
   $$('[data-reorder]').forEach(b => { const o = ORDERS[+b.dataset.reorder]; if (!o) return; const on = inCartO(o); if (b.classList.contains('done') === on) return; b.classList.toggle('done', on); const l = b.querySelector('.l'); if (l) l.textContent = oaLabel(o, true); else b.innerHTML = on ? okIco : reIco; });
   if (SH === 'cart') { if (n) drawCartSheet(); else closeSheet(); }
@@ -1588,7 +1847,7 @@ function drawCart(){
 /* --- cards --- */
 const dishCard = (d, meta, pick, fav) => { DISH.set(keyOf(d), d); return `
   <article class="dish">
-    <div class="pw"><button class="ph" type="button" data-dish="${esc(keyOf(d))}" aria-label="${esc(title(d.name))}, details">${img(d, '')}</button>${pick?`<span class="pick">${esc(pick)}</span>`:''}${fav?`<span class="heart" role="img" aria-label="Favourite">${heartF}</span>`:''}<span data-k="${esc(keyOf(d))}">${qtyHTML(d)}</span></div>
+    <div class="pw"><button class="ph" type="button" data-dish="${esc(keyOf(d))}" aria-label="${esc(title(d.name))}, see details">${img(d, '')}</button>${pick?`<span class="pick">${esc(pick)}</span>`:''}${fav?`<span class="heart" role="img" aria-label="Favourite">${heartF}</span>`:''}<span data-k="${esc(keyOf(d))}">${qtyHTML(d)}</span></div>
     <div class="bd"><div class="nm">${vegMark(d.veg)}${esc(title(d.name))}</div><div class="pr num">${esc(rs(d.price))}</div>${meta?`<div class="meta">${esc(meta)}</div>`:''}</div>
   </article>`; };
 const rChip = r => r.rating ? `<span class="chipR">${star}${r.rating.toFixed(1)}${r.ratings?`<span style="font-weight:600;color:var(--ink3)">&nbsp;(${kfmt(r.ratings)})</span>`:''}</span>` : '<span class="chipR">New</span>';
@@ -1608,7 +1867,7 @@ const skel = (w,h,n=3) => Array.from({length:n},()=>`<div class="sk" style="widt
 
 /* --- sections --- */
 function drawCols(){ if (!$('#cols')) return; $('#cols').innerHTML = D.collections.map((c,i) => { const n = colNames[c.label] || title(c.label.replace(/_/g,' ')); const a = colArt[c.label]; const cs = ['#FFC6DC','#FFE27A','#BDF2D2','#CFE4FF','#E8D9FF']; return `<button class="col press" type="button" data-say="${esc(n)} isn’t in this preview yet" style="--c:${cs[i%5]}"><span class="t">${esc(n)}</span><span class="ic">${a ? `<img src="${ART}${a}" alt="">` : img(c)}</span></button>`; }).join(''); }
-function drawPromise(){ const rs = withImg(D.restaurants).filter(r => r.eta <= 30).sort((a,b)=>a.eta-b.eta || (b.rating||0)-(a.rating||0)); $('#pcount').textContent = `${rs.length} kitchens near you make the promise`;
+function drawPromise(){ const rs = withImg(D.restaurants).filter(r => r.eta <= 30).sort((a,b)=>a.eta-b.eta || (b.rating||0)-(a.rating||0)); $('#pcount').textContent = `${rs.length} kitchens near you are on Delivery Promise`;
   $('#promise').innerHTML = rs.slice(0, 4).map(r => { const d = sigDish(r), n = title(r.name.split(' - ')[0]);
     return `<button class="prw press" type="button" data-res="${esc(r.name)}" aria-label="${esc(n)}, ${esc(r.eta)} minutes${r.rating?`, rated ${r.rating.toFixed(1)}`:''}, ₹${esc(r.price)} for one"><span class="pl">${d ? img(d, '') : img(r, '')}</span><span class="tx"><b>${esc(n)}</b><small>${d ? esc(shortN(d.name)) + ' · ' : ''}${r.rating ? `★ ${r.rating.toFixed(1)} · ` : ''}₹${esc(r.price)} for one</small></span><span class="k num">${esc(r.eta)}<small>min</small></span></button>`; }).join(''); }
 function bestUnder(){
@@ -1620,7 +1879,7 @@ function bestUnder(){
 }
 function drawBest(){ const items = bestUnder().filter(okVeg); $('#bcount').textContent = `${items.length} ${state.veg?'veg ':''}bestsellers near you`; $('#best').innerHTML = items.map(d => dishCard(d, `${title(d.restaurant)} · ${d.eta} min`)).join('') || '<div class="empty">No veg bestsellers at ₹149 and under right now.</div>'; }
 function drawGP(){ if (!$('#gp')) return; $('#gp').innerHTML = withImg(D.restaurants).filter(r => (r.markers||[]).includes('Lowest Price')).sort((a,b)=>(b.rating||0)-(a.rating||0)).map(r => rcard(r, 'deal')).join(''); }
-function drawKL(){ $('#kl').innerHTML = withImg(D.knownLoved.items).map(r => ({r, d: sigDish(r)})).sort((a,b) => !!b.d - !!a.d).slice(0, 8).map(({r, d}) => `<button class="kl press" type="button" data-res="${esc(r.name)}" aria-label="${esc(title(r.name))}${r.rating?`, rated ${r.rating.toFixed(1)}`:''}, ${esc(r.eta)} minutes"><span class="ph">${d ? img(d, '') : img(r)}</span><b>${esc(title(r.name))}</b><span>${r.rating?`★ ${r.rating.toFixed(1)} · `:''}${esc(r.eta)} min</span></button>`).join(''); }
+function drawKL(){ if (!$('#kl')) return; $('#kl').innerHTML = withImg(D.knownLoved.items).map(r => ({r, d: sigDish(r)})).sort((a,b) => !!b.d - !!a.d).slice(0, 8).map(({r, d}) => `<button class="kl press" type="button" data-res="${esc(r.name)}" aria-label="${esc(title(r.name))}${r.rating?`, rated ${r.rating.toFixed(1)}`:''}, ${esc(r.eta)} minutes"><span class="ph">${d ? img(d, '') : img(r)}</span><b>${esc(title(r.name))}</b><span>${r.rating?`★ ${r.rating.toFixed(1)} · `:''}${esc(r.eta)} min</span></button>`).join(''); }
 const KITCHEN = { // hero colour per kitchen: a = top, b = bottom, acc = overline. Pink stays the light.
   RN123397: {a:'#8A2A14', b:'#4A1208', acc:'#FFC98A'},  // 1966 The Mumbai Cafe — kulhad terracotta
   RN414394: {a:'#27506A', b:'#0F2433', acc:'#FFD98A'},  // Babai Tiffins — steel tiffin slate
@@ -1672,7 +1931,10 @@ function drawPick(anim){
   $("#pick").setAttribute('aria-label', `${PICK_LBL}, ${pickI+1} of ${opts.length}`);
   const src = `${ART}pick-${d.id}.jpg`;
   const put = () => { const el = document.createElement('div'); el.className = 'pki' + (anim ? (anim === 'back' ? ' inb' : ' inn') : drawPick.seen ? '' : ' first'); drawPick.seen = true; el.id = 'pickI'; el.innerHTML = `<img src="${src}" alt="${esc(d.name)}">`; $("#pickI").replaceWith(el); if (anim) { const t = $("#pickT"); t.classList.remove('swap','back'); void t.offsetWidth; t.classList.add('swap'); t.classList.toggle('back', anim === 'back'); } };
-  if (anim && !reduce.matches) { $("#pickI").classList.add('out'); $("#pickI").classList.toggle('back', anim === 'back'); clearTimeout(drawPick.t); drawPick.t = setTimeout(put, 170); } else put();
+  if (anim && !reduce.matches) { $("#pickI").classList.add('out'); $("#pickI").classList.toggle('back', anim === 'back'); clearTimeout(drawPick.t);
+    const my = drawPick.n = (drawPick.n || 0) + 1, pre = new Image(); pre.src = src; const ready = pre.decode ? pre.decode().catch(() => {}) : Promise.resolve();
+    Promise.all([Promise.race([ready, new Promise(r => setTimeout(r, 420))]), new Promise(r => { drawPick.t = setTimeout(r, 170); })]).then(() => { if (drawPick.n === my) put(); }); } else put();
+  if (!drawPick.pre) { drawPick.pre = 1; const go = () => opts.forEach(o => { const i = new Image(); i.src = `${ART}pick-${o.d.id}.jpg`; }); 'requestIdleCallback' in window ? requestIdleCallback(go, {timeout: 3000}) : setTimeout(go, 1500); }
 }
 function stepPick(n){ pickI += n; drawPick(n < 0 ? 'back' : true); }
 const vegMarkW = v => `<span class="vg vgw ${v==='veg'?'':'nv'}" role="img" aria-label="${v==='veg'?'Veg':'Non-veg'}"></span>`;
@@ -1703,29 +1965,31 @@ function drawYK(){
 }
 
 const chips = [
-  {id:'top', label:'Rated 4+', test:r=>(r.rating||0)>=4},
+  {id:'rated', label:'Highest rated', sort:(a,b)=>(b.rating||0)-(a.rating||0) || (b.ratings||0)-(a.ratings||0)},
+  {id:'near', label:'Nearest', sort:(a,b)=>a.km-b.km},
   {id:'promise', label:'Delivery Promise', test:r=>r.eta<=30},
   {id:'deal', label:'Lowest price', test:r=>(r.markers||[]).includes('Lowest Price')},
-  {id:'cheap', label:'Under ₹200', test:r=>r.price<200},
-  {id:'near', label:'Within 3 km', test:r=>r.km<=3},
+  {id:'cheap', label:'Under ₹200', test:r=>!!r.price && r.price<200},
 ];
 function drawChips(){
   $('#chips').innerHTML = chips.map(c => `<button class="chip" type="button" data-chip="${c.id}" aria-pressed="${state.chip===c.id}">${esc(c.label)}</button>`).join('')
     + (state.cuisine ? `<button class="chip" type="button" data-clearcu aria-pressed="true" aria-label="Clear ${esc(state.cuisine)} filter">${esc(state.cuisine)} ✕</button>` : '');
 }
 function listSource(){ const seen = new Set(); return [...D.restaurants, ...D.knownLoved.items].filter(r => M[r.id] && !seen.has(r.id) && seen.add(r.id)); }
+const MEAL_DISH = {breakfast:/dosa|idli|poha|vada|upma|paratha|sandwich|croissant|toast|coffee|latte|chai|tea/i, lunch:/biryani|rice|thali|meal|bowl|curry|roll|burger|pizza|combo/i, snack:/samosa|chaat|pav|puff|fries|roll|cake|cookie|coffee|chai|tea|shake/i, dinner:/biryani|curry|gravy|naan|roti|paratha|tikka|kebab|noodle|rice|pizza|burger/i};
 function resRow(r){
-  const dishes = uniqPh(M[r.id].dishes.filter((d,i,a)=>a.findIndex(x=>x.name.trim().toLowerCase()===d.name.trim().toLowerCase())===i).filter(okVeg));
+  const fit = MEAL_DISH[LATE ? 'snack' : MEAL], w = d => (fit.test(d.name + ' ' + (d.dish||'')) ? 2 : 0) + ((d.tags||[]).includes('Bestseller') ? 1 : 0);
+  const dishes = uniqPh(M[r.id].dishes.filter((d,i,a)=>a.findIndex(x=>x.name.trim().toLowerCase()===d.name.trim().toLowerCase())===i).filter(okVeg)).sort((a,b) => w(b) - w(a));
   if (!dishes.length) return null;
-  const cmpRail = () => dishes.slice(0, 3).map(d => dishCard(d)).join('');
-  return n => `<div class="rk${n>3?' cmp':''}">
-    <h3 class="rkw"><button class="h" type="button" data-res="${esc(r.name)}" aria-label="${n}. ${esc(title(r.name))}, ${r.rating?`rated ${r.rating.toFixed(1)}`:'new'}, ${esc(r.eta)} minutes${r.eta<=30?', on Delivery Promise':''}, ₹${esc(r.price)} for one">
+  const page = RP_IDS.includes(r.id), full = RM[r.id] ? RM[r.id].categories.reduce((a,c) => a + c.items.length, 0) : 0;
+  const head = (n, lite) => `<h3 class="rkw"><button class="h" type="button" data-res="${esc(r.name)}" aria-label="Number ${n}: ${esc(title(r.name))}, ${r.rating?`rated ${r.rating.toFixed(1)}`:'new'}, ${esc(r.eta)} minutes${r.eta<=30?', on Delivery Promise':''}${r.price?`, ₹${esc(r.price)} for one`:''}">
       <span class="n num" aria-hidden="true">${String(n).padStart(2,'0')}</span>
       <span class="tx"><span class="rkn">${esc(title(r.name))}</span>
-      <span class="row">${r.rating?`<span class="rt">${star}${r.rating.toFixed(1)}</span>`:'<span class="rt new">New</span>'}${r.eta<=30?`<span class="promo" aria-label="${esc(r.eta)} min, on Delivery Promise"><i aria-hidden="true"></i>${esc(r.eta)} min</span>`:`<span>${esc(r.eta)} min</span>`}<span class="dot"></span><span>₹${esc(r.price)} for one</span></span></span>${chev}
-    </button></h3>
-    <div class="rail">${n>3 ? cmpRail() : dishes.map(d => dishCard(d)).join('')}</div>
-  </div>`;
+      <span class="row">${r.rating?`<span class="rt">${star}${r.rating.toFixed(1)}</span>`:'<span class="rt new">New</span>'}${r.eta<=30?`<span class="promo" aria-label="${esc(r.eta)} min, on Delivery Promise"><i aria-hidden="true"></i>${esc(r.eta)} min</span>`:`<span>${esc(r.eta)} min</span>`}${r.price?`<span class="dot"></span><span>₹${esc(r.price)} for one</span>`:''}</span></span>${page && !lite ? chev : ''}
+    </button></h3>`;
+  const lite = () => dishes.slice(0, 3).map(d => { DISH.set(keyOf(d), d); return `<button class="lp press" type="button" data-dish="${esc(keyOf(d))}" aria-label="${esc(title(d.name))}, ${esc(rs(d.price))}">${img(d)}</button>`; }).join('');
+  return n => n > TOP_N ? `<div class="rk lite">${head(n, true)}<div class="lt">${lite()}</div></div>`
+    : `<div class="rk${n>3?' cmp':''}">${head(n)}<div class="rail">${n>3 ? dishes.slice(0, 3).map(d => dishCard(d)).join('') : dishes.map(d => dishCard(d)).join('') + (full ? `<button class="rkall press" type="button" data-res="${esc(r.name)}"><b class="num">${full}</b><span>dishes on the full menu</span></button>` : '')}</div></div>`;
 }
 
 /* v13 interaction: instant dish results under search */
@@ -1736,12 +2000,14 @@ function qDishes(q){ const out = [], seen = new Set();
   return out; }
 function drawQres(){ const box = $('#qres'), raw = state.q.trim(), q = raw.toLowerCase();
   if (q.length < 2 || !D) { box.hidden = true; box.innerHTML = ''; return; }
-  const ds = qDishes(q), n = drawList.n || 0;
-  box.innerHTML = (ds.length ? `<ul class="qr">${ds.map(d => { DISH.set(keyOf(d), d); const k = esc(keyOf(d));
+  const ds = qDishes(q), n = drawList.n || 0, rr = listSource().filter(r => r.name.toLowerCase().includes(q)).slice(0, 2);
+  box.innerHTML = (rr.length ? `<ul class="qr qrr">${rr.map(r => { const sd = sigDish(r);
+      return `<li class="qri"><button class="qrt" type="button" data-res="${esc(r.name)}"><span class="ph">${sd ? img(sd) : img(r)}</span><span class="tx"><b>${esc(title(r.name.split(' - ')[0]))}</b><small>Restaurant · ${r.rating ? `★ ${r.rating.toFixed(1)} · ` : ''}${esc(r.eta)} min · ₹${esc(r.price)} for one</small></span>${chev}</button></li>`; }).join('')}</ul>` : '')
+    + (ds.length ? `<ul class="qr">${ds.map(d => { DISH.set(keyOf(d), d); const k = esc(keyOf(d));
       return `<li class="qri"><button class="qrt" type="button" data-dish="${k}"><span class="ph${d.imgLocal?'':' ini'}">${d.imgLocal?`<img src="${esc(d.imgLocal)}" alt="" loading="lazy">`:`<span aria-hidden="true">${initial(d.name)}</span>`}</span><span class="tx"><b>${vegMark(d.veg)}${esc(shortN(d.name))}</b><small>${esc(title(d.restaurant.split(' - ')[0]))} · ${esc(d.eta)} min · <span class="num">${esc(rs(d.price))}</span></small></span></button><span data-k="${k}">${qtyHTML(d)}</span></li>`; }).join('')}</ul>`
-    : `<p class="qr0">No dish called “${esc(raw)}” near you.</p>`)
+    : rr.length ? '' : `<p class="qr0">No dish called “${esc(raw)}” near you.</p>`)
     + `<button class="qall press" type="button" ${n ? 'data-golist' : 'data-clearall'}>${n ? `See ${n} restaurant${n===1?'':'s'} with “${esc(raw)}”` : 'Clear search'}</button>`;
-  box.hidden = false; }
+  box.hidden = false; const lv = $('#live'); if (lv) { clearTimeout(drawQres.t); drawQres.t = setTimeout(() => { lv.textContent = ds.length ? `${ds.length} dish${ds.length===1?'':'es'} match “${raw}”` : `No dish called “${raw}”`; }, 400); } }
 const TOP_N = 10;
 function drawList(){
   const q = state.q.trim().toLowerCase();
@@ -1749,16 +2015,18 @@ function drawList(){
   const chip = chips.find(c=>c.id===state.chip);
   const dishText = r => M[r.id].dishes.map(d => d.name + ' ' + (d.dish||'')).join(' ').toLowerCase();
   const rows = listSource()
-    .filter(r => !chip || chip.test(r))
+    .filter(r => !chip || !chip.test || chip.test(r))
     .filter(r => !cu || (r.cuisines||[]).some(k=>k.toLowerCase().includes(cu)) || r.name.toLowerCase().includes(cu) || dishText(r).includes(cu))
     .filter(r => !q || r.name.toLowerCase().includes(q) || (r.cuisines||[]).join(' ').toLowerCase().includes(q) || dishText(r).includes(q))
+    .sort(chip && chip.sort ? chip.sort : () => 0)
     .map(resRow).filter(Boolean);
   drawList.n = rows.length;
-  const shown = rows.slice(0, TOP_N).map((f,i) => f(i+1));
-  $('#cnt').textContent = rows.length > TOP_N ? `${TOP_N} of the ${rows.length} kitchens that deliver here` : `${rows.length} restaurant${rows.length===1?'':'s'} deliver here`;
-  $('#all-h').textContent = state.cuisine ? `Top ${state.cuisine} near you` : state.q.trim() ? `Matches for “${state.q.trim()}”` : 'Koramangala’s finest';
+  const shown = rows.slice(0, state.all ? rows.length : TOP_N).map((f,i) => f(i+1));
+  const how = chip && chip.sort ? (chip.id === 'near' ? 'Nearest first · ' : 'Highest rated first · ') : '';
+  $('#cnt').textContent = rows.length > TOP_N ? `${how}${state.all ? `All ${rows.length} restaurants that deliver here` : `The top ${TOP_N} of ${rows.length} restaurants that deliver here`}` : `${how}${rows.length} restaurant${rows.length===1?' delivers':'s deliver'} here`;
+  $('#all-h').textContent = state.cuisine ? `Top ${state.cuisine} near you` : state.q.trim() ? `Matches for “${state.q.trim()}”` : 'Ten worth knowing';
   $('#list').innerHTML = shown.length ? shown.join('') : `<div class="empty"><b>Nothing matches${q?` “${esc(state.q.trim())}”`:''}</b>Try a dish, like “dosa”, or clear the filters.<br><button class="btn press" type="button" data-clearall>Clear search and filters</button></div>`;
-  $('#allbtn').hidden = rows.length <= TOP_N; $('#allbtn').firstChild.textContent = `See all ${rows.length} restaurants `;
+  const ab = $('#allbtn'); ab.hidden = rows.length <= TOP_N; ab.setAttribute('aria-expanded', !!state.all); ab.firstChild.textContent = state.all ? 'Back to the top 10 ' : `See all ${rows.length} restaurants `;
 }
 
 /* --- banners --- */
@@ -1766,7 +2034,7 @@ function banners(){
   $$('.slide').forEach(s => { s.style.backgroundImage = `url(${ART}${s.dataset.bg})`; });
   const sl = $('#slides'), dots = $$('#dots i'); if (dots.length < 2) return; const step = () => sl.firstElementChild.offsetWidth + 10;
   let i = 0, held = false, timer;
-  sl.addEventListener('scroll', () => { i = Math.round(sl.scrollLeft / step()); dots.forEach((d,j)=>d.classList.toggle('on', j===i)); }, {passive:true});
+  let dotRaf = 0, shown = 0; sl.addEventListener('scroll', () => { if (dotRaf) return; dotRaf = requestAnimationFrame(() => { dotRaf = 0; i = Math.round(sl.scrollLeft / step()); if (i === shown) return; shown = i; dots.forEach((d,j)=>d.classList.toggle('on', j===i)); }); }, {passive:true});
   for (const ev of ['pointerdown','touchstart','focusin']) sl.addEventListener(ev, () => { held = true; }, {passive:true});
   const start = () => { clearInterval(timer); if (reduce.matches) return; timer = setInterval(() => { if (held || document.hidden) return; i = (i+1) % dots.length; sl.scrollTo({left:i*step(), behavior:'smooth'}); }, 4500); };
   start(); reduce.addEventListener('change', start);
@@ -1779,7 +2047,7 @@ const ringIO = io ? new IntersectionObserver(es => es.forEach(e => e.target.clas
 
 /* --- collapsing header --- */
 let miniOn = null, topH = 0, miniRaf = 0;
-const syncMini = () => { miniRaf = 0; const on = scrollY > topH + 10; if (on === miniOn) return; miniOn = on; $('#mini').classList.toggle('on', on); $('#mini').setAttribute('aria-hidden', !on); $('#q2').tabIndex = on ? 0 : -1; };
+const syncMini = () => { miniRaf = 0; const on = scrollY > topH + 10; if (on === miniOn) return; miniOn = on; if (!on) document.documentElement.classList.remove('qfloat'); $('#mini').classList.toggle('on', on); $('#mini').setAttribute('aria-hidden', !on); $('#q2').tabIndex = on ? 0 : -1; };
 const measureTop = () => { topH = $('#top').offsetHeight; };
 addEventListener('scroll', () => { if (!miniRaf) miniRaf = requestAnimationFrame(syncMini); }, {passive:true}); addEventListener('resize', () => { measureTop(); syncMini(); }); measureTop(); syncMini();
 
@@ -1801,12 +2069,13 @@ function rpMenu(id){
       const ex = out.find(s => s.name === nm); if (ex) ex.items.push(...items); else out.push({name: nm, items}); });
     return mealFirst(out); }
   const ds = (M[id] && M[id].dishes || []).filter((d,i,a) => a.findIndex(x => x.name === d.name) === i);
-  const it = ds.map(d => ({...d, desc: '', best: (d.tags||[]).includes('Bestseller')})), b = it.filter(d => d.best), o = it.filter(d => !d.best);
-  return [{name: 'The menu', items: [...b, ...o]}];
+  const it = ds.map(d => ({...d, desc: '', best: (d.tags||[]).includes('Bestseller')})), kinds = [...new Set(it.map(d => d.dish || 'more'))];
+  const nameOf = k => ({dosa:'Dosas', idli:'Idlis', poha:'Poha', more:'More dishes'})[k] || title(k);
+  return kinds.map(k => { const g = it.filter(d => (d.dish || 'more') === k); return {name: nameOf(k), items: [...g.filter(d => d.best), ...g.filter(d => !d.best)]}; }).sort((a,b) => b.items.length - a.items.length);
 }
 /* v13: sections that suit this hour float to the top (menu order otherwise kept); max 3 */
 const MEAL_SEC = {breakfast:/dakshin|combo|poha|idli|dosa|breakfast|tiffin/i, lunch:/combo|grav|bread|thali|rice|biryani|meal/i, snack:/hot counter|quick|swaad|street|chaat|namkeen|snack/i, dinner:/tawa|grav|bread|grill|biryani|chinese/i};
-const MEAL_WORD = LATE ? 'late night' : {breakfast:'breakfast', lunch:'lunch', snack:'chai time', dinner:'dinner'}[MEAL];
+const MEAL_WORD = LATE ? 'late-night cravings' : {breakfast:'breakfast', lunch:'lunch', snack:'chai time', dinner:'dinner'}[MEAL];
 const mealFirst = secs => { const re = MEAL_SEC[LATE ? 'snack' : MEAL], a = secs.filter(s => re.test(s.name)).slice(0, 3);
   return a.length && a.length < secs.length ? [...a.map(s => ({...s, now: true})), ...secs.filter(s => !a.includes(s))] : secs; };
 const TINTS = [['#FFE3EE','#B30C4E'],['#FFF0C2','#7A5000'],['#DDF5E6','#0B6B3A'],['#E0ECFF','#1E4FC2'],['#EEE5FF','#5B21B6']];
@@ -1814,7 +2083,7 @@ const initial = n => (title(n).match(/[A-Za-z]/) || ['•'])[0].toUpperCase();
 const clip = (t, n=96) => t.length > n ? t.slice(0, n).replace(/\s+\S*$/,'') + '…' : t;
 const miRow = d => { DISH.set(keyOf(d), d); const ph = d.imgLocal, k = esc(keyOf(d)), nm = esc(title(d.name));
   return `<article class="mi"><div class="tx">${vegMark(d.veg)}${d.best?`<span class="bs">★ ${RM[RP]?'Recommended':'Bestseller'}</span>`:''}<h3><button class="nmb" type="button" data-dish="${k}">${nm}</button></h3><div class="pr num">${esc(rs(d.price))}</div>${d.desc?`<p>${esc(clip(d.desc))}</p>`:''}</div>
-    <div class="pw${ph?'':' sm'}">${ph ? `<button class="ph" type="button" data-dish="${k}" aria-label="${nm}, details"><img src="${esc(ph)}" alt="" loading="lazy"></button>` : `<button class="ph ini" type="button" data-dish="${k}" aria-label="${nm}, details"><span aria-hidden="true">${initial(d.name)}</span></button>`}<span data-k="${k}">${qtyHTML(d, true)}</span></div></article>`; };
+    <div class="pw${ph?'':' sm'}">${ph ? `<button class="ph" type="button" data-dish="${k}" aria-label="${nm}, see details"><img src="${esc(ph)}" alt="" loading="lazy"></button>` : `<button class="ph ini" type="button" data-dish="${k}" aria-label="${nm}, see details"><span aria-hidden="true">${initial(d.name)}</span></button>`}<span data-k="${k}">${qtyHTML(d, true)}</span></div></article>`; };
 const miText = d => { DISH.set(keyOf(d), d); const k = esc(keyOf(d)), nm = esc(title(d.name));
   return `<article class="mt">${vegMark(d.veg)}<h3><button class="nmb" type="button" data-dish="${k}">${nm}</button></h3><span class="ldr" aria-hidden="true"></span><b class="pr num">${esc(rs(d.price))}</b><span class="ad" data-k="${k}">${qtyHTML(d)}</span>${d.desc ? `<p>${esc(d.desc.length >= 88 ? d.desc.replace(/\s+\S*$/, '…') : d.desc)}</p>` : ''}</article>`; };
 let RPX = new Set();
@@ -1832,15 +2101,16 @@ function drawRpList(){
       if (c.top) return `<section class="rpsec rptop" id="rps-${i}" aria-labelledby="rps-h${i}"><h2 id="rps-h${i}">The kitchen recommends</h2><div class="rpg3">${c.items.map(d => dishCard(d)).join('')}</div></section>`;
       const phs = c.items.filter(d => d.imgLocal), txs = c.items.filter(d => !d.imgLocal);
       const fold = !q && !short && txs.length > FOLD && !RPX.has(c.name), items = c.items, txv = fold ? txs.slice(0, 6) : txs;
-      return `<section class="rpsec" id="rps-${i}" aria-labelledby="rps-h${i}" style="--it:${it};--ic:${ic}">${c.now && !q && i === secs.findIndex(s => s.now) ? `<div class="rpnow">Good for ${MEAL_WORD}</div>` : ''}<h2 id="rps-h${i}"><span class="ix" aria-hidden="true">${String(secs[0].top ? i : i + 1).padStart(2, '0')}</span>${esc(c.name)}<small><span class="sr">, </span>${c.items.length} ${c.items.length===1?'dish':'dishes'}</small></h2>${short ? `<div class="rpgrid">${items.map(d => dishCard(d, '', d.best && c.name !== 'Bestsellers' ? 'Bestseller' : '')).join('')}</div>` : phs.map(miRow).join('') + (txv.length ? `<div class="mtl">${txv.map(miText).join('')}</div>` : '')}${fold ? `<button class="more press" type="button" data-more="${esc(c.name)}">Show ${txs.length - 6} more in ${esc(c.name)}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>` : ''}</section>`; }).join('')
-    : `<div class="empty"><b>No ${state.veg?'veg ':''}dishes match${q?` “${esc(q)}”`:''}</b>${RM[RP]?'Try a shorter word or another dish.':'This preview has only a handful of dishes from this kitchen.'}<div class="emb">${q?'<button class="btn press" type="button" data-rpclear>Clear search</button>':''}${state.veg?'<button class="btn press" type="button" data-vegtoggle>Show non-veg too</button>':''}</div></div>`;
+      return `<section class="rpsec" id="rps-${i}" aria-labelledby="rps-h${i}" style="--it:${it};--ic:${ic}">${c.now && !q && i === secs.findIndex(s => s.now) ? `<div class="rpnow">Good for ${MEAL_WORD}</div>` : ''}<h2 id="rps-h${i}"><span class="ix" aria-hidden="true">${String(secs[0].top ? i : i + 1).padStart(2, '0')}</span>${esc(c.name)}<small><span class="sr">, </span>${c.items.length} ${c.items.length===1?'dish':'dishes'}</small></h2>${!short && !q && /^sweets$/i.test(c.name) ? `<figure class="rpart" aria-hidden="true"><img src="${ART}v14-rp-sweets.jpg" alt="" loading="lazy" width="720" height="405"></figure>` : ''}${short ? `<div class="rpgrid">${items.map(d => dishCard(d, '', d.best && c.name !== 'Bestsellers' ? 'Bestseller' : '')).join('')}</div>` : phs.map(miRow).join('') + (txv.length ? `<div class="mtl">${txv.map(miText).join('')}</div>` : '')}${fold ? `<button class="more press" type="button" data-more="${esc(c.name)}">Show ${txs.length - 6} more in ${esc(c.name)}<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>` : ''}</section>`; }).join('')
+    : `<div class="empty"><b>No ${state.veg?'veg ':''}dishes match${q?` “${esc(q)}”`:''}</b>${RM[RP]?'Try a shorter word or another dish.':'Only a few of this kitchen’s dishes are in this preview.'}<div class="emb">${q?'<button class="btn press" type="button" data-rpclear>Clear search</button>':''}${state.veg?'<button class="btn press" type="button" data-vegtoggle>Show non-veg too</button>':''}</div></div>`;
   $('#rpchips').hidden = !$('#rpchips').innerHTML;
 }
 const endQ = id => { const ds = (M[id] && M[id].dishes) || [], c = {}; ds.forEach(d => { if (d.dish) c[d.dish] = (c[d.dish] || 0) + 1; }); return Object.keys(c).sort((a,b) => c[b]-c[a])[0] || ''; };
 function drawRes(id){
   const r = byId[id], menu = rpMenu(id), all = menu.flatMap(c => c.items), total = all.length;
   const loved = uniqPh(all.filter(d => d.imgLocal && d.best && okVeg(d))).slice(0, 8);
-  const heroD = (RP_HERO[id] && all.find(d => d.id === RP_HERO[id])) || all.find(d => d.imgLocal && d.best) || all.find(d => d.imgLocal);
+  const nowSec = RM[id] && menu.find(c => c.now), nowD = nowSec && nowSec.items.find(d => d.imgLocal && !d.best && okVeg(d));
+  const heroD = (RP_HERO[id] && all.find(d => d.id === RP_HERO[id])) || nowD || all.find(d => d.imgLocal && d.best) || all.find(d => d.imgLocal);
   const heroSrc = RP_HERO[id] ? `${ART}pick-${RP_HERO[id]}.jpg` : heroD && heroD.imgLocal; if (heroD) DISH.set(keyOf(heroD), heroD); drawRpList.hero = heroD && keyOf(heroD);
   const nm = title(r.name.split(' - ')[0]);
   const ring = `${nm} · ${r.eta} min · ₹${r.price} for one · `;
@@ -1848,30 +2118,32 @@ function drawRes(id){
   $('#rpsc').innerHTML = `
     <header class="rphero"><div class="ov">${esc(RM[id] ? menu.slice().sort((a,b)=>b.items.length-a.items.length).slice(0,3).map(c=>c.name).join(' · ') : r.cuisines.map(title).join(' · '))}</div><h1 id="rp-h">${esc(nm)}</h1><p>${esc(title(r.area))} · ${esc(r.km)} km from you${RM[id] ? ` · ${total} dishes` : ''}</p></header>
     <div class="rpp"><div class="pkst"><svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="rpRing" d="M150,150 m-131,0 a131,131 0 1,1 262,0 a131,131 0 1,1 -262,0"/></defs><text><textPath href="#rpRing" textLength="820" lengthAdjust="spacing">${esc(ring.repeat(ring.length > 58 ? 1 : 2))}</textPath></text></svg><div class="pki">${heroSrc?`<img src="${esc(heroSrc)}" alt="${esc(heroD ? heroD.name : nm)}">`:''}</div></div>
-    ${heroD?`<div class="rpadd"><span class="cap"><small>On the plate</small><b>${vegMark(heroD.veg)}${esc(title(heroD.name.replace(/\s*[\[(].*$/,'')))}</b><span class="num">${esc(rs(heroD.price))}</span></span><span data-k="${esc(keyOf(heroD))}">${qtyHTML(heroD, true)}</span></div>`:''}</div>
+    ${heroD?`<div class="rpadd"><span class="cap"><small>${nowD && heroD === nowD ? `Good for ${esc(MEAL_WORD)}` : 'On the plate'}</small><b>${vegMark(heroD.veg)}${esc(title(heroD.name.replace(/\s*[\[(].*$/,'')))}</b><span class="num">${esc(rs(heroD.price))}</span></span><span data-k="${esc(keyOf(heroD))}">${qtyHTML(heroD, true)}</span></div>`:''}</div>
     <div class="rpspec"><div class="rpst" role="group" aria-label="About ${esc(nm)}"><div><b class="num">${star.replace('width="11" height="11"','width="16" height="16"')}${r.rating.toFixed(1)}</b><span>${kfmt(r.ratings)} ratings</span></div><div><b class="num">${esc(r.eta)}<small style="font-size:13px">min</small></b><span>to your door</span></div><div><b class="num">₹${esc(r.price)}</b><span>for one</span></div></div>
-    <div class="rptags">${r.eta<=30?'<span class="pr0">30 min or 50% back</span>':''}${(r.markers||[]).includes('Lowest Price')?'<span class="lo">Lowest price</span>':''}<span>₹0 packaging</span></div>
+    <div class="rptags">${r.eta<=30?'<span class="pr0">On Delivery Promise</span>':''}${(r.markers||[]).includes('Lowest Price')?'<span class="lo">Lowest price</span>':''}<span>₹0 packaging</span></div>
+    <div class="rpfx"><b>0%</b><span>commission on every order here. That’s how Ownly stays 5–25% lower than other apps.</span></div>
 </div>
-    <div class="rptb${RM[id]?'':' short'}"><div class="srow">${RM[id]?'':`<span class="rpcnt">All ${total} dishes</span>`}<label class="search"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="rpq" type="search" placeholder="Search ${total} dishes" aria-label="Search this menu" autocomplete="off"></label><button class="veg press" type="button" data-vegtoggle aria-pressed="${state.veg}" aria-label="Veg only">VEG<span class="sw"></span></button></div></div>
+    <div class="rptb${RM[id]?'':' short'}"><div class="srow">${RM[id]?'':`<span class="rpcnt">All ${total} dishes</span>`}<label class="search"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="rpq" type="search" placeholder="${RM[id] ? `Search all ${total} dishes` : 'Find a dish'}" aria-label="Search this menu" autocomplete="off"></label>${!RM[id] && all.every(isVeg) ? `<span class="rpveg"><span class="vg" aria-hidden="true"></span>All veg</span>` : `<button class="veg press" type="button" data-vegtoggle aria-pressed="${state.veg}" aria-label="Veg only">VEG<span class="sw"></span></button>`}</div></div>
     <nav class="rpnav" id="rpnav" aria-label="Menu sections"><button class="rpjump press" type="button" data-rpjump aria-label="All menu sections"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button><div class="chips" id="rpchips"></div></nav>
     <div id="rpl"></div>
-    ${RM[id] ? `<div class="rpfin"><b>That’s all ${total} dishes.</b><div class="rpfx"><b>0%</b><span>commission from this kitchen. It’s why Ownly runs 5–25% lower than other apps.</span></div><button class="more press" type="button" data-rptop>Back to the top</button></div>` : RP_ART[id] ? `<figure class="rpend"><img src="${ART}${RP_ART[id]}" alt="" loading="lazy" width="720" height="480"><figcaption><b>That’s all ${total} for now</b>This preview has ${total} of ${esc(nm)}’s dishes, captured 22 Dec. Prices and photos are exactly as the kitchen lists them.</figcaption></figure>${endQ(id) ? `<button class="more press rpendq" type="button" data-endq="${esc(endQ(id))}">More ${esc(endQ(id))} near you</button>` : ''}` : `<div class="rpnote">This preview has ${total} of ${esc(nm)}’s dishes, captured 22 Dec. Prices and photos are exactly as the kitchen lists them.</div>`}`;
+    ${RM[id] ? `<div class="rpfin"><figure class="rpend rpm"><img src="${ART}v14-rp-mumbai.jpg" alt="" loading="lazy" width="720" height="480"><figcaption><b>That’s all ${total} dishes.</b>The full menu, with prices and photos exactly as the kitchen lists them, captured 23 Dec 2026.</figcaption></figure><button class="more press" type="button" data-rptop>Back to the top</button></div>` : RP_ART[id] ? `<figure class="rpend"><img src="${ART}${RP_ART[id]}" alt="" loading="lazy" width="720" height="480"><figcaption><b>That’s all ${total} for now</b>We captured ${total} ${esc(nm)} dishes on 22 Dec 2026 for this preview. Prices and photos are exactly as the kitchen lists them.</figcaption></figure>${endQ(id) ? `<button class="more press rpendq" type="button" data-endq="${esc(endQ(id))}">Find more ${esc(endQ(id))} near you</button>` : ''}` : `<div class="rpnote">We captured ${total} ${esc(nm)} dishes on 22 Dec 2026 for this preview. Prices and photos are exactly as the kitchen lists them.</div>`}`;
   if (ringIO) { ringIO.disconnect(); ringIO.observe($('#pick .ring')); const rr = $('#rpsc .ring'); if (rr) ringIO.observe(rr); }
   drawRpList();
-  $('#rpq').addEventListener('input', () => { drawRpList(); const sc = $('#rpsc'), tb = $('.rptb'), y = tb.offsetTop - $('#rpbar').offsetHeight + 4; if (sc.scrollTop < y) sc.scrollTo({top: y, behavior: 'auto'}); });
+  $('#rpq').addEventListener('input', () => { drawRpList(); const sc = $('#rpsc'), tb = $('.rptb'), y = tb.offsetTop - $('#rpbar').offsetHeight + 4; if (Math.abs(sc.scrollTop - y) > 2) sc.scrollTo({top: y, behavior: 'auto'});
+    clearTimeout(drawRpList.lt); drawRpList.lt = setTimeout(() => { const q = ($('#rpq') || {}).value || '', n = $$('#rpl .mi,#rpl .mt,#rpl .dish').length; $('#live').textContent = q.trim() ? `${n} ${n===1?'dish matches':'dishes match'}` : ''; }, 500); });
 }
 /* v12 motion: shared plate between Home, the restaurant page and the dish sheet (View Transitions; plain slide where unsupported) */
 const canVT = () => !!document.startViewTransition && !reduce.matches;
 const inView = el => { if (!el) return false; const b = el.getBoundingClientRect(); return b.width > 0 && b.bottom > 0 && b.top < innerHeight; };
 const plateOf = b => !b ? null : b.closest('#pick') ? $('#pickI') : (b.querySelector('.pl,.ph,.oa-p') || (b.closest('.rk') ? b.closest('.rk').querySelector('.dish .ph') : null));
 const phOf = b => !b ? null : b.classList.contains('ph') ? b : (b.closest('.mi,.dish,.kl') ? b.closest('.mi,.dish,.kl').querySelector('.ph') : null);
-function morph(a, b, swap){
+function morph(a, b, swap, tag){
   if (!canVT() || !inView(a) || (b instanceof Element && !inView(b))) { swap(); return; }
   const root = document.documentElement, get = () => typeof b === 'function' ? b() : b;
   if (morph.vt) morph.vt.skipTransition(); const my = morph.n = (morph.n || 0) + 1;
-  root.classList.add('vt'); a.style.viewTransitionName = 'plate';
+  root.classList.add('vt'); root.classList.toggle('vt-sheet', tag === 'sheet'); a.style.viewTransitionName = 'plate';
   const vt = morph.vt = document.startViewTransition(() => { a.style.viewTransitionName = ''; a.style.visibility = 'hidden'; swap(); const e = get(); if (e) e.style.viewTransitionName = 'plate'; });
-  vt.finished.finally(() => { a.style.visibility = ''; const e = get(); if (e) e.style.viewTransitionName = ''; if (morph.n === my) { root.classList.remove('vt'); morph.vt = null; } });
+  vt.finished.finally(() => { a.style.visibility = ''; const e = get(); if (e) e.style.viewTransitionName = ''; if (morph.n === my) { root.classList.remove('vt', 'vt-sheet'); morph.vt = null; } });
 }
 let rpFrom = null;
 function openRes(id, push=true, from=null){
@@ -1881,7 +2153,7 @@ function openRes(id, push=true, from=null){
   const show = () => { RP = id; RPX = new Set(); drawRes(id); const sc = $('#rpsc'); sc.scrollTop = 0; $('#rpbar').classList.remove('solid');
     const p = $('#rp'); p.style.transform = p.style.transition = ''; p.setAttribute('aria-hidden','false'); p.classList.add('on'); document.documentElement.classList.add('rp-open');
     document.body.style.overflow = 'hidden'; syncInert(); $('#rpback').focus({preventScroll:true});
-    if (!reduce.matches) { sc.classList.remove('enter'); void sc.offsetWidth; sc.classList.add('enter'); clearTimeout(openRes.t); openRes.t = setTimeout(() => sc.classList.remove('enter'), 900); } };
+    if (!reduce.matches) { sc.classList.remove('enter'); void sc.offsetWidth; sc.classList.add('enter'); clearTimeout(openRes.t); openRes.t = setTimeout(() => sc.classList.remove('enter'), 600); } };
   morph(plateOf(from), () => { const h = $('#rpsc .rpp .pki'); if (h) h.classList.add('still'); return h; }, show);
   if (push) history.pushState({r:id}, '', '#r/'+id);
 }
@@ -1902,9 +2174,16 @@ addEventListener('popstate', () => {
 const syncBar = () => { syncBar.raf = 0; const sc = $('#rpsc'), bar = $('#rpchips'), tb = $('.rptb'); const s = sc.scrollTop > 120; if ($('#rpbar').classList.contains('solid') !== s) $('#rpbar').classList.toggle('solid', s);
   if (!bar || bar.hidden) return; const secs = $$('#rpl .rpsec'), nv = $('#rpnav'), lim = (nv && !nv.hidden ? nv : $('#rpbar')).getBoundingClientRect().bottom + 48; let cur = 0;
   for (let i = 0; i < secs.length; i++) { if (secs[i].getBoundingClientRect().top <= lim) cur = i; else break; }
+  if (syncBar.lock != null) cur = syncBar.lock;
   const ch = $$('#rpchips .chip'), c = ch[cur]; if (!c) return; const ind = bar.querySelector('.ind'); if (ind) ind.style.transform = `translateX(${c.offsetLeft}px) scaleX(${c.offsetWidth / 100})`;
   if (c.getAttribute('aria-pressed') === 'true') return; ch.forEach((x, i) => x.setAttribute('aria-pressed', i === cur)); bar.scrollTo({left: c.offsetLeft - 16, behavior: reduce.matches ? 'auto' : 'smooth'}); };
 $('#rpsc').addEventListener('scroll', () => { if (!syncBar.raf) syncBar.raf = requestAnimationFrame(syncBar); }, {passive:true});
+/* v14 interaction: a tapped section chip stays lit while the menu scrolls to it (no chip-by-chip flicker) */
+const lockBar = i => { if (lockBar.off) lockBar.off(); const sc = $('#rpsc'); let idle = 0; syncBar.lock = i;
+  const onS = () => { clearTimeout(idle); idle = setTimeout(free, 140); };
+  const off = () => { clearTimeout(idle); clearTimeout(lockBar.t); sc.removeEventListener('scroll', onS); sc.removeEventListener('touchstart', free); sc.removeEventListener('wheel', free); lockBar.off = null; };
+  const free = () => { off(); syncBar.lock = null; syncBar(); };
+  lockBar.off = off; lockBar.t = setTimeout(free, 3000); sc.addEventListener('scroll', onS, {passive:true}); sc.addEventListener('touchstart', free, {passive:true}); sc.addEventListener('wheel', free, {passive:true}); onS(); syncBar(); };
 const rpBack = () => { if (!RP) return; const had = !!(history.state && history.state.r); closeRes(); if (had) history.back(); else history.replaceState(null, '', location.pathname + location.search); };
 /* --- bottom sheets: dish detail and cart (v11) --- */
 let SH = null, shFrom = null, shSrc = null;
@@ -1915,7 +2194,7 @@ function showSheet(kind, html, src){
   SH = kind; const sh = $('#sheet'), sc = $('#scrim');
   if (sh.classList.contains('on')) { $('#shb').innerHTML = html; return; }
   { shFrom = document.activeElement; shSrc = src || null;
-    morph(shSrc, () => $('#shb .bigp .ph'), () => { $('#shb').innerHTML = html; sc.hidden = false; void sc.offsetWidth; sc.classList.add('on'); sh.classList.add('on'); sh.setAttribute('aria-hidden','false'); sh.scrollTop = 0; document.body.style.overflow = 'hidden'; syncInert(); $('#shx').focus({preventScroll:true}); });
+    morph(shSrc, () => $('#shb .bigp .ph'), () => { $('#shb').innerHTML = html; sc.hidden = false; void sc.offsetWidth; sc.classList.add('on'); sh.classList.add('on'); sh.setAttribute('aria-hidden','false'); sh.scrollTop = 0; document.body.style.overflow = 'hidden'; syncInert(); $('#shx').focus({preventScroll:true}); }, 'sheet');
     if (!(history.state && history.state.sheet)) history.pushState({...(history.state || {}), sheet: 1}, '', location.href);
     }
 }
@@ -1923,7 +2202,7 @@ function closeSheet(fromPop){
   if (!SH) return; const wasDish = SH === 'dish'; SH = null; const sh = $('#sheet'), sc = $('#scrim');
   const hide = () => { sh.classList.remove('on'); sh.setAttribute('aria-hidden','true'); sh.style.transform = ''; sc.style.opacity = ''; sc.classList.remove('on'); setTimeout(() => { if (!SH) sc.hidden = true; }, 300); if (!RP) document.body.style.overflow = ''; syncInert(); const f = shFrom && shFrom.isConnected && !shFrom.closest('.cart:not(.on)') ? shFrom : (RP ? $('#rpback') : null); if (f) f.focus({preventScroll:true}); };
   const b = wasDish && !sh.classList.contains('flung') && shSrc && document.contains(shSrc) ? shSrc : null;
-  morph(b && $('#shb .bigp .ph'), b, hide);
+  morph(b && $('#shb .bigp .ph'), b, hide, 'sheet');
   if (fromPop !== true && history.state && history.state.sheet) history.back();
 }
 const resOf = d => d.restaurant ? D.restaurants.concat(D.knownLoved.items).find(r => r.name === d.restaurant) : (RP ? byId[RP] : Object.values(byId).find(r => M[r.id] && M[r.id].dishes.some(x => keyOf(x) === keyOf(d))));
@@ -1936,14 +2215,25 @@ function openDish(k, from){
     ${d.best || (d.tags||[]).includes('Bestseller') ? `<span class="bst">★ ${RM[RP] && RP && r && r.id === RP ? 'Recommended' : 'Bestseller'}</span>` : ''}
     ${d.desc ? `<p>${esc(d.desc)}</p>` : ''}
     <div class="row2"><b class="num">${esc(rs(d.price))}</b><span data-k="${esc(k)}">${qtyHTML(d, true)}</span></div>
-    <div class="fx"><span>₹0 packaging</span>${r && r.eta <= 30 ? '<span>30 min or 50% back</span>' : ''}${r && (r.markers||[]).includes('Lowest Price') ? '<span>Lowest price</span>' : ''}</div></div>`, phOf(from));
+    <div class="fx"><span>₹0 packaging</span>${r && r.eta <= 30 ? '<span>On Delivery Promise</span>' : ''}${r && (r.markers||[]).includes('Lowest Price') ? '<span>Lowest price</span>' : ''}</div></div>`, phOf(from));
 }
 
+/* v14 interaction: kitchens without a full page open a short, honest peek with every dish captured for them (real names, prices, photos) */
+function openKitchen(r){
+  const nm = title(r.name.split(' - ')[0]);
+  const ds = uniqPh(M[r.id].dishes.filter((d,i,a) => a.findIndex(x => x.name.trim().toLowerCase() === d.name.trim().toLowerCase()) === i).filter(okVeg));
+  const row = d => { const dd = {...d, restaurant: r.name, eta: r.eta}; DISH.set(keyOf(d), dd); const k = esc(keyOf(d));
+    return `<div class="cli"><span class="ph${d.imgLocal ? '' : ' ini'}">${d.imgLocal ? `<img src="${esc(d.imgLocal)}" alt="">` : `<span aria-hidden="true">${initial(d.name)}</span>`}</span><span class="tx"><h3>${vegMark(d.veg)}${esc(shortN(d.name))}</h3><small><span class="num">${esc(rs(d.price))}</span>${(d.tags||[]).includes('Bestseller') ? ' · Bestseller' : ''}</small></span><span data-k="${k}">${qtyHTML(dd)}</span></div>`; };
+  showSheet('kitchen', `<div class="csh ksh"><div class="kfrom">${r.rating ? `★ ${r.rating.toFixed(1)}${r.ratings ? ` (${kfmt(r.ratings)})` : ''} · ` : ''}${esc(r.eta)} min · ${esc(r.km)} km · ₹${esc(r.price)} for one</div><h2 id="sh-h">${esc(nm)}</h2>
+    <div class="kfx">${r.eta <= 30 ? '<span>On Delivery Promise</span>' : ''}<span>₹0 packaging</span></div>
+    ${ds.length ? `<div class="cl">${ds.map(row).join('')}</div>` : `<div class="empty">No veg dishes from this kitchen in this preview.</div>`}
+    <div class="fine">${ds.length ? `These are the ${ds.length} dishes this preview has from ${esc(nm)}. ` : ''}Its full menu isn’t in this preview yet.</div></div>`);
+}
 function drawCheckout(){ SH = 'checkout'; let t = 0; const ids = new Set(); cart.forEach(c => { t += c.qty*c.price; ids.add(c.rid); });
   const rr = [...ids].map(id => byId[id]).filter(Boolean), eta = rr.length ? Math.max(...rr.map(r => r.eta)) : 0, tot = rs(Math.round(t*100)/100);
   $('#shb').innerHTML = `<div class="csh"><button class="lnk" type="button" data-ckback>‹ Back to cart</button><h2 id="sh-h">Review order</h2>
     <div class="ckr"><span>Deliver to</span><b>Home · Koramangala, Bengaluru</b></div>
-    ${eta ? `<div class="ckr"><span>Kitchen time</span><b>${rr.length>1?`${rr.length} kitchens · up to `:''}${eta} min${rr.every(r => r.eta <= 30) ? ' · 30 min or 50% back' : ''}</b></div>` : ''}
+    ${eta ? `<div class="ckr"><span>Delivery in</span><b>${rr.length>1?`${rr.length} kitchens · up to `:''}${eta} min${rr.every(r => r.eta <= 30) ? ' · on Delivery Promise' : ''}</b></div>` : ''}
     <div class="bill"><div><span>Item total</span><b class="num">${tot}</b></div><div class="z"><span>Packaging fee</span><b>₹0</b></div></div>
     <button class="ckt press" type="button" data-place>Place order · <span class="num">${tot}</span></button>
     <div class="fine">Prototype: nothing is charged or sent. Delivery and taxes come in the real app.</div></div>`;
@@ -1974,7 +2264,7 @@ document.addEventListener('keydown', e => {
 });
 function toggleVeg(){ const a = document.activeElement, fromRp = !!(a && a.closest && a.closest('#rp [data-vegtoggle]')); state.veg = !state.veg; buzz(10); $('#veg').setAttribute('aria-pressed', state.veg); document.documentElement.dataset.veg = state.veg ? '1' : '';
   const tc = document.querySelector('meta[name=theme-color]'); if (tc) tc.content = document.documentElement.dataset.theme==='night' ? (state.veg?'#05301A':'#3E0620') : (state.veg?'#0D7A36':'#FF297D');
-  pickI = 0; drawPick(); drawPromise(); drawGP(); drawBest(); drawYK(); drawKL(); drawList(); if (RP) { const st = $('#rpsc').scrollTop; const q = $('#rpq') ? $('#rpq').value : ''; drawRes(RP); if ($('#rpq')) $('#rpq').value = q; drawRpList(); $('#rpsc').scrollTop = st; if (fromRp) { const v = $('#rp .rptb [data-vegtoggle]'); if (v) v.focus({preventScroll:true}); } } note(state.veg?'Veg only. Green all the way.':'Veg and non-veg, both on'); }
+  pickI = 0; drawPick(); drawPromise(); drawGP(); drawBest(); drawYK(); drawKL(); drawList(); if (RP) { const st = $('#rpsc').scrollTop; const q = $('#rpq') ? $('#rpq').value : ''; drawRes(RP); if ($('#rpq')) $('#rpq').value = q; drawRpList(); $('#rpsc').scrollTop = st; if (fromRp) { const v = $('#rp .rptb [data-vegtoggle]'); if (v) v.focus({preventScroll:true}); } } const nv = [...cart.keys()].filter(k => { const d = DISH.get(k); return d && d.veg && !isVeg(d); }).length; note(state.veg ? (nv ? `Veg only. ${nv} non-veg dish${nv===1?' is':'es are'} still in your cart` : 'Veg only. Green all the way.') : 'Showing veg and non-veg'); }
 function all(){ drawPick(); drawCols(); drawYK(); drawPromise(); drawBest(); drawCuis(); drawGP(); drawKL(); drawChips(); drawList(); drawCart(); }
 const swapIn = el => { if (!el || reduce.matches) return; el.classList.remove('swapin'); void el.offsetWidth; el.classList.add('swapin'); };
 /* v12 motion: photos settle onto their plates (cached ones show at once, so search typing doesn't blink) */
@@ -1994,18 +2284,19 @@ document.addEventListener('click', e => {
   else if (t.id === 'viewcart') { drawCartSheet(); }
   else if (ds.dish) { openDish(ds.dish, t); }
   else if (ds.more) { const sid = t.closest('.rpsec') && t.closest('.rpsec').id; RPX.add(ds.more); drawRpList(); const s = sid && document.getElementById(sid);
-    if (s && !reduce.matches) [...s.querySelectorAll('.mi,.mt')].slice(FOLD).forEach((el, i) => { el.style.setProperty('--i', Math.min(i, 10)); el.classList.add('unfold'); }); }
+    if (s && !reduce.matches) [...s.querySelectorAll('.mi,.mt')].slice(FOLD).forEach((el, i) => { el.style.setProperty('--i', Math.min(i, 10)); el.classList.add('unfold'); });
+    const nb = s && s.querySelectorAll('.mt .nmb')[6]; if (nb) nb.focus({preventScroll:true}); }
   else if (t.id === 'rpfind') { const q = $('#rpq'); q.scrollIntoView({block:'center', behavior: reduce.matches ? 'auto' : 'smooth'}); q.focus({preventScroll:true}); }
   else if ('rpjump' in ds) { showSheet('secs', `<h2 id="sh-h" class="shh">On the menu</h2><div class="secl">${(drawRpList.secs||[]).map(([n,c],i) => `<button class="press" type="button" data-sec="${i}"><span>${esc(n)}</span><b class="num">${c}<span class="sr"> ${c===1?'dish':'dishes'}</span></b></button>`).join('')}</div>`); }
   else if ('rptop' in ds) { $('#rpsc').scrollTo({top: 0, behavior: reduce.matches ? 'auto' : 'smooth'}); $('#rpback').focus({preventScroll:true}); }
   else if (ds.endq) { const w = ds.endq; rpBack(); state.q = w; $('#q').value = $('#q2').value = w; drawList(); setTimeout(goList, 350); }
-  else if (ds.sec) { const s = document.getElementById('rps-'+ds.sec), fromSheet = SH === 'secs', go = () => { if (!s) return; s.scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'start'}); if (fromSheet) { const h = s.querySelector('h2'); h.tabIndex = -1; h.focus({preventScroll:true}); } }; if (SH === 'secs') { closeSheet(); setTimeout(go, 320); } else go(); }
-  else if (ds.add) { fly(t); buzz(10); addItem(DISH.get(ds.add)); refreshQty(ds.add, true); }
+  else if (ds.sec) { const s = document.getElementById('rps-'+ds.sec), fromSheet = SH === 'secs', go = () => { if (!s) return; lockBar(+ds.sec); s.scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'start'}); if (fromSheet) { const h = s.querySelector('h2'); h.tabIndex = -1; h.focus({preventScroll:true}); } }; if (SH === 'secs') { closeSheet(); setTimeout(go, 320); } else go(); }
+  else if (ds.add) { fly(t); buzz(10); addItem(DISH.get(ds.add)); refreshQty(ds.add, true); cartSay(`Added ${shortN(DISH.get(ds.add).name)}`); }
   else if (ds.inc) { buzz(6); setQty(ds.inc, 1); refreshQty(ds.inc); }
   else if (ds.dec && SH === 'cart' && cart.size === 1 && (cart.get(ds.dec)||{}).qty === 1) { clearCart(); }
   else if (ds.dec) { buzz(6); setQty(ds.dec, -1); refreshQty(ds.dec); }
   else if (ds.reorder) { const o = ORDERS[+ds.reorder]; if (!inCartO(o)) { fly(t); buzz([10,30,10]); o.items.filter(okVeg).filter(d => !cart.has(keyOf(d))).forEach(d => { const dd = {...d, restaurant: o.r.name}; DISH.set(keyOf(d), dd); addItem(dd); refreshQty(keyOf(d)); }); } drawCartSheet(); }
-  else if (ds.chip) { state.chip = state.chip===ds.chip ? null : ds.chip; drawChips(); drawList(); swapIn($('#list')); }
+  else if (ds.chip) { state.chip = state.chip===ds.chip ? null : ds.chip; buzz(5); drawChips(); drawList(); swapIn($('#list')); const f = $(`#chips [data-chip="${ds.chip}"]`); if (f) f.focus({preventScroll:true}); if ($('#all-h').getBoundingClientRect().top < 0) goList(); }
   else if (ds.filter) { state.chip = ds.filter; drawChips(); drawList(); goList(); }
   else if (ds.cu) { state.cuisine = state.cuisine===ds.cu ? null : ds.cu; drawCuis(); drawChips(); drawList(); goList(); }
   else if ('clearcu' in ds) { state.cuisine=null; drawCuis(); drawChips(); drawList(); }
@@ -2015,14 +2306,15 @@ document.addEventListener('click', e => {
   else if ('retry' in ds) { location.reload(); }
   else if (ds.focus) { scrollTo({top:0, behavior: reduce.matches ? 'auto' : 'smooth'}); $('#'+ds.focus).focus({preventScroll:true}); }
   else if (ds.scroll) document.getElementById(ds.scroll).scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth', block:'center'});
-  else if (ds.res) { const r = rByName(ds.res); if (r) openRes(r.id, true, t); else note(`${title(ds.res)}’s menu isn’t in this preview yet`); }
-  else if ('golist' in ds) { $('#q').blur(); goList(); }
+  else if (ds.res) { const r = rByName(ds.res), k = !r && listSource().find(x => x.name === ds.res); if (r) openRes(r.id, true, t); else if (k) { buzz(5); openKitchen(k); } else note(`${title(ds.res)}’s menu isn’t in this preview yet`); }
+  else if ('golist' in ds) { $('#q').blur(); $('#q2').blur(); if (document.documentElement.classList.contains('qfloat')) { document.documentElement.classList.remove('qfloat'); $('#qres').hidden = true; } goList(); }
   else if ('checkout' in ds) { drawCheckout(); } else if ('ckback' in ds) { drawCartSheet(); } else if ('place' in ds) { placeOrder(); } else if (t.id === 'ckdone') { closeSheet(); }
+  else if ('allrows' in ds) { state.all = !state.all; drawList(); if (state.all) { const r = $$('#list .rk')[TOP_N], b = r && r.querySelector('.h'); if (b) b.focus({preventScroll:true}); } else goList(); }
   else if (ds.say) note(ds.say);
 });
 /* pick deck: the plate follows the finger, then flies off in the swipe direction */
 { const pk = $('#pick'); let x0 = null, y0 = 0, dx = 0, drag = false, swiped = false;
-  const snap = el => { el.style.transition = 'translate .5s var(--spring), rotate .5s var(--spring)'; el.style.translate = el.style.rotate = ''; };
+  const snap = el => { el.style.transition = 'translate var(--t-slow) var(--e-spring), rotate var(--t-slow) var(--e-spring)'; el.style.translate = el.style.rotate = ''; };
   pk.addEventListener('pointerdown', e => { if (e.button) return; x0 = e.clientX; y0 = e.clientY; dx = 0; drag = false; }, {passive:true});
   pk.addEventListener('pointermove', e => { if (x0 === null) return; dx = e.clientX - x0; const dy = e.clientY - y0;
     if (!drag) { if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) { x0 = null; return; } if (Math.abs(dx) < 10) return; drag = true; try { pk.setPointerCapture(e.pointerId); } catch(_){} }
@@ -2030,6 +2322,7 @@ document.addEventListener('click', e => {
   pk.addEventListener('pointerup', () => { if (x0 === null) return; x0 = null; if (!drag) return; drag = false; swiped = true; setTimeout(() => { swiped = false; }, 60);
     const el = $('#pickI'); if (Math.abs(dx) > 56 && pickList().length > 1) { el.style.transition = ''; buzz(6); stepPick(dx < 0 ? 1 : -1); } else snap(el); });
   pk.addEventListener('pointercancel', () => { if (drag) snap($('#pickI')); x0 = null; drag = false; });
+  pk.addEventListener('click', e => { if (!e.target.closest('#pickI')) return; const k = $('#pickF [data-k]'); if (k) openDish(k.dataset.k, null); });
   pk.addEventListener('click', e => { if (swiped) { e.preventDefault(); e.stopPropagation(); } }, true);
   pk.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); stepPick(1); } else if (e.key === 'ArrowLeft') { e.preventDefault(); stepPick(-1); } }); }
 /* sheets: drag down from the top to dismiss */
@@ -2042,27 +2335,34 @@ document.addEventListener('click', e => {
     sh.style.transition = sc.style.transition = ''; if (dy > Math.min(140, sh.offsetHeight * .3) || v > .6) { buzz(6); sh.classList.add('flung'); closeSheet(); setTimeout(() => sh.classList.remove('flung'), 320); } else sh.style.transform = sc.style.opacity = ''; };
   sh.addEventListener('touchend', end); sh.addEventListener('touchcancel', end); }
 /* restaurant page: swipe in from the left edge to go back (the installed web app has no browser gesture) */
-{ const rp = $('#rp'); let sx = null, sy = 0, dx = 0, t0 = 0, on = false;
-  rp.addEventListener('touchstart', e => { if (!RP || SH || e.touches.length > 1) return; const tc = e.touches[0]; if (tc.clientX - rp.getBoundingClientRect().left > 24) return; sx = tc.clientX; sy = tc.clientY; dx = 0; on = false; t0 = performance.now(); }, {passive:true});
+{ const rp = $('#rp'); let sx = null, sy = 0, dx = 0, t0 = 0, on = false, w = 1;
+  rp.addEventListener('touchstart', e => { if (!RP || SH || e.touches.length > 1) return; const tc = e.touches[0]; if (tc.clientX - rp.getBoundingClientRect().left > 24) return; sx = tc.clientX; sy = tc.clientY; dx = 0; on = false; t0 = performance.now(); w = rp.offsetWidth || 1; }, {passive:true});
   rp.addEventListener('touchmove', e => { if (sx === null) return; const tc = e.touches[0], mx = tc.clientX - sx, my = tc.clientY - sy;
-    if (!on) { if (Math.abs(my) > 10 && Math.abs(my) > mx) { sx = null; return; } if (mx < 10) return; on = true; rp.style.transition = 'none'; }
-    e.preventDefault(); dx = Math.max(0, mx); rp.style.transform = `translateX(-50%) translateX(${dx}px)`; }, {passive:false});
+    if (!on) { if (Math.abs(my) > 10 && Math.abs(my) > mx) { sx = null; return; } if (mx < 10) return; on = true; rp.style.transition = 'none'; document.documentElement.classList.add('rp-drag'); }
+    e.preventDefault(); dx = Math.max(0, mx); rp.style.transform = `translateX(-50%) translateX(${dx}px)`; document.documentElement.style.setProperty('--rpdim', (1 - dx / w).toFixed(3)); }, {passive:false});
   const end = () => { if (sx === null) return; sx = null; if (!on) return; on = false; const v = dx / Math.max(1, performance.now() - t0);
-    rp.style.transition = ''; if (dx > rp.offsetWidth * .35 || v > .6) { buzz(8); rp.classList.add('flung'); rpBack(); setTimeout(() => rp.classList.remove('flung'), 320); } else rp.style.transform = ''; };
+    rp.style.transition = ''; const de = document.documentElement; de.classList.remove('rp-drag'); de.style.removeProperty('--rpdim'); if (dx > w * .35 || v > .6) { buzz(8); rp.classList.add('flung'); rpBack(); setTimeout(() => rp.classList.remove('flung'), 320); } else rp.style.transform = ''; };
   rp.addEventListener('touchend', end); rp.addEventListener('touchcancel', end); }
 $('#cart').addEventListener('click', e => { if (!e.target.closest('button') && cart.size) drawCartSheet(); });
 document.addEventListener('error', e => { const i = e.target; if (!(i instanceof HTMLImageElement) || i.dataset.x) return; i.dataset.x = 1; i.style.visibility = 'hidden'; if (i.parentElement) i.parentElement.classList.add('imgx'); }, true);
 const onQ = e => { state.q = e.target.value; $('#q').value = $('#q2').value = state.q; drawList(); drawQres(); };
-$('#q').addEventListener('input', onQ); $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); e.target.blur(); if (state.q.trim()) goList(); } }); $('#q2').addEventListener('input', e => { onQ(e); if (state.q) goList(); });
+$('#q').addEventListener('input', onQ); $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); e.target.blur(); if (state.q.trim()) goList(); } }); const qFloat = on => document.documentElement.classList.toggle('qfloat', !!on);
+$('#q2').addEventListener('input', e => { onQ(e); qFloat(state.q.trim().length >= 2); });
+$('#q2').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); e.target.blur(); qFloat(false); if (state.q.trim()) goList(); } });
+$('#q').addEventListener('focus', drawQres);
+document.addEventListener('pointerdown', e => { if (document.documentElement.classList.contains('qfloat') && !e.target.closest('#qres,#mini')) { qFloat(false); $('#qres').hidden = true; } }, {passive:true});
 
 // skeletons while loading
 $('#best').innerHTML = skel(160,260); $('#promise').innerHTML = `<div style="display:grid;gap:8px;padding:0 16px">${skel(343,76,4).replace(/width:343px/g,'width:100%')}</div>`;
 $('#yk').innerHTML = `<div style="padding:0 16px">${skel(343,380,1).replace('width:343px','width:100%')}</div>`;
 $('#list').innerHTML = skel(398,280,2).replace(/width:398px/g,'width:100%');
 
+/* v14 interaction: one dish, one price. Where a kitchen's full menu is loaded, Home uses that menu's id, price and photo for the same dish, so Home, the restaurant page and the cart agree. */
+function canonM(){ for (const rid of Object.keys(RM)) { if (!M[rid] || !RM[rid].categories) continue; const idx = new Map(RM[rid].categories.flatMap(c => c.items).map(i => [i.name.trim().toLowerCase(), i]));
+  M[rid] = {...M[rid], dishes: M[rid].dishes.map(d => { const h = idx.get(d.name.trim().toLowerCase()); return h ? {...d, id: h.id, price: h.price, veg: h.veg || d.veg, imgLocal: h.imgLocal || d.imgLocal} : null; }).filter(Boolean)}; } }
 const getJSON = u => fetch(u).then(r => r.json()).catch(() => ({}));
 Promise.all([fetch('data/home-feed.json').then(r => r.json()), getJSON('data/menus.json'), getJSON('data/dishes-by-res.json'), getJSON('data/photo-groups.json'), getJSON('data/restaurant-menus.json')])
-  .then(([d, m, g, pg, rm]) => { D = d; M = {...m, ...g}; PG = pg || {}; RM = rm || {}; [...D.knownLoved.items, ...D.restaurants].forEach(r => byId[r.id] = r); buildSignedIn(); all(); ['#promise','#best','#yk','#list'].forEach(s => swapIn($(s))); banners(); rotatePH(); const h = location.hash.match(/^#r\/(RN\d+)/); if (h && RP_IDS.includes(h[1]) && byId[h[1]]) openRes(h[1], false); })
+  .then(([d, m, g, pg, rm]) => { D = d; M = {...m, ...g}; PG = pg || {}; RM = rm || {}; canonM(); [...D.knownLoved.items, ...D.restaurants].forEach(r => byId[r.id] = r); buildSignedIn(); all(); ['#promise','#best','#list'].forEach(s => swapIn($(s))); banners(); rotatePH(); const h = location.hash.match(/^#r\/(RN\d+)/); if (h && RP_IDS.includes(h[1]) && byId[h[1]]) openRes(h[1], false); })
   .catch(() => { $$('.sk').forEach(s => s.remove()); $('#pick').hidden = true; $('#list').innerHTML = '<div class="empty" role="alert"><b>Couldn’t load the menus</b>Check your connection, then try again.<br><button class="btn press" type="button" data-retry>Try again</button></div>'; });
 }
 </script>

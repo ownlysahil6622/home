@@ -1,6 +1,6 @@
 // Network-first for the prototype (pages keyed without their query), cache-first for Google Fonts and hashed photos.
 // Bump CACHE every round so old copies are dropped.
-const CACHE = 'ownly-home-v13';
+const CACHE = 'ownly-home-v14';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-180.png', 'data/home-feed.json', 'data/menus.json', 'data/dishes-by-res.json', 'data/photo-groups.json', 'data/restaurant-menus.json'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {})); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));

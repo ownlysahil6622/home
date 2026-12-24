@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ownly type pairings, round v14 (24 Dec)</title>
+<title>Ownly type pairings, round v15 (24 Dec)</title>
 <!-- web app (PWA): keep these tags in every round -->
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#FF297D">
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="Ownly">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
-<meta name="claude:search" content="A phone-sized comparison of five Google Fonts type pairings (A to E) for the Ownly food delivery app, each applied to the same greeting, section header, dish cards, editorial menu, buttons and tab bar, plus a Top 10 ranking row and the v14 type scale, in the cream studio look, with C recommended (24 Dec, v14).">
+<meta name="claude:search" content="A phone-sized comparison of five Google Fonts type pairings (A to E) for the Ownly food delivery app, each applied to the same greeting, section header, dish cards, editorial menu, buttons and tab bar, plus the v15 middle of Home (craving plates, the Delivery Promise 30 dial, price-led ₹149 cards), Top 10 ranking rows, menu-card rows with initial plates and the v15 type scale, in the cream studio look, with C recommended (24 Dec, v15).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&family=Mona+Sans:wdth,wght@75..125,400..900&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..800,0..100;1,9..144,400..800,0..100&family=Anek+Latin:wdth,wght@75..125,400..800&family=Mukta:wght@400;500;600;700;800&family=Parkinsans:wght@400..800&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
@@ -130,6 +130,53 @@ button{font:inherit;color:inherit}
 .rkr b{display:block;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--rw);font-size:21px;line-height:1.12;letter-spacing:var(--mt);text-wrap:balance}
 .rkr.sm b{font-size:19px}
 .rkr small{display:block;margin-top:5px;font-size:12.5px;color:var(--i3);font-weight:500}
+/* ===== v15 middle of Home ===== */
+/* Pick a craving: a shelf of cream-studio plates with big voice-face labels */
+.crv{margin-top:24px;padding-top:18px;border-top:1px solid var(--ln)}
+.crv .h2{font-size:24px}
+.shelf{display:flex;gap:14px;margin:6px -16px 0;padding:8px 16px 2px;overflow:hidden}
+.cp{flex:none;width:104px;text-align:center}
+.cp .pl{width:104px;height:104px;border-radius:50%;overflow:hidden;background:#FCF0E1;box-shadow:0 0 0 4px #fff,0 0 0 5px rgba(40,10,0,.07),0 14px 20px -10px rgba(70,20,30,.42)}
+.cp .pl img{width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
+.cp.on .pl{box-shadow:0 0 0 4px #fff,0 0 0 6.5px var(--acc),0 14px 20px -10px rgba(70,20,30,.42)}
+.cp b{display:block;margin-top:12px;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:var(--cps,18px);line-height:1.1;letter-spacing:var(--mt);text-wrap:balance}
+.cp.on b{color:var(--acc)}
+/* Delivery Promise: one "30", the rule said once, three real fastest kitchens */
+.prom{margin-top:20px;border-radius:26px;background:radial-gradient(90% 80% at 0% 0%,#14603F 0%,#0A3A28 70%);color:#fff;padding:18px 16px 8px}
+.prom .top{display:flex;align-items:center;gap:16px}
+.dial{flex:none;width:116px;height:116px;border-radius:50%;display:grid;place-items:center;align-content:center;background:radial-gradient(circle,#0A3A28 60%,transparent 61%),conic-gradient(#9BF2BE 0 300deg,rgba(255,255,255,.14) 300deg 360deg)}
+.dial b{font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-style:var(--dls,normal);font-size:var(--dls-s,60px);line-height:.86;letter-spacing:-.045em;font-variant-numeric:lining-nums;padding-right:.04em}
+.dial small{display:block;margin-top:4px;font-family:var(--t);font-variation-settings:var(--tv);font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:#9BF2BE;text-align:center}
+.prom .ov{color:#9BF2BE}
+.prom h5{margin:0;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:24px;line-height:1.06;letter-spacing:var(--dt);text-wrap:balance}
+.prom .cnt{margin-top:6px;font-size:13px;line-height:1.35;font-weight:500;color:rgba(255,255,255,.84)}
+.prom .cnt b{color:#fff;font-weight:750}
+.pk3{margin-top:14px}
+.pk3 div{display:flex;align-items:baseline;gap:10px;padding:11px 2px;border-top:1px solid rgba(255,255,255,.12)}
+.pk3 span{flex:1;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:16px;line-height:1.2;letter-spacing:var(--mt)}
+.pk3 em{font-style:normal;font-family:var(--t);font-variation-settings:var(--tv);font-size:12.5px;font-weight:500;color:rgba(255,255,255,.74)}
+.pk3 strong{font-size:17px;font-weight:800;letter-spacing:-.02em;color:#9BF2BE}
+.pk3 strong small{font-size:11.5px;font-weight:700;letter-spacing:0;margin-left:2px}
+/* ₹149: price-led cards, the price is the hero */
+.p49{margin-top:20px;border-radius:26px;background:#FFC93C;color:#2B1600;padding:18px 16px 6px}
+.p49 .ov{color:#2B1600}
+.p49 h5{margin:0 0 4px;font-family:var(--d);font-variation-settings:var(--dv);font-weight:var(--dw);font-size:24px;line-height:1.06;letter-spacing:var(--dt)}
+.pc{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid rgba(43,22,0,.12)}
+.p49 h5+.pc{border-top:0}
+.pc .pl{flex:none;width:74px;height:74px;border-radius:50%;overflow:hidden;background:#F4EEEC;box-shadow:0 0 0 3px #fff,0 12px 18px -10px rgba(90,50,0,.55)}
+.pc .pl img{width:100%;height:100%;object-fit:cover;transform:scale(1.2)}
+.pc .tx{flex:1}
+.ph49{display:block;font-family:var(--ph,var(--d));font-variation-settings:var(--phv,var(--dv));font-weight:var(--phw,var(--dw));font-size:40px;line-height:.9;letter-spacing:-.035em;font-variant-numeric:lining-nums}
+.ph49 i{font-style:normal;font-family:var(--n);font-variation-settings:var(--nv);font-size:.5em;font-weight:750;letter-spacing:0;vertical-align:.62em;margin-right:2px}
+.pc .nm{margin-top:6px;font-family:var(--m);font-variation-settings:var(--mv);font-weight:var(--mw);font-size:15.5px;line-height:1.22;letter-spacing:var(--mt)}
+.pc .meta{color:#5A3B00}
+.pc .add.sm{background:#2B1600;color:#FFC93C}
+/* menu rows: dishes without a photo get a tinted initial plate */
+.er{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:12px}
+.ip{grid-row:1 / span 2;margin-top:1px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--d);font-variation-settings:var(--dv);font-style:var(--es);font-weight:var(--mw);font-size:21px;line-height:1;color:#8A4200;background:radial-gradient(circle at 50% 35%,#fff 0%,#FFE9C7 78%);box-shadow:0 0 0 3px #fff,0 0 0 4px rgba(120,60,0,.08),0 8px 12px -8px rgba(90,40,0,.4)}
+.er .l,.er .ft{grid-column:2}
+.er h6 .vg{margin-right:6px}
+
 /* v14 scale ladder (shown under the recommended pairing) */
 .scale{margin:18px 0 6px;background:#fff;border-radius:22px;padding:6px 16px;box-shadow:0 0 0 1px rgba(40,10,20,.06),0 6px 18px rgba(60,20,30,.06)}
 .scale h3{margin:12px 0 4px;font:750 11px/1.2 "Plus Jakarta Sans",var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--brand-deep)}
@@ -152,6 +199,15 @@ button{font:inherit;color:inherit}
 .night .tabbar span.on{background:#3A1424;color:#FF8FBA}
 .night .spec{border-color:#3A2B2F}
 .night .rkr.sm .rn{color:#FF8FBA}
+.night .cp .pl{box-shadow:0 0 0 4px #FBF4F1,0 14px 22px -10px rgba(0,0,0,.7)}
+.night .cp.on .pl{box-shadow:0 0 0 4px #FBF4F1,0 0 0 6.5px var(--acc),0 14px 22px -10px rgba(0,0,0,.7)}
+.night .prom{background:radial-gradient(90% 80% at 0% 0%,#14603F 0%,#082C1F 70%);box-shadow:0 0 0 1px rgba(126,226,174,.16)}
+.night .p49{background:radial-gradient(85% 70% at 76% 18%,#5E3E08 0%,#2C1C06 60%,#1F1405 100%);color:#FFF4DC;box-shadow:0 0 0 1px rgba(255,201,60,.16)}
+.night .p49 .ov,.night .ph49{color:#FFC93C}
+.night .pc{border-color:rgba(255,201,60,.16)}
+.night .pc .meta{color:rgba(255,236,200,.8)}
+.night .pc .add.sm{background:#FFC93C;color:#2B1600}
+.night .ip{color:#FFC98A;background:radial-gradient(circle at 50% 35%,#4A2A10 0%,#2E1A0B 78%);box-shadow:0 0 0 1px rgba(255,201,138,.22)}
 
 /* ===== the five pairings ===== */
 /* A — Plus Jakarta Sans, one family (v12 as shipped, v13 tuning) */
@@ -169,6 +225,15 @@ button{font:inherit;color:inherit}
 #C .pr{font-size:17px;letter-spacing:-.012em}
 #C .er .p{font-size:15.5px;font-weight:750;letter-spacing:-.012em}
 #C .er p{line-height:1.45}
+/* v15: the middle — upright "30" (a fact, not a rank), serif craving labels, Fraunces price heroes with a Jakarta ₹, menu names 17 / 560 */
+#C .mk{--cps:19px;--dls-s:62px}
+#C .crv .h2,#C .prom h5,#C .p49 h5{font-size:25px;letter-spacing:-.014em}
+#C .ph49{font-weight:600;letter-spacing:-.03em}
+#C .pc .nm{font-size:16px}
+#C .pk3 span{font-size:16.5px}
+#C .er h6{font-size:17px;line-height:1.24}
+#C .er p{font-size:13px}
+#C .ip{font-weight:560}
 /* D — Anek Latin + Mukta (made in India) */
 #D .mk{--d:"Anek Latin";--t:"Mukta";--n:"Anek Latin";--m:"Anek Latin";--dw:750;--dt:-.02em;--dv:"wdth" 108;--nv:"wdth" 100;--mv:"wdth" 100;--mw:650;--mt:0em;--hs:42px}
 #D .hello{line-height:.95}
@@ -179,13 +244,13 @@ button{font:inherit;color:inherit}
 <body>
 <main class="page" id="page">
   <header class="intro">
-    <div class="k">Ownly · Type, round v14 · 24 Dec</div>
+    <div class="k">Ownly · Type, round v15 · 24 Dec</div>
     <h1>Five pairings, one table</h1>
-    <p>Each pairing is set on the same real pieces in the cream studio: the evening greeting, a section header, two Babai Tiffins dishes, two Top 10 ranking rows, a 1966 The Mumbai Cafe menu card, the buttons, the cart and the tab bar. Every price is set in a face with a real <b>₹</b> glyph and tabular figures (checked, no fallback). <b>C is still recommended</b>, now with the v14 scale: lighter display weights, crisper menu names and italic serif ranks for the Top 10. Just reply with a letter.</p>
+    <p>Each pairing is set on the same real pieces in the cream studio: the evening greeting, a section header, two Babai Tiffins dishes, the new v15 middle of Home (<b>craving plates</b>, the <b>Delivery Promise “30”</b> with the real fastest kitchens, and <b>price-led ₹149 cards</b>), two Top 10 rows, a 1966 The Mumbai Cafe menu card with initial plates for dishes without photos, the buttons, the cart and the tab bar. Every face here has a real <b>₹</b> glyph (checked in each font’s cmap, no fallback), and every price you add up stays in tabular figures. <b>C is still recommended</b>, now with the v15 scale for the middle and the menus. Just reply with a letter.</p>
     <ul class="pick" aria-label="The five pairings at a glance">
       <li><b>A</b><span><b>Plus Jakarta Sans.</b> The premium-feeling warm geometric, one family. What v12 shipped.</span><span class="sw" style="font:800 20px 'Plus Jakarta Sans'" aria-hidden="true">Aa</span></li>
       <li><b>B</b><span><b>Mona Sans.</b> Precise and Apple-like, one family.</span><span class="sw" style="font:800 20px 'Mona Sans';font-variation-settings:'wdth' 112" aria-hidden="true">Aa</span></li>
-      <li class="rec"><b>C</b><span><b>Fraunces + Jakarta.</b> Warm menu-card serif over a clean sans. Live in v13; recommended.</span><span class="sw" style="font:600 21px Fraunces;font-variation-settings:'SOFT' 100" aria-hidden="true">Aa</span></li>
+      <li class="rec"><b>C</b><span><b>Fraunces + Jakarta.</b> Warm menu-card serif over a clean sans. Live since v13; recommended.</span><span class="sw" style="font:600 21px Fraunces;font-variation-settings:'SOFT' 100" aria-hidden="true">Aa</span></li>
       <li><b>D</b><span><b>Anek Latin + Mukta.</b> Designed in India, punchy and squared.</span><span class="sw" style="font:750 21px 'Anek Latin';font-variation-settings:'wdth' 108" aria-hidden="true">Aa</span></li>
       <li><b>E</b><span><b>Parkinsans + Manrope.</b> Round and playful, like a snack brand.</span><span class="sw" style="font:750 20px Parkinsans" aria-hidden="true">Aa</span></li>
     </ul>
@@ -225,19 +290,49 @@ button{font:inherit;color:inherit}
           </div>
         </div>
 
+        <div class="crv">
+          <div class="ov">By cuisine</div>
+          <h4 class="h2 D">Pick a craving</h4>
+          <div class="shelf">
+            <div class="cp on"><div class="pl"><img src="images/art/v12-cu-southindian.jpg" alt="" loading="lazy"></div><b>South Indian</b></div>
+            <div class="cp"><div class="pl"><img src="images/art/v12-cu-biryani.jpg" alt="" loading="lazy"></div><b>Biryani</b></div>
+            <div class="cp"><div class="pl"><img src="images/art/v12-cu-desserts.jpg" alt="" loading="lazy"></div><b>Desserts</b></div>
+            <div class="cp"><div class="pl"><img src="images/art/v12-cu-northindian.jpg" alt="" loading="lazy"></div><b>North Indian</b></div>
+          </div>
+        </div>
+
+        <div class="prom">
+          <div class="top">
+            <div class="dial"><b>30</b><small>min</small></div>
+            <div><div class="ov">Delivery Promise</div><h5>Or 50% back</h5><div class="cnt"><b class="N">14</b> kitchens near you are on it</div></div>
+          </div>
+          <div class="pk3">
+            <div><span>The Filter Coffee <em>★ 4.5</em></span><strong class="N">21<small>min</small></strong></div>
+            <div><span>Suchali’s Artisan Bakehouse <em>★ 4.8</em></span><strong class="N">23<small>min</small></strong></div>
+            <div><span>Poha On Wheels <em>★ 4.4</em></span><strong class="N">23<small>min</small></strong></div>
+          </div>
+        </div>
+
+        <div class="p49">
+          <div class="ov">₹149 &amp; under</div>
+          <h5>Big hits, small bills</h5>
+          <div class="pc"><div class="pl"><img src="images/14136478e370.jpg" alt="Aloo Tikki Burger" loading="lazy"></div><div class="tx"><span class="ph49"><i>₹</i>99</span><div class="nm"><i class="vg" aria-label="Veg"></i>Aloo Tikki Burger</div><div class="meta">Onesta · 49 min</div></div><div class="add sm">Add</div></div>
+          <div class="pc"><div class="pl"><img src="images/45ccd69ebf40.jpg" alt="Masala Dosa" loading="lazy"></div><div class="tx"><span class="ph49"><i>₹</i>130</span><div class="nm"><i class="vg" aria-label="Veg"></i>Masala Dosa</div><div class="meta">1966 The Mumbai Cafe · 43 min</div></div><div class="add sm">Add</div></div>
+        </div>
+
         <div class="rkr"><span class="rn" aria-hidden="true">02</span><span><b>Babai Tiffins</b><small>★ 4.4 · 42 min · ₹100 for one</small></span></div>
         <div class="rkr sm"><span class="rn" aria-hidden="true">06</span><span><b>Namma Davanagere Benne Dosa</b><small>★ 4.1 · 36 min · ₹110 for one</small></span></div>
 
         <div class="emenu">
           <div class="emh"><h5 class="D">Dakshin Dwar</h5><small>17 dishes</small></div>
           <p class="emk">1966 The Mumbai Cafe · menu</p>
-          <div class="er"><div class="l"><h6><i class="vg" aria-label="Veg"></i>Masala Dosa</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹130</span></div>
+          <div class="er"><span class="ip" aria-hidden="true">M</span><div class="l"><h6><i class="vg" aria-label="Veg"></i>Masala Dosa</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹130</span></div>
             <div class="ft"><p>Thin, crispy, and savory dosa (crepe) made from fermented rice and lentil batter, stuffed…</p><span class="ad">Add</span></div></div>
-          <div class="er"><div class="l"><h6><i class="vg" aria-label="Veg"></i>Benne Masala Dosa</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹145</span></div>
+          <div class="er"><span class="ip" aria-hidden="true">B</span><div class="l"><h6><i class="vg" aria-label="Veg"></i>Benne Masala Dosa</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹145</span></div>
             <div class="ft"><p>An iconic Davangere (Karnataka) dish with buttery taste, crispy edges, and soft, spongy…</p><span class="ad">Add</span></div></div>
-          <div class="er"><div class="l"><h6><i class="vg" aria-label="Veg"></i>Onion Uttapam</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹145</span></div>
+          <div class="er"><span class="ip" aria-hidden="true">O</span><div class="l"><h6><i class="vg" aria-label="Veg"></i>Onion Uttapam</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹145</span></div>
             <div class="ft"><p>Soft, thick South Indian pancake generously topped with fresh onions and cooked to…</p><span class="ad">Add</span></div></div>
-          <div class="er"><div class="l"><h6><i class="vg" aria-label="Veg"></i>Extra Idli</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹25</span></div>
+          <div class="er"><span class="ip" aria-hidden="true">E</span><div class="l"><h6><i class="vg" aria-label="Veg"></i>Extra Idli</h6><i class="ldr" aria-hidden="true"></i><span class="p N">₹25</span></div>
             <div class="ft"><p>Soft, fluffy idly (steamed rice-and-lentil cakes)</p><span class="ad">Add</span></div></div>
         </div>
 
@@ -270,19 +365,26 @@ button{font:inherit;color:inherit}
   </section>
 
   <section class="pair rec" id="C" aria-labelledby="C-h">
-    <div class="ph"><div class="badge" aria-hidden="true">C</div><div><h2 id="C-h">Fraunces + Plus Jakarta Sans<small>Soft serif 560–600 for greetings, headers, Top 10 ranks and menu dishes · Jakarta 500–800 for text, buttons and every price</small></h2><span class="tagrec">Recommended</span></div></div>
-    <p class="why">The menu-card voice of a good restaurant: Fraunces’ soft, round serif (and its italic “dinner”) gives warmth and appetite, while Jakarta keeps the buttons, tabs and tabular prices crisp. Why still C (24 Dec): it is the only option that makes the Top 10 and the menus read like a restaurant’s own printed card, and Jakarta keeps every price tabular.</p>
+    <div class="ph"><div class="badge" aria-hidden="true">C</div><div><h2 id="C-h">Fraunces + Plus Jakarta Sans<small>Soft serif 560–600 for greetings, headers, Top 10 ranks, the Promise “30”, ₹149 price heroes and menu dishes · Jakarta 500–800 for text, buttons, units and every price you add up</small></h2><span class="tagrec">Recommended</span></div></div>
+    <p class="why">The menu-card voice of a good restaurant: Fraunces’ soft, round serif (and its italic “dinner”) gives warmth and appetite, while Jakarta keeps the buttons, tabs and tabular prices crisp. Why still C (v15): it is the only option that gives the new middle a voice of its own. The “30” and the ₹149 prices become set pieces in the serif, the craving plates get names you can read across the room, and the 173 Mumbai Cafe dishes without photos read like a printed menu. Jakarta keeps every price you add up tabular.</p>
     <div class="slot"></div>
-    <div class="scale" aria-label="The v14 type scale for C">
-      <h3>The v14 scale, as used on Home and the restaurant pages</h3>
+    <div class="scale" aria-label="The v15 type scale for C">
+      <h3>The v15 scale, as used on Home and the restaurant pages</h3>
       <div class="sc"><span class="sF" style="font-size:42px;font-weight:600;line-height:1;letter-spacing:-.022em">Display</span><code>Fraunces 42 · 600<br>lh 1.0 · −.022em</code></div>
       <div class="sc"><span class="sF" style="font-size:30px;font-weight:600;line-height:1.04;letter-spacing:-.018em">Title</span><code>Fraunces 30 · 600<br>lh 1.04 · −.018em</code></div>
       <div class="sc"><span class="sF" style="font-size:25px;font-weight:600;line-height:1.08;letter-spacing:-.014em">Section</span><code>Fraunces 25 · 600<br>lh 1.08 · −.014em</code></div>
       <div class="sc"><span class="sF" style="font-size:21px;font-weight:600;line-height:1.12;letter-spacing:-.012em">Top 10 name</span><code>Fraunces 21 · 600<br>2 lines max</code></div>
-      <div class="sc"><span class="sF" style="font-size:17px;font-weight:560;font-variation-settings:'SOFT' 100,'opsz' 24;line-height:1.22">Menu dish name</span><code>Fraunces 17 · 560<br>opsz 24 · lh 1.22</code></div>
+      <div class="sc"><span class="sF" style="font-size:17px;font-weight:560;font-variation-settings:'SOFT' 100,'opsz' 24;line-height:1.24">Menu dish name</span><code>Fraunces 17 · 560<br>opsz 24 · lh 1.24</code></div>
       <div class="sc"><span class="sF" style="font-size:54px;font-style:italic;font-weight:600;line-height:.82;letter-spacing:-.04em;color:var(--brand)">01</span><code>Rank 01–03: italic 56 · 600<br>04–10: italic 42 · 560</code></div>
+      <h3>New in v15: the middle of Home</h3>
+      <div class="sc"><span class="sF" style="font-size:62px;font-weight:600;line-height:.86;letter-spacing:-.045em;color:#0F8A3E">30</span><code>Promise dial: Fraunces 62 · 600<br>upright · lh .86 · −.045em<br>unit: Jakarta 11 · 750 · +.12em</code></div>
+      <div class="sc"><span><span class="sJ" style="font-size:20px;font-weight:750;vertical-align:.62em">₹</span><span class="sF" style="font-size:40px;font-weight:600;line-height:.9;letter-spacing:-.03em">99</span></span><code>₹149 price hero: Fraunces 40 · 600<br>₹ in Jakarta 750 at .5em, raised</code></div>
+      <div class="sc"><span class="sF" style="font-size:19px;font-weight:600;line-height:1.1;letter-spacing:-.006em">South Indian</span><code>Craving label: Fraunces 19 · 600<br>lh 1.1 · 2 lines, balanced</code></div>
+      <div class="sc"><span class="sF" style="font-size:16.5px;font-weight:560;font-variation-settings:'SOFT' 100,'opsz' 24">The Filter Coffee</span><code>Fast kitchen: Fraunces 16.5 · 560<br>time: Jakarta 17 · 800 tabular</code></div>
+      <div class="sc"><span class="sF" style="font-size:21px;font-style:italic;font-weight:560;color:#8A4200">M</span><code>Initial plate: Fraunces italic<br>21 · 560 · 44px plate</code></div>
+      <h3>Text and prices (Jakarta)</h3>
       <div class="sc"><span class="sJ" style="font-size:15px;font-weight:500;line-height:1.45">Body text</span><code>Jakarta 15 · 500 · lh 1.45</code></div>
-      <div class="sc"><span class="sJ" style="font-size:13px;font-weight:500;line-height:1.45;color:var(--ink3)">Description and subs</span><code>Jakarta 13–13.5 · 500<br>lh 1.45</code></div>
+      <div class="sc"><span class="sJ" style="font-size:13px;font-weight:500;line-height:1.45;color:var(--ink3)">Description and subs</span><code>Jakarta 13 · 500<br>lh 1.45 · 2 lines max</code></div>
       <div class="sc"><span class="sJ" style="font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-deep)">Overline</span><code>Jakarta 11 · 750 · +.12em</code></div>
       <div class="sc"><span class="sJ" style="font-size:17px;font-weight:800;letter-spacing:-.012em;font-variant-numeric:tabular-nums lining-nums">₹89 · ₹130 · ₹168</span><code>Jakarta 15–19 · 700–800<br>tabular · −.012em</code></div>
     </div>
